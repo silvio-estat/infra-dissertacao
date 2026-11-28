@@ -27,7 +27,8 @@ services:
   # (o play.sh faz as duas conferencias sozinho quando encontra este bloco).
   # ---------------------------------------------------------------------------
   ollama:
-    image: ollama/ollama:latest
+    # mesma versao do Ollama instalado na maquina no estudo (0.34.0)
+    image: ollama/ollama:0.34.0@sha256:684d8674b4315fa18f4f0e973a118ec2652ed96f67563277839985175858e0ba
     container_name: dlh_ollama
     ports:
       - "127.0.0.1:11434:11434"

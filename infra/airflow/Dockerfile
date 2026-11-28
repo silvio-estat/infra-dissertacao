@@ -19,7 +19,7 @@ RUN pip install --no-cache-dir \
 
 # provider OpenLineage (compatível com Airflow 2.9)
 RUN pip install --no-cache-dir \
-        "apache-airflow-providers-openlineage" \
+        "apache-airflow-providers-openlineage==1.6.0" \
         --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.9.0/constraints-3.12.txt"
 
 # Instala pyspark sem deps para evitar conflito com as constraints do airflow

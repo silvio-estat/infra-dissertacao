@@ -73,7 +73,8 @@ services:
   # STORAGE — PostgreSQL (metastore + airflow + openmetadata)
   # ===========================================================
   postgres:
-    image: postgres:15
+    # versao fixa (15.18) + digest: a etiqueta "15" sozinha anda a cada correcao
+    image: postgres:15.18@sha256:6eb0add3b77c081df18aa518ce43df58fdcc40f2e6d868a6fd08038dc7acd425
     container_name: dlh_postgres
     env_file: .env
     environment:
@@ -98,7 +99,7 @@ services:
   # STORAGE — MinIO (object storage S3-compatible)
   # ===========================================================
   minio:
-    image: minio/minio:latest
+    image: minio/minio:RELEASE.2025-09-07T16-13-09Z
     container_name: dlh_minio
     env_file: .env
     environment:
@@ -119,7 +120,7 @@ services:
     restart: unless-stopped
 
   minio-init:
-    image: minio/mc:latest
+    image: minio/mc:RELEASE.2025-08-13T08-35-41Z
     container_name: dlh_minio_init
     env_file: .env
     environment:
@@ -138,7 +139,9 @@ services:
   # ICEBERG CATALOG — Hive Metastore (backend: PostgreSQL)
   # ===========================================================
   hive-metastore:
-    image: naushadh/hive-metastore:latest
+    # a imagem nao publica etiqueta com numero: fixada pelo digest (sha256), que
+    # identifica exatamente a imagem usada no estudo (construida em 21/08/2024)
+    image: naushadh/hive-metastore@sha256:0d1907b610c60d73eb0ecb3eb74043dd5579f3170c155c91ff417a770861f28e
     container_name: dlh_hive_metastore
     env_file: .env
     environment:

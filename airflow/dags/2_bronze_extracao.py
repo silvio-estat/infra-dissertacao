@@ -61,6 +61,9 @@ VOZ_VOCABULARIO = "vocab-v1"
 # GPU (RTX 5060 Ti) contra 18,2 s em CPU (i5 12400F) — a arquitetura nao exige
 # GPU, so termina mais cedo com uma.
 LLM_ENDERECO = os.environ.get("OLLAMA_URL", "http://host.docker.internal:11434")
+# A etiqueta "qwen3.5:4b" pode ser republicada no repositorio do Ollama. O modelo
+# usado no estudo e o de ID 2a654d98e6fb (sha256:2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd,
+# Q4_K_M, 4.7B), servido pelo Ollama 0.34.0. Conferir com `ollama list`.
 LLM_MODELO = "qwen3.5:4b"
 LLM_PROMPT_VERSAO = "voz-v2"
 # as palavras-codigo de prioridade faladas no fim da mensagem de radio. Estao entre
