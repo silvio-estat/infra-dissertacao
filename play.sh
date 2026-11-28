@@ -330,8 +330,10 @@ disparar_dag() {
     done
 }
 
-faz "DAG trino_lakehouse_metadata"
-disparar_dag trino_lakehouse_metadata 900
+# Primeira passada da 5_governanca: so para catalogar as tabelas no OM, que
+# recusa (HTTP 404) teste declarado em tabela ainda nao catalogada.
+faz "DAG 5_governanca (catalogar as tabelas)"
+disparar_dag 5_governanca 900
 
 # -----------------------------------------------------------------------------
 passo "Registros do IR 14-06 e testes de qualidade"

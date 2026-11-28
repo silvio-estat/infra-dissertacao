@@ -232,7 +232,7 @@ o catálogo vêm antes das DAGs 1 a 3.
    - usuário: `admin`;
    - catálogo: `iceberg`.
 3. **Catalogar as tabelas:** no Airflow (http://localhost:8080, `admin` / `admin`), despausar e
-   disparar a DAG `trino_lakehouse_metadata`.
+   disparar a DAG `5_governanca` (a primeira tarefa dela, `ingestao_metadados`, é a que cataloga).
 4. **Testes de qualidade e glossário** (opcional, rodam na máquina, só com biblioteca padrão):
    ```bash
    python3 scripts/testes_qualidade.py
@@ -297,8 +297,7 @@ Credenciais de desenvolvimento local: `.env.example`.
 | `2_bronze_extracao` | lê o conteúdo: planilha → tabela (Docling) → voz → texto → relato |
 | `3_silver_evento` | uma tarefa por receita do YAML; escreve `EVENTO`, `SITUACAO_UNIDADE` e `MEDIDA_COORDENACAO` |
 | `4_gold_visoes` | cinco tarefas em série: `pitcic` → `problema_dados` → `ppcot` → `coc` → `amc`; cada uma reescreve sua tabela inteira. Nomes de coluna pelo IR 14-06; valores das células com as siglas do MD33-M-02 |
-| `5_governanca` | OpenMetadata: metadados → perfil → qualidade → amostra |
-| `trino_lakehouse_metadata` | cataloga as tabelas no OpenMetadata; rodar sempre que criar tabela nova |
+| `5_governanca` | OpenMetadata: metadados → perfil → qualidade → amostra. Tabela nova: rodar uma vez para catalogá-la, declarar o teste e rodar de novo |
 | `dag_iceberg_maintenance` | manutenção das tabelas Iceberg: expira snapshot velho, apaga arquivo órfão, reagrupa manifestos, compacta arquivos pequenos. Diária às 02:00; a lista de tabelas sai do modelo canônico |
 
 ---

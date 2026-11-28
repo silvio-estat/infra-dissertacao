@@ -60,7 +60,7 @@ workflowConfig:
 
 
 # ---------------------------------------------------------------------------
-# Task 2 — Profiler (exclui information_schema e bronze — sem dados analíticos)
+# Task 2 — Profiler (exclui só o information_schema, o catálogo interno do Trino)
 # ---------------------------------------------------------------------------
 def run_profiler():
     from metadata.workflow.profiler import ProfilerWorkflow
