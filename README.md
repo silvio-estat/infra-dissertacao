@@ -92,6 +92,14 @@ quem consulta saber que precisa conferir.
 | **Ollama** na máquina | https://ollama.com, com o modelo: `ollama pull qwen3.5:4b` |
 | Placa de vídeo NVIDIA | **opcional**. O Ollama a usa sozinho; sem ela tudo roda, só que mais devagar |
 
+**Imagens do MinIO e do Hive.** Vêm de `ghcr.io/silvio-estat/`, e não dos endereços originais: a
+MinIO retirou suas imagens do Docker Hub em 2025–2026, e a do Hive Metastore fica na conta pessoal de
+um desenvolvedor. São as mesmas imagens usadas no estudo, republicadas sem alteração (camadas
+idênticas), só para `linux/amd64`. O MinIO e o `mc` são AGPL-3.0; o código-fonte de cada versão está em
+[minio/minio @ RELEASE.2025-09-07T16-13-09Z](https://github.com/minio/minio/tree/RELEASE.2025-09-07T16-13-09Z)
+e [minio/mc @ RELEASE.2025-08-13T08-35-41Z](https://github.com/minio/mc/tree/RELEASE.2025-08-13T08-35-41Z).
+Todas as imagens do `docker-compose.yml` estão fixadas por versão e digest — nenhuma usa `latest`.
+
 **Por que o Ollama fica fora do Docker?** No Docker Desktop, o contêiner não enxerga a placa de
 vídeo. Como servidor na máquina, o Ollama usa a GPU e as DAGs falam com ele por HTTP, pelo endereço
 `host.docker.internal:11434`.

@@ -99,9 +99,11 @@ services:
   # STORAGE — MinIO (object storage S3-compatible)
   # ===========================================================
   minio:
-    # O repositorio minio/minio saiu do Docker Hub (nem o latest baixa mais): a
-    # copia local e a unica. O digest faz o Docker acha-la pelo conteudo.
-    image: minio/minio:RELEASE.2025-09-07T16-13-09Z@sha256:14cea493d9a34af32f524e538b8346cf79f3321eff8e708c1e2960462bd8936e
+    # A MinIO tirou as imagens do Docker Hub (nov/2026). Esta e a MESMA imagem
+    # usada no estudo (camadas identicas a minio/minio:RELEASE.2025-09-07T16-13-09Z),
+    # republicada sem alteracao no registro do GitHub. Codigo-fonte (AGPL-3.0):
+    # https://github.com/minio/minio/tree/RELEASE.2025-09-07T16-13-09Z
+    image: ghcr.io/silvio-estat/minio:RELEASE.2025-09-07T16-13-09Z@sha256:a1a8bd4ac40ad7881a245bab97323e18f971e4d4cba2c2007ec1bedd21cbaba2
     container_name: dlh_minio
     env_file: .env
     environment:
@@ -122,7 +124,8 @@ services:
     restart: unless-stopped
 
   minio-init:
-    image: minio/mc:RELEASE.2025-08-13T08-35-41Z@sha256:a7fe349ef4bd8521fb8497f55c6042871b2ae640607cf99d9bede5e9bdf11727
+    # mesma situacao do minio acima. Fonte: https://github.com/minio/mc/tree/RELEASE.2025-08-13T08-35-41Z
+    image: ghcr.io/silvio-estat/mc:RELEASE.2025-08-13T08-35-41Z@sha256:eb4ea9884b77704230e2423e9004d2fa738dc272876b9cc41a297d29443b8780
     container_name: dlh_minio_init
     env_file: .env
     environment:
@@ -141,9 +144,10 @@ services:
   # ICEBERG CATALOG — Hive Metastore (backend: PostgreSQL)
   # ===========================================================
   hive-metastore:
-    # a imagem nao publica etiqueta com numero: fixada pelo digest (sha256), que
-    # identifica exatamente a imagem usada no estudo (construida em 21/08/2024)
-    image: naushadh/hive-metastore@sha256:0d1907b610c60d73eb0ecb3eb74043dd5579f3170c155c91ff417a770861f28e
+    # Copia de naushadh/hive-metastore@sha256:0d1907b6... (construida em 21/08/2024),
+    # republicada sem alteracao: a original nao tem etiqueta com numero e fica na
+    # conta pessoal de um desenvolvedor, que pode sair do ar como a do MinIO.
+    image: ghcr.io/silvio-estat/hive-metastore:2024-08-21@sha256:18b2c9c3bb54cc47d3934a137d28a8fe29da0686f8c1b12c106a945ce83f4b1b
     container_name: dlh_hive_metastore
     env_file: .env
     environment:
