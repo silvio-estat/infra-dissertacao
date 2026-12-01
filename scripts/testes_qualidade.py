@@ -9,8 +9,8 @@ dois grupos:
   1. OITO de conformidade (Bronze) — o dado que chegou esta certo? Nulo, dominio,
      unicidade do hash, integridade da linhagem, foto contra local digitado. Seis
      passam; dois falham de proposito: `arquivo_operacao_da_pasta` (o gerador remeteu
-     uma planilha na pasta do ano errado) e `foto_confirma_local_digitado` (21 fotos
-     sem EXIF e 3 com o GPS deslocado).
+     uma planilha na pasta do ano errado) e `foto_confirma_local_digitado` (19 fotos
+     sem EXIF e 9 com o GPS deslocado).
 
   2. SEIS de completude (Bronze e Silver) — FALTA dado? Sao os que respondem
      "como voce sabe que uma informacao nao chegou ao EM": objeto de landing/ que
@@ -18,9 +18,12 @@ dois grupos:
      sidecar sem binario, turno que nenhuma OM remeteu e subunidade que sumiu de
      dentro de um relatorio que chegou. O primeiro deles e o unico do conjunto
      inteiro que compara o repositorio com o mundo fora dele. Tres falham de proposito:
-     `relper_turno_remetido` (os 18 turnos que o gerador deixou de remeter),
+     `relper_turno_remetido` (os 11 turnos que o gerador deixou de remeter),
      `rejeitado_foi_reenviado` (lote truncado e lote fora da convencao) e
-     `relper_todas_subunidades` (as 2 linhas de grafia ambigua).
+     `relper_todas_subunidades` (as 2 linhas de grafia ambigua e, no corpus de
+     01/12/2026, 2 linhas do CAV51 em que o OCR do Docling grudou o efetivo no
+     nome da fracao, que deixa de casar com a sigla: erro da IA, nao defeito
+     plantado).
 
 Os cinco que falham de proposito sao o ponto, nao um defeito: e o que se mostra
 quando a pergunta e "e os dados errados, como voce tratou?".
@@ -118,8 +121,8 @@ TESTES = [
                   "ela falta (foto encaminhada por aplicativo de mensagem perde o metadado) ou "
                   "quando as duas ficam a mais de 1 km uma da outra. Normalmente a foto fica a "
                   "poucos metros do ponto digitado, e a divergente, a varios quilometros: qualquer "
-                  "limite entre os dois separa os casos. O gerador plantou 21 fotos sem EXIF e 3 "
-                  "com o GPS deslocado; a consulta devolve exatamente essas 24, com o incidente, "
+                  "limite entre os dois separa os casos. O gerador plantou 19 fotos sem EXIF e 9 "
+                  "com o GPS deslocado; a consulta devolve exatamente essas 28, com o incidente, "
                   "a foto e a distancia, para alguem ir atras da informacao.",
         "tabela": "bronze.arquivo",
         "definicao": "tableCustomSQLQuery",
@@ -215,8 +218,8 @@ WHERE exif_wkt IS NULL OR metros > 1000
                   "quais OM existem: o cruzamento das duas coisas produz a lista do que DEVERIA "
                   "ter chegado, e o que sobra depois de subtrair o que chegou e a ausencia — que "
                   "e dado operacional, nao falha de TI (uma OM que nao reporta pode estar sem "
-                  "comunicacao, deslocando ou em contato). O gerador deixou de remeter 18 turnos "
-                  "de proposito; a consulta devolve exatamente esses 18, com OM, dia e turno. A "
+                  "comunicacao, deslocando ou em contato). O gerador deixou de remeter 11 turnos "
+                  "de proposito; a consulta devolve exatamente esses 11, com OM, dia e turno. A "
                   "janela vai da primeira a ultima remessa observada, e nao do inicio ao fim da "
                   "operacao, para nao acusar como ausencia a borda em que nenhuma OM remeteu.",
         "tabela": "silver.situacao_unidade",

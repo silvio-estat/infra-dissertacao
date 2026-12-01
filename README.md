@@ -69,7 +69,7 @@ acrescentar um bloco no YAML e uma tarefa na DAG 3.
 | Fonte | O que chega | Como o conteúdo é lido |
 |---|---|---|
 | C2_A | JSON (posições, medidas de coordenação) | direto |
-| C2_B | JSON com relato em texto livre + fotos | modelo de linguagem lê o relato |
+| C2_B | JSON com relato em texto livre + incidente com foto | modelo de linguagem lê o relato e a descrição do incidente |
 | RELPER | planilha `.xlsx` e cópias escaneadas em PDF | openpyxl / Docling |
 | FOGOS | Relatório de Bombardeio, PDF escaneado | Docling |
 | VOZ | mensagem de rádio `.wav` | faster-whisper → modelo de linguagem |
@@ -124,7 +124,7 @@ fica no `.gitignore`: vale só para a máquina onde foi criado. Na máquina de r
 
 | Bloco | Quando usar | Sintoma sem ele |
 |---|---|---|
-| **A — Ollama em contêiner** | sem placa NVIDIA; ou Docker Engine no Linux **sem sudo** para liberar o Ollama da máquina | `play.sh` para em "Ollama não encontrado"; ou as tarefas `texto` e `relato` da DAG 2 falham sem conseguir falar com `host.docker.internal:11434` |
+| **A — Ollama em contêiner** | sem placa NVIDIA; ou Docker Engine no Linux **sem sudo** para liberar o Ollama da máquina | `play.sh` para em "Ollama não encontrado"; ou as tarefas `texto`, `relato` e `incidente` da DAG 2 falham sem conseguir falar com `host.docker.internal:11434` |
 | **B — portas internas do Airflow e do Spark** | antivírus que inspeciona tráfego web (visto com o Kaspersky Endpoint Security, serviço `kesl`) | `localhost:8080` e `:8081` conectam e ficam carregando para sempre, enquanto `:8090`, `:9001` e `:8585` abrem; de dentro do contêiner, o mesmo endereço responde |
 
 Com o bloco A, acrescente ao `.env` a linha `OLLAMA_URL=http://ollama:11434` (o `play.sh` avisa se
@@ -257,7 +257,7 @@ Cada DAG começa conferindo se há algo pendente. Se não houver, vai para `nada
 dispará-la de novo é seguro.
 
 **Tempo da DAG 2.** A transcrição dos 150 áudios leva ~14 min e as tabelas dos 78 PDFs pelo Docling,
-~6 min, ambas em CPU. O modelo de linguagem responde ~450 pedidos: **com GPU, ~1 s cada (minutos);
+~6 min, ambas em CPU. O modelo de linguagem responde ~550 pedidos: **com GPU, ~1 s cada (minutos);
 só em CPU, ~18 s cada (algumas horas)**. A DAG grava a cada 50 itens, então uma queda no meio não
 perde o que já foi feito.
 
@@ -294,7 +294,7 @@ Credenciais de desenvolvimento local: `.env.example`.
 | DAG | O que faz |
 |---|---|
 | `1_ingestao` | cataloga o que chegou em `landing/` em `RECEPCAO_BRUTA` e `ARQUIVO` |
-| `2_bronze_extracao` | lê o conteúdo: planilha → tabela (Docling) → voz → texto → relato |
+| `2_bronze_extracao` | lê o conteúdo: planilha → tabela (Docling) → voz → texto → relato → incidente |
 | `3_silver_evento` | uma tarefa por receita do YAML; escreve `EVENTO`, `SITUACAO_UNIDADE` e `MEDIDA_COORDENACAO` |
 | `4_gold_visoes` | cinco tarefas em série: `pitcic` → `problema_dados` → `ppcot` → `coc` → `amc`; cada uma reescreve sua tabela inteira. Nomes de coluna pelo IR 14-06; valores das células com as siglas do MD33-M-02 |
 | `5_governanca` | OpenMetadata: metadados → perfil → qualidade → amostra. Tabela nova: rodar uma vez para catalogá-la, declarar o teste e rodar de novo |
@@ -349,7 +349,8 @@ scripts/
   geradores/                geradores dos dados sintéticos, um por fonte
   governanca/               provisionamento do glossário no OpenMetadata
   testes_qualidade.py       os 7 testes de qualidade da Bronze
-  medir_acerto_relato.py    acerto do modelo de linguagem contra o gabarito
+  medir_acerto_relato.py    acerto do modelo de linguagem no relato, contra o gabarito
+  medir_acerto_incidente.py acerto do modelo de linguagem no incidente, contra o gabarito
   medir_acerto_leitura.py   acerto da voz (transcrição e leitura) e do Docling contra o gabarito
 infra/                      Dockerfiles e configuração de Airflow, Spark, Trino, MinIO, OpenLineage
 ACHADOS.md                  o que custou tempo para descobrir, com números de acerto e erros da IA

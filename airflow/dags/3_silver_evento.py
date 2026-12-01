@@ -31,8 +31,8 @@ from helpers.lineage_emitter import linhagem
 # Quatro pendencias. Qualquer uma faz a DAG rodar as 8 receitas inteiras.
 #   1. registro da Bronze que ainda nao virou evento. Todo evento guarda o
 #      RECEPCAO_IDT de onde nasceu, entao a conta e uma juncao so;
-#   2. evento que nasceu ANTES da interpretacao do seu registro. O relato do C2_B
-#      vira evento sem tipo e sem prioridade, e so ganha os dois quando o modelo
+#   2. evento que nasceu ANTES da interpretacao do seu registro. O relato e o
+#      incidente do C2_B viram evento sem tipo, e so o ganham quando o modelo
 #      de linguagem responde; o MERGE da Silver atualiza a linha que ja existe.
 #   3. evento cuja extracao NAO e a mais recente: o prompt mudou de versao, a
 #      DAG 2 releu, e a Silver ainda mostra a leitura velha;
@@ -76,7 +76,7 @@ PENDENTES_SQL = """
 """
 
 # 3. A "mais recente" e contada como o job a escolhe: por arquivo (ou pelo
-# registro, no relato do C2_B, que nao tem arquivo) e separando a leitura direta
+# registro, no relato e no incidente do C2_B, em que o modelo le o JSON) e separando a leitura direta
 # do binario da leitura de uma leitura — na voz, a transcricao nova nao torna
 # velha a interpretacao do modelo de linguagem; so a interpretacao nova torna.
 EXTRACAO_ANTIGA_SQL = """
@@ -217,8 +217,9 @@ with DAG(
 
     # C2_B chega em duas modalidades. No relato, o texto livre e o campo, e tipo e
     # prioridade vem da interpretacao do modelo de linguagem, gravada em EXTRACAO
-    # pela DAG 2_bronze_extracao. No incidente, a coordenada vem do EXIF da FOTO —
-    # fonte independente do que foi digitado.
+    # pela DAG 2_bronze_extracao. No incidente, o tipo vem da mesma forma, lido da
+    # descricao; a prioridade vem do campo do registro, e a coordenada vem do EXIF
+    # da FOTO — fonte independente do que foi digitado.
     relato = transformar("c2b_relato", "C2_B", "relato", [
         linhagem(le=["bronze.recepcao_bruta", "bronze.extracao"], escreve=["silver.evento"], colunas={
             "relato_txt":             [("bronze.recepcao_bruta", "conteudo_json_txt")],
@@ -230,11 +231,13 @@ with DAG(
         }),
     ])
     incidente = transformar("c2b_incidente", "C2_B", "incidente", [
-        linhagem(le=["bronze.recepcao_bruta", "bronze.arquivo"], escreve=["silver.evento"], colunas={
+        linhagem(le=["bronze.recepcao_bruta", "bronze.arquivo", "bronze.extracao"], escreve=["silver.evento"], colunas={
             "geometria_wkt":  [("bronze.arquivo", "captura_geometria_wkt")],
             "arquivo_idt":    [("bronze.arquivo", "arquivo_idt")],
             "relato_txt":     [("bronze.recepcao_bruta", "conteudo_json_txt")],
             "prioridade_cod": [("bronze.recepcao_bruta", "conteudo_json_txt")],
+            "tipo_cod":       [("bronze.extracao", "saida_txt")],
+            "extracao_idt":   [("bronze.extracao", "extracao_idt")],
         }),
     ])
 

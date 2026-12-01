@@ -2,21 +2,32 @@
 """
 gerar_c2b.py — a fonte C2_B: relato em texto livre e incidente com foto.
 
+Os dois canais tem papeis diferentes (01/12/2026). O relato e o curso normal
+da operacao: a fracao diz onde esta e o que faz. O incidente e o problema
+surgido no decorrer da operacao que pede decisao ou apoio: um acidente, um
+avistamento, um obstaculo. Quais fatos vao a cada canal e decidido em
+cenario.trocar_canal_c2b, depois do sorteio dos fatos.
+
   relato/      um JSON por relato, como o aplicativo exporta: data no formato
                brasileiro, relator ('<posto> <funcao> <fracao> - <IDENTIDADE_MIL>'),
                localizacao em grau-minuto-segundo (ou 'Sem localizacao') e a
                narrativa livre. A narrativa e a ENTRADA do modelo de linguagem:
                tipo e prioridade nao vem em campo — o modelo deduz do texto,
-               e o estado-maior confere.
+               e o estado-maior confere. Quase todo relato e de rotina.
   incidente/   um JSON + um JPG de mesmo nome. O JSON e o sidecar da foto
                (operacao, unidade, hora). A foto e uma cena sintetica com
                EXIF (GPS + data) — a coordenada do evento vem DO EXIF, nao do
-               que o operador digitou, e as duas podem divergir.
+               que o operador digitou, e as duas podem divergir. A descricao
+               digitada e a ENTRADA do modelo de linguagem, que deduz o tipo;
+               a prioridade vem em campo.
 
 Defeitos plantados (ver verdade/defeitos.csv):
-  sem_exif          foto encaminhada por app de mensagem perdeu o metadado
-  exif_divergente   o GPS da foto nao bate com a coordenada digitada
-  foto_reenviada    a MESMA foto anexada a dois incidentes de fracoes diferentes
+  fato_no_canal_errado  o operador registrou como relato um fato que era de
+                        incidente; so o modelo de linguagem, lendo o texto,
+                        recupera o tipo
+  sem_exif              foto encaminhada por app de mensagem perdeu o metadado
+  exif_divergente       o GPS da foto nao bate com a coordenada digitada
+  foto_reenviada        a MESMA foto anexada a dois incidentes de fracoes diferentes
 """
 
 import io
@@ -91,12 +102,13 @@ def _abreviar(rng: random.Random, txt: str) -> str:
     return txt
 
 
-# Relatos em texto livre: os fatos do cenario mais relatos de rotina, ate 300; um JSON por relato.
+# Relatos em texto livre: os de rotina e os fatos no canal errado, ate 300; um JSON por relato.
 def gerar_relatos(ctx: Contexto) -> dict:
     rng = ctx.rng
     pasta = ctx.pasta("c2b", "relato")
     relatos = []
-    # 1) relatos que narram fatos do cenario
+    # 1) fatos que deveriam ser incidente e foram registrados como relato
+    #    (cenario.trocar_canal_c2b escolhe quais)
     for f in fatos_para(ctx, "C2B_RELATO"):
         t = f.hora_dt + timedelta(minutes=rng.randint(3, 45))
         hora_txt = f.hora_dt.astimezone(ctx_fuso()).strftime("%H%M")
@@ -104,7 +116,7 @@ def gerar_relatos(ctx: Contexto) -> dict:
                  f"{f.local_nome}. {rng.choice(PRIORIDADE_TXT[f.prioridade_cod])}")
         rng.choice(CONFIAB_TXT)     # descartado de proposito: ver CONFIAB_TXT
         lat, lon = jitter(f.lat, f.lon, 0.15, rng)
-        relatos.append((t, f.unidade_cod, lat, lon, texto))
+        relatos.append((t, f.unidade_cod, lat, lon, texto, f.fato_id))
     # 2) relatos de rotina
     for i in range(ctx.n(300) - len(relatos)):
         u = rng.choice(ctx.por_escalao("FR"))
@@ -114,9 +126,9 @@ def gerar_relatos(ctx: Contexto) -> dict:
         t = local(rng.choice(ctx.operacao.dias), rng.randint(5, 23), rng.randint(0, 59), rng.randint(0, 59))
         texto = rng.choice(ROTINA).format(rodovia=rodovia, lugar=lugar["LOCAL_NOME"]) + " " + rng.choice(PRIORIDADE_TXT["ROTINA"])
         lat, lon = jitter(lugar["lat"], lugar["lon"], 0.5, rng)
-        relatos.append((t, u["UNIDADE_COD"], lat, lon, texto))
+        relatos.append((t, u["UNIDADE_COD"], lat, lon, texto, ""))
     relatos.sort(key=lambda r: r[0])
-    for i, (t, ucod, lat, lon, texto) in enumerate(relatos, start=1):
+    for i, (t, ucod, lat, lon, texto, fato_id) in enumerate(relatos, start=1):
         registro = {
             "id": 10000 + i,
             "data": br(t),
@@ -125,7 +137,10 @@ def gerar_relatos(ctx: Contexto) -> dict:
             "situacao": _abreviar(rng, texto),
             "operacao": ctx.operacao.cod,
         }
-        escrever_json(pasta / f"relato_{registro['id']}.json", registro)
+        arquivo = escrever_json(pasta / f"relato_{registro['id']}.json", registro)
+        if fato_id:
+            ctx.registrar_defeito("C2_B", arquivo.relative_to(ctx.saida), "fato_no_canal_errado",
+                                  f"fato {fato_id} registrado como relato, e nao como incidente")
     return {"registros": len(relatos), "arquivos": len(relatos)}
 
 
@@ -221,7 +236,8 @@ def gerar_incidentes(ctx: Contexto) -> dict:
     pasta = ctx.pasta("c2b", "incidente")
     itens = []
     for f in fatos_para(ctx, "C2B_INCIDENTE"):
-        especie = {"OBSTACULO": f.especie or "barreira", "INCIDENTE": rng.choice(["viatura", "pessoa", "generico"])}.get(f.tipo_cod, "generico")
+        especie = {"OBSTACULO": f.especie or "barreira", "INCIDENTE": rng.choice(["viatura", "pessoa", "generico"]),
+                   "AVISTAMENTO_INIMIGO": "comboio", "AVISTAMENTO": "pessoa"}.get(f.tipo_cod, "generico")
         itens.append((f.hora_dt + timedelta(minutes=rng.randint(2, 30)), f.unidade_cod, f.lat, f.lon,
                       f.descricao, f.prioridade_cod, especie))
     for i in range(ctx.n(100) - len(itens)):

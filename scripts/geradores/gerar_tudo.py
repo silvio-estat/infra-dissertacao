@@ -29,7 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from cenario import gerar_cenario, salvar_verdade   # noqa: E402
+from cenario import gerar_cenario, salvar_verdade, trocar_canal_c2b   # noqa: E402
 from comum import SAIDA_PADRAO, Contexto            # noqa: E402
 
 ORDEM = ["C2_A", "C2_B", "RELPER", "FOGOS", "VOZ"]
@@ -75,6 +75,7 @@ def executar(args) -> Contexto:
     print(f"Operacao {ctx.operacao.cod}: {ctx.operacao.dias[0]} a {ctx.operacao.dias[-1]} "
           f"({len(ctx.operacao.dias)} dias) | semente {args.seed} | escala {args.escala}")
     fatos = gerar_cenario(ctx)
+    trocar_canal_c2b(ctx)
     print(f"Cenario: {len(fatos)} fatos")
     fontes = [f for f in args.fontes if not (args.sem_voz and f == "VOZ")]
     geradores = _geradores()
@@ -99,6 +100,7 @@ def executar_um(nome: str, fn):
     args.manter = True
     ctx = Contexto(seed=args.seed, saida=args.saida, escala=args.escala)
     gerar_cenario(ctx)
+    trocar_canal_c2b(ctx)
     r = fn(ctx)
     salvar_verdade(ctx)
     print(f"{nome}: {r}")

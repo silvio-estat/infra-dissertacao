@@ -35,7 +35,7 @@ metadados:
   # atualizado_em NAO e enfeite: e a trava da Silver (nota_2026_11_17). Toda
   # mudanca que altera o resultado de uma receita exige uma nota nova e esta
   # data atualizada, ou o job da Silver para.
-  atualizado_em: 2026-11-17
+  atualizado_em: 2026-12-01
   nota: >-
     Versao 3 remove a fonte SIM — o simulador de funcoes de combate, que nao
     correspondia a sistema nenhum do ambiente real. Seus oito tipos foram
@@ -309,6 +309,25 @@ metadados:
     do MERGE, o evento que o mesmo registro de origem deixou de produzir: uma
     releitura que muda a hora lida (FOGOS, pelo Docling) mudaria o EVENTO_IDT e
     deixaria o evento duplicado.
+  nota_2026_12_01: >-
+    Os dois canais do C2_B ganham papeis distintos. O relato e o curso normal da
+    operacao (onde a fracao esta e o que faz); o incidente e o problema surgido
+    no decorrer da operacao que pede decisao ou apoio. Ate aqui o incidente recebia TIPO_COD
+    constante INCIDENTE, entao um obstaculo ou um avistamento registrado nesse
+    canal virava INCIDENTE, e o mesmo fato saia com tipos diferentes conforme a
+    fonte. Agora o tipo do incidente e lido da descricao pelo modelo de
+    linguagem, como no relato, entre INCIDENTE, AVISTAMENTO, AVISTAMENTO_INIMIGO
+    e OBSTACULO (pedido incidente-v1); a prioridade continua vindo do campo do
+    registro. A FUNCAO_COMBATE_COD constante PROTECAO sai do incidente e fica
+    nula, como no relato. O relato continua lido pelo modelo, porque o operador
+    erra de canal: o gerador planta o defeito fato_no_canal_errado (5 fatos
+    deixados no relato), e a lista de tipos do relato ganha OBSTACULO. O
+    `quando` de INCIDENTE deixa de citar 'obstaculo na via', que pertence a
+    OBSTACULO, e 'exige providencia', que e da prioridade, e passa a dizer 'com a
+    propria tropa ou com o seu material', com atolamento entre os exemplos. O
+    pedido do relato passa a relato-v7. No gerador, os fatos sao sorteados como
+    antes e a troca de canal e feita depois do sorteio, o que preserva os 60
+    fatos; o corpus e regerado inteiro.
 
 
 # =============================================================================
@@ -352,7 +371,7 @@ dominios:
       POSICAO:             {rotulo: Relato de posicao, quando: "a fracao informa onde esta e o que faz; nada de novo aconteceu", sinonimos: [tordilho]}
       AVISTAMENTO:         {rotulo: Avistamento, quando: "viu algo digno de nota que NAO e forca oponente: pessoas, veiculos civis, movimento de populacao", sinonimos: [potro]}
       AVISTAMENTO_INIMIGO: {rotulo: Avistamento de forca oponente, quando: "viu forca oponente: tropa, viatura militar ou indicio de presenca inimiga", sinonimos: [cavalo]}
-      INCIDENTE:           {rotulo: Incidente, quando: "algo deu errado ou exige providencia: acidente, avaria, obstaculo na via, pessoa ferida", sinonimos: [brasa]}
+      INCIDENTE:           {rotulo: Incidente, quando: "algo deu errado com a propria tropa ou com o seu material: acidente, avaria, pane, atolamento, pessoa ferida ou doente", sinonimos: [brasa]}
       OBSTACULO:           {rotulo: Obstaculo, quando: "feicao que impede ou canaliza o movimento: campo de minas, cratera, barreira", sinonimos: [bigorna, campo de minas, cratera, barreira, fosso anticarro]}
       MCC:                 {rotulo: Medida de coordenacao e controle, quando: "medida de coordenacao e controle desenhada no mapa: limite, eixo, linha de fase, objetivo", sinonimos: [linha de fase, zona de reuniao, limite, eixo de progressao, ponto de controle, objetivo, linha de partida]}
       MISSAO_TIRO:         {rotulo: Missao de tiro, quando: "pedido ou execucao de fogo pela propria forca", sinonimos: [martelo]}
@@ -935,8 +954,8 @@ entidades:
     chave: [EXTRACAO_IDT]
     campos:
       EXTRACAO_IDT:      {tipo: string, nulo: false, descricao: Identificador da extracao.}
-      ARQUIVO_IDT:       {tipo: string, nulo: true, referencia: ARQUIVO, descricao: "Binario de onde tudo partiu. Fica preenchido mesmo quando a entrada imediata foi outra extracao — assim toda leitura sabe a qual arquivo pertence. Nulo quando a inferencia foi feita sobre um registro que nunca teve binario: o relato em texto do C2_B."}
-      RECEPCAO_IDT:      {tipo: string, nulo: true, referencia: RECEPCAO_BRUTA, descricao: "Registro estruturado sobre o qual a inferencia foi feita, quando nao houve binario. E o caso do relato do C2_B: o texto livre chega dentro do proprio JSON, e o modelo de linguagem le dali."}
+      ARQUIVO_IDT:       {tipo: string, nulo: true, referencia: ARQUIVO, descricao: "Binario de onde tudo partiu. Fica preenchido mesmo quando a entrada imediata foi outra extracao — assim toda leitura sabe a qual arquivo pertence. Nulo quando a inferencia foi feita sobre o texto de um registro estruturado, e nao sobre um binario: o relato e a descricao do incidente do C2_B (a foto do incidente nao e lida)."}
+      RECEPCAO_IDT:      {tipo: string, nulo: true, referencia: RECEPCAO_BRUTA, descricao: "Registro estruturado sobre o qual a inferencia foi feita, quando nao houve binario. E o caso do relato e do incidente do C2_B: o texto livre chega dentro do proprio JSON, e o modelo de linguagem le dali."}
       EXTRACAO_ORIGEM_IDT: {tipo: string, nulo: true, referencia: EXTRACAO, descricao: "A extracao que esta leu, quando a entrada NAO foi o binario. E o caso de toda cadeia de dois modelos: o transcritor le o audio e devolve texto; o modelo de linguagem le ESSE TEXTO e devolve campos. Sem esta coluna as duas inferencias ficam penduradas no mesmo arquivo como se fossem independentes, e se perde a informacao de que uma leu a outra. Nulo quando a entrada foi o proprio binario."}
       INFERENCIA_INDIC:  {tipo: string, nulo: false, valores: [S, N], descricao: "S ou N. S: houve inferencia (OCR, transcricao, modelo de linguagem) — o resultado e estimativa e pode errar. N: leitura direta e deterministica (celula, camada de texto) — mesma entrada, mesma saida. E a coluna que responde 'quantos eventos passaram por IA'. Substitui uma confianca numerica: o que as ferramentas devolvem nao e probabilidade calibrada nem e comparavel entre elas."}
       FERRAMENTA_NOME:   {tipo: string, nulo: false, descricao: "Ferramenta e versao, sempre. Ex.: 'openpyxl 3.1.5', 'pypdf 5.1.0', 'docling-serve 1.32.0', 'faster-whisper 1.1', 'ollama 0.6'. A versao importa tambem na leitura direta: bibliotecas tem defeitos, e sem ela um erro de leitura e indistinguivel de um erro no arquivo."}
@@ -1436,9 +1455,10 @@ fontes:
           descrevendo o que ele esta vendo ou fazendo naquele momento. Nao usa
           codigos: e linguagem comum, as vezes abreviada. Quem relatou, quando e de
           onde ja estao em outros campos do registro — o texto traz APENAS a situacao.
-        # Um observador relata estas quatro coisas, e so estas. Sem esta lista, o
-        # pedido oferece os nove tipos do dominio e convida ao erro.
-        tipos_possiveis: [POSICAO, AVISTAMENTO, AVISTAMENTO_INIMIGO, INCIDENTE]          # o registro estruturado ja traz os campos com nome — uma linha da Bronze e uma observacao
+        # O relato e o canal do curso normal (nota_2026_12_01), mas o operador
+        # erra de canal: por isso a lista inclui os tipos do incidente. Sem esta
+        # lista, o pedido oferece os nove tipos do dominio e convida ao erro.
+        tipos_possiveis: [POSICAO, AVISTAMENTO, AVISTAMENTO_INIMIGO, INCIDENTE, OBSTACULO]
         modalidade: TEXTO
         campos:
           id:          {campo: REGISTRO_ORIGEM_COD, transformacao: direto}
@@ -1482,6 +1502,17 @@ fontes:
         conteudo: payload          # o registro estruturado ja traz os campos com nome — uma linha da Bronze e uma observacao
         modalidade: IMAGEM
         sidecar: "o proprio registro JSON do incidente acompanha a foto (mesmo nome, .json)"
+        # O incidente e o canal do problema que pede decisao ou apoio
+        # (nota_2026_12_01). O tipo NAO e constante: o mesmo canal recebe acidente,
+        # avistamento e obstaculo, e quem diz qual e qual e o texto da descricao,
+        # lido pelo modelo de linguagem como no relato. A foto nao e lida.
+        documento: >-
+          Texto curto digitado por um militar no canal de incidentes do aplicativo de
+          C2, para registrar um problema surgido no decorrer da operacao que pede
+          decisao ou apoio. Nao usa codigos: e linguagem comum, as vezes abreviada.
+          Quem registrou, quando, de onde e com que prioridade ja estao em outros
+          campos do registro; o texto traz APENAS o que aconteceu.
+        tipos_possiveis: [INCIDENTE, AVISTAMENTO, AVISTAMENTO_INIMIGO, OBSTACULO]
         campos:
           id:          {campo: REGISTRO_ORIGEM_COD, transformacao: direto}
           data_hora:   {campo: OCORRENCIA_DATA, transformacao: ts_br, formato: "dd/MM/yyyy HH:mm:ss", fuso: "-03:00"}
@@ -1496,14 +1527,21 @@ fontes:
                         observacao: "vem do metadado da foto, nao do que o operador digitou"}
           _recepcao:   {campo: RECEPCAO_IDT, transformacao: referencia, referencia: RECEPCAO_BRUTA,
                         observacao: "o registro JSON do incidente (o sidecar); a foto em si vai para ARQUIVO pelo campo foto"}
+          _extracao:   {campo: EXTRACAO_IDT, transformacao: referencia, referencia: EXTRACAO,
+                        observacao: "a interpretacao do modelo de linguagem sobre a descricao DESTE incidente: e dela que vem o tipo"}
           _sistema:    {campo: SISTEMA_ORIGEM_COD, transformacao: constante, valor: C2_B}
           _chegada:    {campo: CHEGADA_DATA, transformacao: derivado,
                         regra: "RECEPCAO_BRUTA.RECEBIMENTO_DATA — quando o registro entrou na plataforma"}
           _modalidade: {campo: MODALIDADE_ORIGEM_COD, transformacao: constante, valor: IMAGEM}
-          _tipo:       {campo: TIPO_COD, transformacao: constante, valor: INCIDENTE}
-          _funcao:     {campo: FUNCAO_COMBATE_COD, transformacao: constante, valor: PROTECAO}
           _metodo:     {campo: LOCALIZACAO_METODO_COD, transformacao: constante, valor: GPS}
           _c2:         {campo: FUNCAO_C2_INDIC, transformacao: derivado}
+          # Inferido por um modelo de linguagem que le `descricao` (ver o relato).
+          # A prioridade NAO entra aqui: o operador a escolhe em campo proprio.
+          TIPO_COD:    {campo: TIPO_COD, transformacao: dominio, dominio: tipo_evento, por: llm}
+        extraidos_por_llm: [TIPO_COD]
+        # FUNCAO_COMBATE_COD saiu (era a constante PROTECAO): com avistamento de
+        # forca oponente no mesmo canal, a constante erra. Fica nula, como no
+        # relato, ate existir a tabela de TIPO_COD para funcao de combate.
 
   # --- RELPER: o formulario decretado pelo EM da brigada. ---------------------
   # Absorve o `pessoal` e o `material` da fonte SIM, e traz a sexta modalidade.

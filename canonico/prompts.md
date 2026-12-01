@@ -6,7 +6,7 @@ Cada seção corresponde a um valor gravado em `EXTRACAO.PROMPT_VERSAO_COD`.
 **O texto abaixo é o prompt MONTADO — o que o modelo de fato recebeu —, não o código.** Os prompts
 são gerados a partir do modelo canônico (`documento:`, `tipos_possiveis:`, o `quando:` e os
 `sinonimos:` dos domínios) e de `seeds/gazetteer.csv`. Ao texto de cada versão a DAG acrescenta a
-entrada: `\nRELATO: <texto>\n` ou `\nTRANSCRICAO: <texto>\n`.
+entrada: `\nRELATO: <texto>\n`, `\nINCIDENTE: <texto>\n` ou `\nTRANSCRICAO: <texto>\n`.
 
 Todas as chamadas ao `qwen3.5:4b` usam Ollama no host, `temperature: 0`. Salvo indicação, com
 `format: json` e `think: false`.
@@ -23,8 +23,10 @@ Todas as chamadas ao `qwen3.5:4b` usam Ollama no host, `temperature: 0`. Salvo i
 | **`relato-v3`** | qwen3.5:4b | relato do C2_B | 0,9 s | **tipo 91% · prioridade 64%** | snapshot `1291687178912460115` |
 | `relato-v4` | qwen3.5:4b, 2 chamadas | relato do C2_B | 1,0 s | 300 respostas vazias | snapshot `843852446770918492` |
 | `relato-v5` | qwen3.5:4b, 2 chamadas | relato do C2_B | 11,1 s | tipo 91% · prioridade 77% | tabela |
+| **`relato-v7`** | qwen3.5:4b | relato do C2_B | 0,4 s | **5 fatos no canal errado: tipo 4/5 · prioridade 3/5**; 44 relatos de rotina com `ROTINA` no tipo | tabela |
+| **`incidente-v1`** | qwen3.5:4b | descrição do incidente do C2_B | 0,2 s | **tipo 33/36 (92%)** | tabela |
 
-**Em uso na DAG: `vocab-v1`, `voz-v2` e `relato-v3`.** A v3 foi escolhida em 13/09 pela rapidez: a v5
+**Em uso na DAG desde 01/12/2026: `vocab-v1`, `voz-v2`, `relato-v7` e `incidente-v1`.** Até então, `relato-v6` (e antes dela a `v3`). A v3 foi escolhida em 13/09 pela rapidez: a v5
 ganha 3 fatos de 22 na prioridade (intervalos de confiança sobrepostos) por ~12 vezes o tempo, e o
 objetivo do estudo é mostrar que o texto livre cruza com as outras fontes, não calibrar o prompt.
 
@@ -252,13 +254,80 @@ Responda so um JSON: {"PRIORIDADE_COD": <um dos tres>}
 
 ---
 
-## `relato-v6` — sem a avaliação de fonte e informação (EM USO)
+## `relato-v6` — sem a avaliação de fonte e informação
 
 Igual à `relato-v3`, sem as chaves 3 e 4 (`FONTE_CONFIABILIDADE_COD` e `INFO_CREDIBILIDADE_COD`):
 a avaliação A-F / 1-6 saiu do modelo canônico em 08/10/2026 (`nota_2026_10_08` do YAML). Na `v3` ela
 voltou nula nos 300 relatos, porque o pedido mandava não emitir juízo de analista. O pedido passa a
 pedir "exatamente estas duas chaves"; o resto do texto é o mesmo. O código pula `v4` e `v5`, que já
 nomeiam os experimentos acima.
+
+---
+
+## `relato-v7` — o relato é o curso normal, e o operador erra de canal (EM USO)
+
+Em 01/12/2026 os dois canais do C2_B ganharam papéis distintos (`nota_2026_12_01` do YAML): o
+relato é o curso normal da operação, e o incidente é o problema surgido no decorrer da operação que
+pede decisão ou apoio. O relato continua lido pelo modelo porque o operador às vezes registra nele o
+que seria um incidente (defeito `fato_no_canal_errado` do gerador). Duas mudanças, ambas vindas do
+modelo canônico, e nenhuma na estrutura do pedido:
+
+- `tipos_possiveis:` ganha `OBSTACULO`;
+- o `quando:` de `INCIDENTE` deixa de citar "obstaculo na via" (que é `OBSTACULO`) e "exige
+  providencia" (que é a prioridade), e passa a dizer "com a propria tropa ou com o seu material",
+  com atolamento entre os exemplos.
+
+```
+Voce le RELATOS DE OBSERVADOR. Texto curto digitado no campo por um militar, dentro do aplicativo de C2, descrevendo o que ele esta vendo ou fazendo naquele momento. Nao usa codigos: e linguagem comum, as vezes abreviada. Quem relatou, quando e de onde ja estao em outros campos do registro — o texto traz APENAS a situacao.
+
+Responda so um JSON com exatamente estas duas chaves:
+
+1) "TIPO_COD" — o que o relato descreve. Use SO um destes:
+  POSICAO                a fracao informa onde esta e o que faz; nada de novo aconteceu
+  AVISTAMENTO            viu algo digno de nota que NAO e forca oponente: pessoas, veiculos civis, movimento de populacao
+  AVISTAMENTO_INIMIGO    viu forca oponente: tropa, viatura militar ou indicio de presenca inimiga
+  INCIDENTE              algo deu errado com a propria tropa ou com o seu material: acidente, avaria, pane, atolamento, pessoa ferida ou doente
+  OBSTACULO              feicao que impede ou canaliza o movimento: campo de minas, cratera, barreira
+
+2) "PRIORIDADE_COD" — o que o relato exige de quem o recebe. Use SO um destes:
+  URGENTE                risco imediato a tropa ou a missao; exige acao agora
+  PRIORITARIO            precisa de providencia, mas nao e imediato
+  ROTINA                 informativo; nada a fazer
+   Decida pela ACAO, nao pelo assunto. Exemplos:
+     'Fracao instalada em BR-116 km 15, PC operando normalmente.'  -> ROTINA
+     'Viatura da fracao atolada na via, solicito apoio.'           -> PRIORITARIO
+     'Tropa inimiga a 500 m da posicao, em aproximacao.'           -> URGENTE
+   Um relato que so informa e ROTINA. Um que pede providencia e PRIORITARIO.
+   Um que indica risco agora e URGENTE.
+
+Nunca use um valor de uma lista na chave da outra. Se o texto nao permitir
+decidir um campo, devolva null. Nunca invente valor fora dos listados.
+```
+
+---
+
+## `incidente-v1` — o modelo lê a descrição do incidente (EM USO)
+
+Até 01/12/2026 o incidente do C2_B recebia o tipo constante `INCIDENTE`: um obstáculo ou um
+avistamento registrado nesse canal saía como incidente, e o mesmo fato ganhava tipos diferentes
+conforme a fonte. Agora o tipo é lido da descrição que o operador digitou, entre os quatro que o canal
+recebe. A prioridade não é pedida, porque o operador já a escolhe em campo próprio, e a fotografia
+não é lida. O pedido segue o molde do relato: o que o documento é, a lista de valores e o critério de
+cada um.
+
+```
+Voce le REGISTROS DE INCIDENTE. Texto curto digitado por um militar no canal de incidentes do aplicativo de C2, para registrar um problema surgido no decorrer da operacao que pede decisao ou apoio. Nao usa codigos: e linguagem comum, as vezes abreviada. Quem registrou, quando, de onde e com que prioridade ja estao em outros campos do registro; o texto traz APENAS o que aconteceu.
+
+Responda so um JSON com exatamente esta chave:
+
+"TIPO_COD" — o que o registro descreve. Use SO um destes:
+  AVISTAMENTO            viu algo digno de nota que NAO e forca oponente: pessoas, veiculos civis, movimento de populacao
+  AVISTAMENTO_INIMIGO    viu forca oponente: tropa, viatura militar ou indicio de presenca inimiga
+  INCIDENTE              algo deu errado com a propria tropa ou com o seu material: acidente, avaria, pane, atolamento, pessoa ferida ou doente
+  OBSTACULO              feicao que impede ou canaliza o movimento: campo de minas, cratera, barreira
+
+Se o texto nao permitir decidir, devolva null. Nunca invente valor fora dos listados.
+```
 
 ---
 

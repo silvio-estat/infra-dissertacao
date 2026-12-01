@@ -1,7 +1,7 @@
 """
 DAG extracao — tira o conteudo de dentro dos binarios e grava em EXTRACAO.
 
-    conferir_pendentes ──► planilha ──► tabela ──► voz ──► texto ──► relato
+    conferir_pendentes ──► planilha ──► tabela ──► voz ──► texto ──► relato ──► incidente
                        └─► nada_a_fazer
 
 Uma etapa do fluxo, uma DAG: ingestao ──► EXTRACAO ──► canonico_silver ──► gold.
@@ -18,6 +18,7 @@ O que separa as tarefas e so COMO o conteudo e lido:
     voz       faster-whisper adivinha as palavras do som    inferencia
     texto     um modelo de linguagem le o que a VOZ escreveu e devolve campos
     relato    um modelo de linguagem le o relato do C2_B e devolve campos
+    incidente um modelo de linguagem le a descricao do incidente do C2_B e devolve o tipo
 
 A `texto` nao le um binario: le a SAIDA de outra extracao (a transcricao).
 Por isso grava EXTRACAO_ORIGEM_IDT — sem essa coluna as duas
@@ -71,7 +72,8 @@ LLM_PROMPT_VERSAO = "voz-v2"
 # dos formularios ("Alta", "Normal"); aqui so as do radio, para o modelo nao ler
 # "deslocamento normal" como prioridade.
 PRIORIDADES_RADIO = ["chuva", "orvalho", "relampago"]
-LLM_PROMPT_VERSAO_RELATO = "relato-v6"
+LLM_PROMPT_VERSAO_RELATO = "relato-v7"
+LLM_PROMPT_VERSAO_INCIDENTE = "incidente-v1"
 # as opcoes de TODA chamada ao modelo; as mesmas vao para AJUSTE_EXTRACAO
 LLM_OPCOES = {"format": "json", "think": False, "options": {"temperature": 0}}
 
@@ -553,12 +555,89 @@ def extrair_relatos():
         gravar(linhas, "RELATO", f"ollama/{LLM_MODELO}")
 
 
+def incidentes_sem_interpretacao() -> list:
+    """[(recepcao_idt, texto)] dos incidentes cuja descricao ainda nao foi interpretada.
+
+    Igual ao relato: o texto chega dentro do registro JSON, e o elo da inferencia
+    e o RECEPCAO_IDT. O incidente tem foto, mas o modelo nao a le — le a descricao.
+    """
+    com_extracao = f"""
+        SELECT r.recepcao_idt, json_extract_scalar(r.conteudo_json_txt, '$.descricao')
+        FROM iceberg.bronze.recepcao_bruta r
+        LEFT JOIN iceberg.bronze.extracao i ON i.recepcao_idt = r.recepcao_idt
+                                           AND i.prompt_versao_cod = '{LLM_PROMPT_VERSAO_INCIDENTE}'
+        WHERE r.sistema_origem_cod = 'C2_B' AND r.origem_uri_txt LIKE '%/incidente/%'
+          AND i.extracao_idt IS NULL
+        ORDER BY r.recepcao_idt
+    """
+    sem_extracao = """
+        SELECT r.recepcao_idt, json_extract_scalar(r.conteudo_json_txt, '$.descricao')
+        FROM iceberg.bronze.recepcao_bruta r
+        WHERE r.sistema_origem_cod = 'C2_B' AND r.origem_uri_txt LIKE '%/incidente/%'
+        ORDER BY r.recepcao_idt
+    """
+    return consultar(com_extracao, sem_extracao)
+
+
+def instrucao_incidente() -> str:
+    """O pedido do incidente, montado do modelo canonico como o do relato.
+
+    So uma chave, TIPO_COD: a prioridade o operador ja escolheu em campo proprio.
+    """
+    modelo = yaml.safe_load(open(f"{CANONICO}/modelo_canonico.yaml", encoding="utf-8"))
+    receita = modelo["fontes"]["C2_B"]["entidades"]["incidente"]
+    valores = modelo["dominios"]["tipo_evento"]["valores"]
+    lista = "\n".join(f"  {k:22s} {v.get('quando', v.get('rotulo', ''))}"
+                      for k, v in valores.items() if k in receita["tipos_possiveis"])
+    return (
+        f"Voce le REGISTROS DE INCIDENTE. {receita['documento']}\n\n"
+        "Responda so um JSON com exatamente esta chave:\n\n"
+        "\"TIPO_COD\" — o que o registro descreve. Use SO um destes:\n"
+        f"{lista}\n\n"
+        "Se o texto nao permitir decidir, devolva null. Nunca invente valor fora dos listados.\n"
+    )
+
+
+def extrair_incidentes():
+    """Cada incidente vira uma linha em EXTRACAO ligada ao registro, nao a foto."""
+
+    prompt_base = instrucao_incidente()
+    pendentes_ = incidentes_sem_interpretacao()
+    print(f"incidentes sem interpretacao: {len(pendentes_)}")
+    if pendentes_:
+        registrar_ajuste(LLM_PROMPT_VERSAO_INCIDENTE, "ollama", LLM_OPCOES, prompt_base)
+
+    linhas = []
+    for recepcao_idt, texto in pendentes_:
+        inicio = time.perf_counter()
+        agora = datetime.now(timezone.utc)
+        try:
+            resposta = perguntar(prompt_base + f"\nINCIDENTE: {texto}\n")
+            json.loads(resposta)        # so aceita o que e JSON de verdade
+            saida, status = resposta, "OK"
+        except Exception as erro:
+            saida, status = None, "FALHA"
+            print(f"FALHA {recepcao_idt}: {erro}")
+        idt = "ext_" + hashlib.sha256(
+            f"{recepcao_idt}|{LLM_MODELO}|{agora.isoformat()}".encode()).hexdigest()[:16]
+        linhas.append((idt, None, recepcao_idt, None, "S", "ollama", LLM_MODELO,
+                       LLM_PROMPT_VERSAO_INCIDENTE, saida,
+                       round(time.perf_counter() - inicio, 3), status, agora))
+        if len(linhas) == LOTE:
+            gravar(linhas, "INCIDENTE", f"ollama/{LLM_MODELO}")
+            linhas = []
+
+    if linhas or not pendentes_:
+        gravar(linhas, "INCIDENTE", f"ollama/{LLM_MODELO}")
+
+
 def conferir_pendentes() -> str:
     quantos = {"PLANILHA": len(pendentes("PLANILHA")),
                "PDF": len(pendentes("PDF", DOCLING_AJUSTE)),
                "AUDIO": len(pendentes("AUDIO", VOZ_VOCABULARIO))}
     quantos["transcricoes a interpretar"] = len(transcricoes_sem_interpretacao())
     quantos["relatos a interpretar"] = len(relatos_sem_interpretacao())
+    quantos["incidentes a interpretar"] = len(incidentes_sem_interpretacao())
     print("pendente:", quantos)
     return "planilha" if sum(quantos.values()) else "nada_a_fazer"
 
@@ -681,5 +760,17 @@ with DAG(
         ),
     )
 
+    incidente = PythonOperator(
+        task_id="incidente",
+        python_callable=extrair_incidentes,
+        # como no relato: a entrada e o registro bruto (a descricao), nao a foto
+        on_success_callback=linhagem(
+            le=["bronze.recepcao_bruta", "bronze.ajuste_extracao"], escreve=["bronze.extracao"],
+            colunas={"saida_txt": [("bronze.recepcao_bruta", "conteudo_json_txt")],
+                     "recepcao_idt": [("bronze.recepcao_bruta", "recepcao_idt")],
+                     "prompt_versao_cod": [("bronze.ajuste_extracao", "prompt_versao_cod")]},
+        ),
+    )
+
     conferir >> [planilha, nada_a_fazer]
-    planilha >> tabela >> voz >> texto >> relato
+    planilha >> tabela >> voz >> texto >> relato >> incidente

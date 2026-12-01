@@ -8,7 +8,10 @@ modelo respondeu com o gabarito do gerador, dados_sinteticos/verdade/fatos.csv.
 
 O que se mede, e o que NAO se mede
   - Os relatos que narram um fato do cenario (fontes com C2B_RELATO) tem tipo e
-    prioridade no gabarito. Sao a amostra do acerto — 22 relatos.
+    prioridade no gabarito. Sao a amostra do acerto. Desde 01/12/2026 o relato e o
+    curso normal da operacao, e so chega a ele o fato que o operador registrou no
+    canal errado (defeito fato_no_canal_errado): a amostra e pequena (5 no corpus
+    padrao). O acerto do incidente esta em scripts/medir_acerto_incidente.py.
   - Os demais sao relatos de rotina. O gerador nao lhes da tipo; a prioridade e
     ROTINA por construcao, e so ela e conferida.
   - O corpus e sintetico, com gabarito conhecido: mostra que a extracao faz o que
@@ -77,7 +80,8 @@ def trino(sql: str) -> list:
 def versoes() -> dict:
     """{versao: snapshot} — as que estao na tabela hoje (snapshot None) e as apagadas."""
     hoje = {l["prompt_versao_cod"]: None for l in trino(
-        "SELECT DISTINCT prompt_versao_cod FROM iceberg.bronze.extracao WHERE recepcao_idt IS NOT NULL")}
+        "SELECT DISTINCT prompt_versao_cod FROM iceberg.bronze.extracao "
+        "WHERE recepcao_idt IS NOT NULL AND prompt_versao_cod LIKE 'relato-%'")}   # o incidente tem script proprio
     # um `docker compose down -v` apaga os snapshots: a versao some da medicao em vez de derrubar o script
     existem = {l["snapshot_id"] for l in trino('SELECT snapshot_id FROM iceberg.bronze."extracao$snapshots"')}
     apagadas = {v: s for v, s in SNAPSHOTS.items() if s in existem}

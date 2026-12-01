@@ -21,6 +21,9 @@ from datetime import timedelta
 from comum import Contexto, iso, jitter, local
 
 # tipo -> (funcao de combate, peso no sorteio, fontes candidatas [a primeira e obrigatoria])
+# O C2B_RELATO continua nas listas de proposito: tira-lo mudaria os sorteios e,
+# com eles, os 60 fatos. Quem tira o fato do relato e trocar_canal_c2b(), depois
+# do sorteio.
 TIPOS = {
     "AVISTAMENTO_INIMIGO": ("INTELIGENCIA", 5, ["VOZ", "C2B_RELATO"]),
     "AVISTAMENTO":         ("INTELIGENCIA", 3, ["C2B_RELATO", "VOZ"]),
@@ -161,6 +164,31 @@ def gerar_cenario(ctx: Contexto, n_fatos: int | None = None) -> list[Fato]:
     fatos.sort(key=lambda f: f.hora)
     ctx.fatos = fatos
     return fatos
+
+
+# Os dois canais do C2_B tem papeis diferentes (nota_2026_12_01 do modelo canonico):
+# o relato e o curso normal da operacao, e o incidente e o problema que pede decisao
+# ou apoio. Todo fato sorteado para o relato passa para o incidente, salvo alguns,
+# que ficam no relato como erro do operador (o defeito fato_no_canal_errado, que
+# gerar_c2b.py registra). A troca e feita DEPOIS do sorteio e com um gerador de
+# numeros proprio, para nao mexer nos fatos nem nos sorteios das outras fontes.
+def trocar_canal_c2b(ctx: Contexto, n_erros: int = 5) -> None:
+    import random
+    no_relato = [f for f in ctx.fatos if "C2B_RELATO" in f.fontes]
+    # so fica no relato o fato que nao foi tambem ao incidente: ai o erro e de canal
+    candidatos = [f for f in no_relato if "C2B_INCIDENTE" not in f.fontes]
+    sorteio = random.Random(f"{ctx.seed}-canal-c2b")
+    erros = sorteio.sample(candidatos, k=min(ctx.n(n_erros), len(candidatos)))
+    ctx.canal_errado = {f.fato_id for f in erros}
+    for f in no_relato:
+        if f.fato_id in ctx.canal_errado:
+            continue
+        fontes = []
+        for x in f.fontes:
+            x = "C2B_INCIDENTE" if x == "C2B_RELATO" else x
+            if x not in fontes:
+                fontes.append(x)
+        f.fontes = fontes
 
 
 # Grava em verdade/ os fatos, os defeitos plantados, o gabarito e o resumo por fonte.
