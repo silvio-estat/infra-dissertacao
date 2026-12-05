@@ -1,0 +1,64 @@
+fonte,arquivo,tipo,descricao
+C2_A,landing/perseu_2024/c2a/posicao/posicao_2024-11-26T10_reenvio.json,arquivo_reenviado,"copia byte a byte de posicao_2024-11-26T10.json; mesmo hash, nao deve gerar linha nova"
+C2_A,landing/perseu_2024/c2a/posicao/posicao_2024-11-27T14_parcial.json,lote_truncado,"transmissao interrompida: o JSON para no meio de um registro e nao abre. O lote inteiro chegou depois, com outro nome — os dados nao se perderam"
+C2_A,landing/posicao_sem_pasta.json,arquivo_fora_da_convencao,"lote correto, mas na raiz de landing/, sem <operacao>/<fonte>/: a ingestao nao consegue atribuir fonte nem operacao e recusa"
+C2_B,landing/perseu_2024/c2b/relato/relato_10048.json,fato_no_canal_errado,"fato F028 registrado como relato, e nao como incidente"
+C2_B,landing/perseu_2024/c2b/relato/relato_10049.json,fato_no_canal_errado,"fato F039 registrado como relato, e nao como incidente"
+C2_B,landing/perseu_2024/c2b/relato/relato_10080.json,fato_no_canal_errado,"fato F013 registrado como relato, e nao como incidente"
+C2_B,landing/perseu_2024/c2b/relato/relato_10244.json,fato_no_canal_errado,"fato F046 registrado como relato, e nao como incidente"
+C2_B,landing/perseu_2024/c2b/relato/relato_10283.json,fato_no_canal_errado,"fato F012 registrado como relato, e nao como incidente"
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0008.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0013.jpg,exif_divergente,GPS da foto a varios km da coordenada digitada
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0016.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0017.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0020.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0022.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0024.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0025.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0027.jpg,exif_divergente,GPS da foto a varios km da coordenada digitada
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0033.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0042.jpg,exif_divergente,GPS da foto a varios km da coordenada digitada
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0046.jpg,exif_divergente,GPS da foto a varios km da coordenada digitada
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0052.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0053.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0060.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0062.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0067.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0071.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0072.jpg,exif_divergente,GPS da foto a varios km da coordenada digitada
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0074.jpg,exif_divergente,GPS da foto a varios km da coordenada digitada
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0078.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0080.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0082.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0084.jpg,exif_divergente,GPS da foto a varios km da coordenada digitada
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0085.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0092.jpg,sem_exif,foto encaminhada por app de mensagem: sem GPS nem data no EXIF
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0095.jpg,exif_divergente,GPS da foto a varios km da coordenada digitada
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0098.jpg,exif_divergente,GPS da foto a varios km da coordenada digitada
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0101.jpg,foto_reenviada,"mesma foto de incidente_0054.jpg anexada por outra fracao; um binario, dois eventos"
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0102.jpg,foto_reenviada,"mesma foto de incidente_0018.jpg anexada por outra fracao; um binario, dois eventos"
+C2_B,landing/perseu_2024/c2b/incidente/incidente_0103.jpg,foto_reenviada,"mesma foto de incidente_0068.jpg anexada por outra fracao; um binario, dois eventos"
+RELPER,GAC51 2024-11-25 MATUTINO GAC51B2,abreviatura_trocada,'Fuz' (Fuzileiro) escrito no lugar de 'Fz' (Fuzil): material vira pessoal
+RELPER,BI513 2024-11-26 VESPERTINO,turno_ausente,a OM nao remeteu o relatorio deste turno; a ausencia e dado
+RELPER,COM51 2024-11-27 MATUTINO,turno_ausente,a OM nao remeteu o relatorio deste turno; a ausencia e dado
+RELPER,BI512 2024-11-27 VESPERTINO,turno_ausente,a OM nao remeteu o relatorio deste turno; a ausencia e dado
+RELPER,landing/perseu_2023/relper/relper_bi511_2024-11-28_matutino.xlsx,pasta_errada,arquivo pousou em landing/perseu_2023/; o sidecar diz PERSEU_2024
+RELPER,BI512 2024-11-29 MATUTINO,turno_ausente,a OM nao remeteu o relatorio deste turno; a ausencia e dado
+RELPER,BI513 2024-11-29 MATUTINO,turno_ausente,a OM nao remeteu o relatorio deste turno; a ausencia e dado
+RELPER,GAC51 2024-11-29 VESPERTINO,turno_ausente,a OM nao remeteu o relatorio deste turno; a ausencia e dado
+RELPER,BI511 2024-11-30 MATUTINO BI511C3,abreviatura_trocada,'Fuz' (Fuzileiro) escrito no lugar de 'Fz' (Fuzil): material vira pessoal
+RELPER,BI511 2024-11-30 VESPERTINO BI511CAP,abreviatura_trocada,'Fuz' (Fuzileiro) escrito no lugar de 'Fz' (Fuzil): material vira pessoal
+RELPER,BI513 2024-11-30 VESPERTINO,turno_ausente,a OM nao remeteu o relatorio deste turno; a ausencia e dado
+RELPER,GAC51 2024-11-30 VESPERTINO GAC51B1,abreviatura_trocada,'Fuz' (Fuzileiro) escrito no lugar de 'Fz' (Fuzil): material vira pessoal
+RELPER,BI513 2024-12-01 MATUTINO BI513C1,abreviatura_trocada,'Fuz' (Fuzileiro) escrito no lugar de 'Fz' (Fuzil): material vira pessoal
+RELPER,BI513 2024-12-02 MATUTINO BI513C3,abreviatura_trocada,'Fuz' (Fuzileiro) escrito no lugar de 'Fz' (Fuzil): material vira pessoal
+RELPER,COM51 2024-12-02 MATUTINO COM51PC2,abreviatura_trocada,'Fuz' (Fuzileiro) escrito no lugar de 'Fz' (Fuzil): material vira pessoal
+RELPER,BI512 2024-12-02 VESPERTINO BI512C1,abreviatura_trocada,'Fuz' (Fuzileiro) escrito no lugar de 'Fz' (Fuzil): material vira pessoal
+RELPER,ENG51 2024-12-03 MATUTINO ENG51P1,abreviatura_trocada,'Fuz' (Fuzileiro) escrito no lugar de 'Fz' (Fuzil): material vira pessoal
+RELPER,COM51 2024-12-03 MATUTINO COM51PCAP,grafia_ambigua,'Pel C' e o comeco de 3 siglas da OM: a linha nao tem dono certo
+RELPER,BI511 2024-12-04 VESPERTINO,turno_ausente,a OM nao remeteu o relatorio deste turno; a ausencia e dado
+RELPER,BI513 2024-12-05 MATUTINO,turno_ausente,a OM nao remeteu o relatorio deste turno; a ausencia e dado
+RELPER,COM51 2024-12-05 MATUTINO COM51PCAP,grafia_ambigua,'Pel C' e o comeco de 3 siglas da OM: a linha nao tem dono certo
+RELPER,GAC51 2024-12-05 VESPERTINO,turno_ausente,a OM nao remeteu o relatorio deste turno; a ausencia e dado
+RELPER,CAV51 2024-12-05 VESPERTINO,turno_ausente,a OM nao remeteu o relatorio deste turno; a ausencia e dado
+RELPER,COM51 2024-12-05 VESPERTINO COM51PCAP,abreviatura_trocada,'Fuz' (Fuzileiro) escrito no lugar de 'Fz' (Fuzil): material vira pessoal

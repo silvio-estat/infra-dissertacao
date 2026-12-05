@@ -1,0 +1,35 @@
+{
+  "C2_A": {
+    "posicao": {
+      "registros": 37312,
+      "arquivos": 179
+    },
+    "mcc": {
+      "registros": 200,
+      "arquivos": 8
+    }
+  },
+  "C2_B": {
+    "relato": {
+      "registros": 300,
+      "arquivos": 300
+    },
+    "incidente": {
+      "registros": 103,
+      "arquivos": 206
+    }
+  },
+  "RELPER": {
+    "arquivos_binarios": 155,
+    "linhas": 508,
+    "turnos_ausentes": 11
+  },
+  "FOGOS": {
+    "relatorios": 30,
+    "informes_1a_parte": 86
+  },
+  "VOZ": {
+    "mensagens": 150,
+    "audio_segundos": 1607
+  }
+}

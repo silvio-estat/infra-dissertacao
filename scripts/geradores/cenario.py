@@ -210,6 +210,11 @@ def salvar_verdade(ctx: Contexto):
         w = csv.DictWriter(fh, fieldnames=["fonte", "arquivo", "chave", "valor"])
         w.writeheader()
         w.writerows(ctx.gabarito)
+    # Sem indentacao e sem quebra de linha final, como o relper_pdf_valores.json de
+    # 05/12/2026 (feito a parte, antes de o gerador gravar): o mesmo md5.
+    for nome, conteudo in ctx.gabarito_json.items():
+        with open(ctx.verdade / nome, "w", encoding="utf-8") as fh:
+            json.dump(conteudo, fh, ensure_ascii=False, default=str)
     (ctx.verdade / "resumo.json").write_text(
         json.dumps(ctx.resumo, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 

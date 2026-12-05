@@ -153,6 +153,10 @@ def gerar(ctx: Contexto) -> dict:
     estados = {u["UNIDADE_COD"]: _estado_inicial(ctx, u) for om in oms for u in _linhas_da_om(ctx, om["UNIDADE_COD"])}
     arquivos, linhas_total, ausentes = 0, 0, 0
     defeito_pasta_feito = False
+    # gabaritos: o que foi escrito em cada PDF (o OCR le de volta) e a unidade de
+    # cada linha de cada arquivo (a celula 'Fracao' e digitada a mao, em grafias varias)
+    pdf_valores = ctx.gabarito_json.setdefault("relper_pdf_valores.json", [])
+    unidades_linha = ctx.gabarito_json.setdefault("relper_unidades.json", {})
     for dia in ctx.operacao.dias:
         for turno, hora in TURNOS:
             for om in oms:
@@ -204,6 +208,9 @@ def gerar(ctx: Contexto) -> dict:
                     _xlsx(caminho, om["UNIDADE_SIGLA"], data_txt, turno, cabecalho, linhas)
                 else:
                     _pdf(ctx, caminho, om["UNIDADE_SIGLA"], data_txt, turno, cabecalho, linhas)
+                    pdf_valores.append({"nome": nome, "cab": cabecalho, "linhas": linhas,
+                                        "uns": [u["UNIDADE_COD"] for u in unidades]})
+                unidades_linha[nome] = [u["UNIDADE_COD"] for u in unidades]
                 escrever_sidecar(caminho, sidecar)
                 arquivos += 1
 
@@ -215,6 +222,9 @@ def gerar(ctx: Contexto) -> dict:
                 if ext == "xlsx" and rng.random() < 0.12:
                     gemeo = caminho.with_name(caminho.stem + "_digitalizado.pdf")
                     _pdf(ctx, gemeo, om["UNIDADE_SIGLA"], data_txt, turno, cabecalho, linhas)
+                    pdf_valores.append({"nome": gemeo.name, "cab": cabecalho, "linhas": linhas,
+                                        "uns": [u["UNIDADE_COD"] for u in unidades]})
+                    unidades_linha[gemeo.name] = [u["UNIDADE_COD"] for u in unidades]
                     escrever_sidecar(gemeo, sidecar)
                     ctx.registrar_gabarito("RELPER", gemeo.relative_to(ctx.saida),
                                            "planilha_equivalente", caminho.relative_to(ctx.saida))

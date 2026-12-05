@@ -376,6 +376,9 @@ class Contexto:
         self.fatos: list = []
         self.defeitos: list[dict] = []
         self.gabarito: list[dict] = []
+        # Gabaritos que nao cabem em gabarito.csv (chave/valor): {nome do arquivo em
+        # verdade/: conteudo}. Ex.: o que foi escrito em cada RELPER em PDF.
+        self.gabarito_json: dict = {}
         self.resumo: dict = {}
 
     # --- unidades ---------------------------------------------------------

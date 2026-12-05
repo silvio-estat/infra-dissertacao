@@ -126,17 +126,26 @@ def gerar(ctx: Contexto) -> dict:
     relatorios.sort(key=lambda r: r[0])
     fr_inf = [u for u in ctx.por_escalao("FR") if u["UNIDADE_COD"].startswith("BI")]
     total_linhas = 0
+    # gabarito: hora e lugar de cada informe da 1a parte, na ordem das linhas do PDF.
+    # O PDF so mostra o grupo data-hora (minuto) e a forma decametrica (10 m).
+    informes = ctx.gabarito_json.setdefault("fogos_informes.json", {})
     for nr, (dia, fatos) in enumerate(relatorios, start=1):
         t = local(dia, rng.randint(8, 22), rng.randint(0, 59))
-        p1 = []
+        p1, verdade_p1 = [], []
+
+        # Uma linha da 1a parte, com o que o gerador sabia dela guardado ao lado.
+        def informe(t_inf, lat, lon, fracao_sigla, prioridade, fato_id=""):
+            p1.append(_linha_parte1(ctx, t_inf, lat, lon, fracao_sigla, prioridade))
+            verdade_p1.append({"hora": iso(t_inf), "lat": lat, "lon": lon, "fracao_sigla": fracao_sigla,
+                               "prioridade": prioridade, "fato_id": fato_id})
         for f in fatos:
-            p1.append(_linha_parte1(ctx, f.hora_dt, f.lat, f.lon, ctx.sigla(f.unidade_cod), f.prioridade_cod))
+            informe(f.hora_dt, f.lat, f.lon, ctx.sigla(f.unidade_cod), f.prioridade_cod, f.fato_id)
         for _ in range(rng.randint(max(0, 2 - len(p1)), max(0, 4 - len(p1)))):   # 2 a 4 informes por relatorio
             u = rng.choice(fr_inf)
             lugar = rng.choice(ctx.locais(ctx.om_de(u["UNIDADE_COD"])) or ctx.gazetteer)
             lat, lon = jitter(lugar["lat"], lugar["lon"], 1.0, rng)
-            p1.append(_linha_parte1(ctx, t - timedelta(hours=rng.randint(1, 9)), lat, lon, u["UNIDADE_SIGLA"],
-                                    rng.choice(["ROTINA", "PRIORITARIO", "URGENTE"])))
+            informe(t - timedelta(hours=rng.randint(1, 9)), lat, lon, u["UNIDADE_SIGLA"],
+                    rng.choice(["ROTINA", "PRIORITARIO", "URGENTE"]))
         p2 = []
         for _ in range(rng.randint(0, 2)):
             lugar = rng.choice(ctx.gazetteer)
@@ -146,6 +155,7 @@ def gerar(ctx: Contexto) -> dict:
                rng.choice(["Pecas de Mrt Ini Dest", "Bateria Ini Ntz", "Alvo Ntz 60%", "Sem efeito observado"])]]
         caminho = pasta / f"relatorio_bombardeio_{nr:03d}_{dia.isoformat()}.pdf"
         salvar_pdf(_desenhar(ctx, nr, t, p1, p2, p3), caminho)
+        informes[caminho.name] = verdade_p1
         escrever_sidecar(caminho, {"operacao": ctx.operacao.cod, "origem": ARTILHARIA_SIGLA, "data_hora": iso(t), "nr": f"RB Nr {nr:02d}"})
         total_linhas += len(p1)
     r = {"relatorios": len(relatorios), "informes_1a_parte": total_linhas}
