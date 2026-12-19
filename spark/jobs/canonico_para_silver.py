@@ -973,7 +973,11 @@ def _origem_dos_campos_extraidos(spark, fonte):
         SELECT a.ARQUIVO_IDT, r.RECEPCAO_IDT, i.EXTRACAO_IDT, r.RECEBIMENTO_DATA,
                a.CAPTURA_GEOMETRIA_WKT, a.CAPTURA_DATA,
                from_json(r.CONTEUDO_JSON_TXT, 'map<string,string>') AS SIDECAR,
-               from_json(i.SAIDA_TXT, 'map<string,string>') AS CAMPOS,
+               -- os campos que o modelo de linguagem montou, mais a transcricao
+               -- que ele leu (a saida do transcritor), para o de/para apontar
+               -- para a fala como foi transcrita (nota_2026_12_05)
+               map_concat(from_json(i.SAIDA_TXT, 'map<string,string>'),
+                          map('transcricao', get_json_object(o.SAIDA_TXT, '$.texto'))) AS CAMPOS,
                CAST(NULL AS STRING) AS SOBRA_JSON,
                CAST(NULL AS STRING) AS FORMULARIO_VERSAO,
                -- a cadeia de IA, da ultima leitura para a primeira: o modelo de

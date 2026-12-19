@@ -35,7 +35,7 @@ metadados:
   # atualizado_em NAO e enfeite: e a trava da Silver (nota_2026_11_17). Toda
   # mudanca que altera o resultado de uma receita exige uma nota nova e esta
   # data atualizada, ou o job da Silver para.
-  atualizado_em: 2026-12-01
+  atualizado_em: 2026-12-05
   nota: >-
     Versao 3 remove a fonte SIM — o simulador de funcoes de combate, que nao
     correspondia a sistema nenhum do ambiente real. Seus oito tipos foram
@@ -328,6 +328,17 @@ metadados:
     pedido do relato passa a relato-v7. No gerador, os fatos sao sorteados como
     antes e a troca de canal e feita depois do sorteio, o que preserva os 60
     fatos; o corpus e regerado inteiro.
+  nota_2026_12_05: >-
+    Na VOZ, RELATO_TXT passa a receber a transcricao, como o modelo promete
+    ('saida do reconhecimento de fala'). Ate aqui recebia o campo 'texto' que o
+    modelo de linguagem devolve junto com codinome e lugar, e em 91 dos 150
+    audios esse texto nao era a transcricao: o modelo encurtava ou reescrevia a
+    fala. A transcricao ja estava na Bronze (a EXTRACAO do transcritor, para a
+    qual a do modelo de linguagem aponta em EXTRACAO_ORIGEM_IDT); o job agora a
+    junta aos campos com o nome 'transcricao'. Nenhuma leitura nova: nem
+    transcritor nem modelo de linguagem rodam de novo. A busca do codinome na
+    propria fala (procurar_em) continua no 'texto' do modelo de linguagem, para
+    nao mudar o tipo de nenhum evento nesta correcao.
 
 
 # =============================================================================
@@ -1753,8 +1764,8 @@ fontes:
           estacao:          {campo: UNIDADE_REPORTANTE_COD, transformacao: referencia, referencia: REF_UNIDADE,
                              observacao: "unidade dona do radio, pela sigla, como o gravador a cadastra"}
         campos:
-          texto:    {campo: RELATO_TXT, transformacao: direto,
-                     observacao: "saida do reconhecimento de fala. Os codinomes sao palavras raras: o transcritor recebe a lista de codinomes e lugares como vocabulario inicial (initial_prompt), e essa lista e versionada em EXTRACAO.PROMPT_VERSAO_COD como qualquer prompt."}
+          transcricao: {campo: RELATO_TXT, transformacao: direto,
+                     observacao: "saida do reconhecimento de fala, como o transcritor a escreveu (nota_2026_12_05): o job junta a transcricao aos campos do modelo de linguagem com o nome 'transcricao'. Antes vinha do campo 'texto' que o modelo de linguagem devolve, que as vezes e uma copia encurtada da fala. Os codinomes sao palavras raras: o transcritor recebe a lista de codinomes e lugares como vocabulario inicial (initial_prompt), e essa lista e versionada em EXTRACAO.PROMPT_VERSAO_COD como qualquer prompt."}
           codinome: {campo: TIPO_COD, transformacao: dominio, dominio: tipo_evento, procurar_em: texto,
                      procurar_palavras: [tordilho, potro, cavalo, brasa, bigorna, martelo, tambor],
                      observacao: "'cavalo' casa com o sinonimo de AVISTAMENTO_INIMIGO. Se o modelo de linguagem devolve codinome nulo, procura-se um dos codinomes de radio (procurar_palavras) na propria transcricao, como palavra inteira e aceitando plural (procurar_em, regra fixa sem IA). Motivo (26/09): em 12 audios o modelo deixou o codinome nulo com 'cavalos' ou 'tambor' escritos no texto — o pedido era copiar da lista, e o plural nao e copia exata. A regra recupera 4; os demais tinham o codinome estragado pelo transcritor ('Brasembr' por 'brasa em BR') e ficam nulos."}
