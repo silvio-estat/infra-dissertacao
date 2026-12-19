@@ -11,6 +11,39 @@ informações** e deixa a origem de cada valor rastreável para quem confere. Um
 acerto de 95% não é "a IA erra 5%"; é "o cruzamento que levaria horas sai em
 minutos, e os 5% são localizáveis".
 
+## Incidente do C2_B com tipo lido pelo modelo de linguagem (01/dez/2026)
+
+- **O que mudou.** Até aqui o incidente do C2_B recebia `TIPO_COD` constante
+  `INCIDENTE`: um obstáculo ou um avistamento registrado nesse canal virava
+  incidente, e o mesmo fato saía com tipos diferentes conforme a fonte. Agora o
+  qwen lê a descrição (`incidente-v1`). Medido nos 36 fatos com gabarito: **33/36
+  (92%; IC 95% 78–97)**. Os 3 erros são "artefato suspeito encontrado na via"
+  (2 vezes) e "embarcação não identificada no curso d'água", todos lidos como
+  `OBSTACULO`. Ver `nota_2026_12_01` do modelo canônico.
+- **Relato no canal errado.** O gerador deixa 5 fatos no relato, como erro do
+  operador (`fato_no_canal_errado`). O qwen (`relato-v7`) recuperou o tipo de 4.
+  O que escapou: "viatura blindada da força oponente" lida como `AVISTAMENTO`.
+- **"ROTINA" no tipo, de novo.** 44 dos 295 relatos de rotina voltaram com
+  `TIPO_COD = "ROTINA"`, que é valor de prioridade. A conversão `dominio` não acha
+  o valor e grava o tipo nulo, como deve. É o mesmo erro da `relato-v2` (30
+  casos), que a v3 tinha baixado para 2. A `relato-v7` só acrescentou `OBSTACULO`
+  à lista e mudou o `quando` de `INCIDENTE`, e isso bastou para o modelo voltar a
+  confundir as listas. Não se calibrou o prompt: a extração precisa ser
+  suficiente, e o erro aparece no dado como lacuna, não como palpite.
+- **O OCR grudou o efetivo no nome da fração.** No RELPER escaneado do CAV51
+  (turnos de 28/11 vespertino e 04/12 matutino), o Docling leu a célula da fração
+  como "30 Pel Cav Mec/51o Esqd Ca 28": o efetivo da coluna vizinha veio junto. A
+  sigla não casa, e a linha do 3º Pel some daquele relatório. O teste
+  `relper_todas_subunidades` acusou as duas linhas, ao lado das 2 plantadas
+  (`grafia_ambigua`). É o caso que a descrição do teste antecipava ("o OCR pulou
+  uma linha da tabela"): erro de IA apanhado pela ordem de batalha.
+- **Mudar o canal mudou o resto do corpus.** O gerador usa uma única sequência de
+  sorteios. A troca de canal foi feita depois do sorteio dos fatos, com um
+  gerador próprio, e os 60 fatos ficaram iguais campo a campo. Mas, como nascem
+  incidentes e relatos em quantidade diferente, tudo o que vem depois do C2_B
+  (fotos, RELPER, FOGOS, VOZ) foi sorteado de novo: defeitos 65 → 63, turnos
+  ausentes 18 → 11. Só o C2_A, gerado antes, saiu idêntico.
+
 ## Silver: a hora do C2_B ficou 3 horas adiantada (15/set/2026)
 
 - **Achado ao validar a corroboração da Gold-PITCIC contra o gabarito.** Dos 9
