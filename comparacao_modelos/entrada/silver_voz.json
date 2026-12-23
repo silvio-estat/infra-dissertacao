@@ -1,0 +1,752 @@
+[
+ {
+  "nome": "msg_0037_20241128_0159.wav",
+  "tipo": "POSICAO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0026_20241127_0230.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0065_20241129_2032.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0100_20241202_1916.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0109_20241203_0811.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0061_20241129_1746.wav",
+  "tipo": "AVISTAMENTO_INIMIGO",
+  "prio": "URGENTE"
+ },
+ {
+  "nome": "msg_0080_20241130_2114.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0098_20241202_1652.wav",
+  "tipo": "AVISTAMENTO_INIMIGO",
+  "prio": "URGENTE"
+ },
+ {
+  "nome": "msg_0147_20241205_2056.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0130_20241204_1604.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0127_20241204_1343.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0009_20241125_1657.wav",
+  "tipo": "AVISTAMENTO_INIMIGO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0073_20241130_1226.wav",
+  "tipo": "POSICAO",
+  "prio": "URGENTE"
+ },
+ {
+  "nome": "msg_0129_20241204_1440.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0116_20241203_1820.wav",
+  "tipo": null,
+  "prio": null
+ },
+ {
+  "nome": "msg_0008_20241125_1444.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0086_20241201_1130.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0045_20241128_1642.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0021_20241126_1950.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0076_20241130_1540.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0075_20241130_1241.wav",
+  "tipo": "POSICAO",
+  "prio": "URGENTE"
+ },
+ {
+  "nome": "msg_0030_20241127_1518.wav",
+  "tipo": "AVISTAMENTO_INIMIGO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0066_20241129_2249.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0136_20241204_1958.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0083_20241201_0828.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0001_20241125_0932.wav",
+  "tipo": null,
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0056_20241129_1202.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0020_20241126_1821.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0150_20241206_0055.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0113_20241203_1524.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0062_20241129_1750.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0132_20241204_1741.wav",
+  "tipo": "POSICAO",
+  "prio": "ROTINA"
+ },
+ {
+  "nome": "msg_0095_20241202_1212.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0108_20241203_0135.wav",
+  "tipo": "OBSTACULO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0041_20241128_1224.wav",
+  "tipo": "INCIDENTE",
+  "prio": null
+ },
+ {
+  "nome": "msg_0067_20241129_2256.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0033_20241127_1935.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0006_20241125_1302.wav",
+  "tipo": "POSICAO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0043_20241128_1318.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0118_20241203_2105.wav",
+  "tipo": "POSICAO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0123_20241204_1106.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0002_20241125_1023.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0081_20241130_2119.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0090_20241201_2030.wav",
+  "tipo": "OBSTACULO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0087_20241201_1444.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0024_20241126_2248.wav",
+  "tipo": "POSICAO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0036_20241128_0152.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0047_20241128_2118.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0133_20241204_1814.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0093_20241202_0209.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0079_20241130_2043.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0025_20241126_2359.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0039_20241128_0834.wav",
+  "tipo": "AVISTAMENTO_INIMIGO",
+  "prio": "URGENTE"
+ },
+ {
+  "nome": "msg_0010_20241125_1753.wav",
+  "tipo": "MISSAO_TIRO",
+  "prio": "URGENTE"
+ },
+ {
+  "nome": "msg_0135_20241204_1851.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0053_20241129_0959.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0120_20241203_2359.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0051_20241129_0915.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0017_20241126_1608.wav",
+  "tipo": null,
+  "prio": null
+ },
+ {
+  "nome": "msg_0011_20241125_2338.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0016_20241126_1505.wav",
+  "tipo": "AVISTAMENTO_INIMIGO",
+  "prio": "URGENTE"
+ },
+ {
+  "nome": "msg_0121_20241204_0116.wav",
+  "tipo": null,
+  "prio": null
+ },
+ {
+  "nome": "msg_0040_20241128_1100.wav",
+  "tipo": null,
+  "prio": null
+ },
+ {
+  "nome": "msg_0022_20241126_2104.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0048_20241128_2302.wav",
+  "tipo": "MISSAO_TIRO",
+  "prio": "URGENTE"
+ },
+ {
+  "nome": "msg_0145_20241205_1758.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0114_20241203_1541.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0104_20241202_2315.wav",
+  "tipo": "BOMBARDEIO_INIMIGO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0141_20241205_1138.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0055_20241129_1045.wav",
+  "tipo": null,
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0031_20241127_1821.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0097_20241202_1602.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0089_20241201_1736.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0149_20241205_2141.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0126_20241204_1254.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0023_20241126_2115.wav",
+  "tipo": null,
+  "prio": "URGENTE"
+ },
+ {
+  "nome": "msg_0034_20241127_2009.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0142_20241205_1329.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0103_20241202_2142.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0050_20241129_0248.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0027_20241127_0235.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0069_20241130_0025.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0019_20241126_1705.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0063_20241129_1928.wav",
+  "tipo": null,
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0078_20241130_1948.wav",
+  "tipo": "AVISTAMENTO_INIMIGO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0012_20241126_0043.wav",
+  "tipo": "POSICAO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0054_20241129_1007.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0102_20241202_2132.wav",
+  "tipo": "MISSAO_TIRO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0068_20241129_2357.wav",
+  "tipo": "AVISTAMENTO_INIMIGO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0057_20241129_1239.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0077_20241130_1715.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0028_20241127_1502.wav",
+  "tipo": "OBSTACULO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0101_20241202_2105.wav",
+  "tipo": "POSICAO",
+  "prio": "ROTINA"
+ },
+ {
+  "nome": "msg_0029_20241127_1504.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0138_20241204_2213.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0035_20241127_2023.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0139_20241205_0134.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0005_20241125_1244.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0084_20241201_1058.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0125_20241204_1157.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0131_20241204_1615.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0092_20241202_0008.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0143_20241205_1339.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0003_20241125_1052.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0119_20241203_2200.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0018_20241126_1644.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0085_20241201_1102.wav",
+  "tipo": "MISSAO_TIRO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0111_20241203_1153.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0058_20241129_1254.wav",
+  "tipo": null,
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0049_20241129_0129.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0144_20241205_1702.wav",
+  "tipo": "BOMBARDEIO_INIMIGO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0072_20241130_0954.wav",
+  "tipo": null,
+  "prio": null
+ },
+ {
+  "nome": "msg_0094_20241202_1104.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0099_20241202_1730.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0042_20241128_1311.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0091_20241201_2343.wav",
+  "tipo": null,
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0064_20241129_1950.wav",
+  "tipo": "POSICAO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0014_20241126_1351.wav",
+  "tipo": "POSICAO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0013_20241126_0115.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0071_20241130_0928.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0015_20241126_1456.wav",
+  "tipo": "AVISTAMENTO_INIMIGO",
+  "prio": "URGENTE"
+ },
+ {
+  "nome": "msg_0117_20241203_1828.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0088_20241201_1507.wav",
+  "tipo": "INCIDENTE",
+  "prio": null
+ },
+ {
+  "nome": "msg_0146_20241205_1919.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0134_20241204_1839.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0112_20241203_1512.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0060_20241129_1513.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0105_20241202_2338.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0137_20241204_2154.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0107_20241203_0008.wav",
+  "tipo": null,
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0115_20241203_1621.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0124_20241204_1114.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0074_20241130_1228.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0082_20241130_2245.wav",
+  "tipo": "BOMBARDEIO_INIMIGO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0038_20241128_0217.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0096_20241202_1306.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0044_20241128_1421.wav",
+  "tipo": "POSICAO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0110_20241203_1028.wav",
+  "tipo": "POSICAO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0007_20241125_1334.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0059_20241129_1329.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0128_20241204_1413.wav",
+  "tipo": "AVISTAMENTO_INIMIGO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0122_20241204_1049.wav",
+  "tipo": "OBSTACULO",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0148_20241205_2104.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0052_20241129_0929.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0046_20241128_2037.wav",
+  "tipo": null,
+  "prio": null
+ },
+ {
+  "nome": "msg_0032_20241127_1829.wav",
+  "tipo": "INCIDENTE",
+  "prio": "PRIORITARIO"
+ },
+ {
+  "nome": "msg_0140_20241205_1114.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0106_20241202_2354.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0004_20241125_1224.wav",
+  "tipo": "POSICAO",
+  "prio": null
+ },
+ {
+  "nome": "msg_0070_20241130_0119.wav",
+  "tipo": "INCIDENTE",
+  "prio": null
+ }
+]

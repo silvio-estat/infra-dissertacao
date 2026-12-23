@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "ext_00a47c4561a654eb",
+  "nome": "msg_0023_20241126_2115.wav",
+  "texto": "Centro de Operações, aqui Jaguar 6, pode iro em Fazenda Buriti, nada a relatar, Ovalo, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": \"Fazenda Buriti\",\n  \"prioridade\": \"relampago\",\n  \"texto\": \"Centro de Operações, aqui Jaguar 6, pode ir em Fazenda Buriti, nada a relatar, Ovalo, câmbio.\"\n}",
+  "seg": 6.909
+ },
+ {
+  "id": "ext_09a577fe3830f310",
+  "nome": "msg_0096_20241202_1306.wav",
+  "texto": "Centro de Operações, Aquialia 3, Tordilho em BR 116 km 50, câmbio, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 50\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquialia 3, Tordilho em BR 116 km 50, câmbio, provável, câmbio.\"\n}",
+  "seg": 6.159
+ },
+ {
+  "id": "ext_0c164d0c2231f00e",
+  "nome": "msg_0041_20241128_1224.wav",
+  "texto": "Centro de Operações, aqui Falcão 4, brasa em curva do Baru, via atua da facal atulada na via, provável, tambo.",
+  "publicado": "{\n  \"codinome\": \"brasa\",\n  \"referencia_local\": \"Curva do Baru\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Falcão 4, brasa em curva do Baru, via atua da facal atulada na via, provável, tambo.\"\n}",
+  "seg": 0.898
+ },
+ {
+  "id": "ext_0d08a73a5a17a6e2",
+  "nome": "msg_0066_20241129_2249.wav",
+  "texto": "Centro de Operações, aqui Jaguar 5, Tordilho em Vila Macauba, nada a relatar, ovavo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"vila macauba\",\n  \"prioridade\": null,\n  \"texto\": \"centro de operações, aqui jaguar 5, nada a relatar, ovavo, câmbio.\"\n}",
+  "seg": 0.781
+ },
+ {
+  "id": "ext_0d096d82348c6b42",
+  "nome": "msg_0094_20241202_1104.wav",
+  "texto": "Centro de Operações. Aqui trovão dois. Tordilho em povoado sucupi. Câmbio. Povável. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Povoado Sucupira\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações. Aqui trovão dois. Câmbio. Povável. Câmbio.\"\n}",
+  "seg": 0.781
+ },
+ {
+  "id": "ext_0f43e9d24ffc550d",
+  "nome": "msg_0137_20241204_2154.wav",
+  "texto": "Cento de Operações, Aquilogo 2, Tordilho em BR 116 km 30, câmbio, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 30\",\n  \"prioridade\": null,\n  \"texto\": \"Cento de Operações, Aquilogo 2, Tordilho em BR 116 km 30, câmbio, provável, câmbio.\"\n}",
+  "seg": 0.972
+ },
+ {
+  "id": "ext_0fef92cda3f500e0",
+  "nome": "msg_0031_20241127_1821.wav",
+  "texto": "Centro de Operações, aqui com Andorum. Tordilho em Vila Aroeira. Câmbio. Provável. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Vila Aroeira\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui com Andorum. Câmbio. Provável. Câmbio.\"\n}",
+  "seg": 0.978
+ },
+ {
+  "id": "ext_1521997bb48ac7fe",
+  "nome": "msg_0102_20241202_2132.wav",
+  "texto": "Centro de Operações, aqui Jaguar 2, martelo solicitado sobre represa da Copaiba, chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": \"martelo\",\n  \"referencia_local\": \"Represa da Copaiba\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, aqui Jaguar 2, martelo solicitado sobre represa da Copaiba, chuva, câmbio.\"\n}",
+  "seg": 0.817
+ },
+ {
+  "id": "ext_154f1bc8ad26cc70",
+  "nome": "msg_0069_20241130_0025.wav",
+  "texto": "Centro de Operações, aqui em Turvão 2, tordilho, osso mandaba, deslocamento normal, ovável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": null,\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui em Turvão 2, osso mandaba, deslocamento normal, ovável, câmbio.\"\n}",
+  "seg": 0.789
+ },
+ {
+  "id": "ext_15688822199364e5",
+  "nome": "msg_0106_20241202_2354.wav",
+  "texto": "Centro de Operações, aqui te ovão, seis. Tordilho em Fazenda Buriti, câmbio, ovário, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Fazenda Buriti\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui te ovão, seis.\"\n}",
+  "seg": 0.683
+ },
+ {
+  "id": "ext_16042e3e601cac92",
+  "nome": "msg_0046_20241128_2037.wav",
+  "texto": "Centro de Operações, aqui Pantera 2, outro observado próximo a represa da Copaiba, Ovalvo, Campbell.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": \"Represa da Copaiba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Pantera 2, outro observado próximo a Ovalvo, Campbell.\"\n}",
+  "seg": 0.726
+ },
+ {
+  "id": "ext_1831de016b85db83",
+  "nome": "msg_0025_20241126_2359.wav",
+  "texto": "Centro de Operacionha, aqui Falcão 16. Tordilho em Fazenda Boriti. Câmbio. Olavo. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"fazenda buriti\",\n  \"prioridade\": null,\n  \"texto\": \"centro de operacao, aqui falcao 16. olavo.\"\n}",
+  "seg": 0.715
+ },
+ {
+  "id": "ext_19d5e3703ad27d8b",
+  "nome": "msg_0098_20241202_1652.wav",
+  "texto": "Centro de Operações, aqui falcão 1, 4 cavalos observados em quadricula 4471, relâmpago, câmbio.",
+  "publicado": "{\n  \"codinome\": \"cavalo\",\n  \"referencia_local\": \"Quadricula 4471\",\n  \"prioridade\": \"relampago\",\n  \"texto\": \"Centro de Operações, aqui falcão 1, 4 cavalos observados em quadricula 4471, câmbio.\"\n}",
+  "seg": 0.907
+ },
+ {
+  "id": "ext_1cbd01c998479a7d",
+  "nome": "msg_0119_20241203_2200.wav",
+  "texto": "Centro de Operações, Aki Kobe 3, Tordilho, BR-116 km 45, deslocamento normal, provável. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 45\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aki Kobe 3, deslocamento normal, provável. Câmbio.\"\n}",
+  "seg": 0.821
+ },
+ {
+  "id": "ext_1cd33cec210d9309",
+  "nome": "msg_0060_20241129_1513.wav",
+  "texto": "Centro de Operações, aqui condor 5, Tordilho, BR-116 km 110, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 110\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui condor 5, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.829
+ },
+ {
+  "id": "ext_22a6c9e16e124968",
+  "nome": "msg_0132_20241204_1741.wav",
+  "texto": "Centro de Operações, Hávea 4, Tordilho, Nuclopequi, deslocamento normal, Ovalvo, Canmu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": null,\n  \"prioridade\": \"orvalho\",\n  \"texto\": \"Centro de Operações, Hávea 4, deslocamento normal, Canmu.\"\n}",
+  "seg": 0.714
+ },
+ {
+  "id": "ext_22bdd07335a9b28f",
+  "nome": "msg_0082_20241130_2245.wav",
+  "texto": "Centro de Operações, Aquitovão 2, tambor sobre Vila Aroeira, dois impactos, chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tambor\",\n  \"referencia_local\": \"Vila Aroeira\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, Aquitovão 2, tambor sobre Vila Aroeira, dois impactos, chuva, câmbio.\"\n}",
+  "seg": 1.072
+ },
+ {
+  "id": "ext_23a6ee278e354322",
+  "nome": "msg_0051_20241129_0915.wav",
+  "texto": "Centro de Operações, Aquilogo 2, Tordilho em Vila Copaiba, nada a relatar, ovável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"vila copaiba\",\n  \"prioridade\": null,\n  \"texto\": \"centro de operações, aquilogo 2, nada a relatar, ovável, câmbio.\"\n}",
+  "seg": 0.772
+ },
+ {
+  "id": "ext_24983c515aea016e",
+  "nome": "msg_0004_20241125_1224.wav",
+  "texto": "Centro de Operações, Actilha E2, Tordilho, Vila Copaiba, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"vila copaiba\",\n  \"prioridade\": null,\n  \"texto\": \"centro de operações, actilha e2, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.752
+ },
+ {
+  "id": "ext_26f515fd2a10e429",
+  "nome": "msg_0007_20241125_1334.wav",
+  "texto": "Sendo de operações, aqui Cobra 4, Tordilho em povoado Cagaita, nada a relatar, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"povoado cagaita\",\n  \"prioridade\": null,\n  \"texto\": \"Sendo de operações, aqui Cobra 4, Tordilho em povoado Cagaita, nada a relatar, provável, câmbio.\"\n}",
+  "seg": 0.916
+ },
+ {
+  "id": "ext_28e057921b62653d",
+  "nome": "msg_0138_20241204_2213.wav",
+  "texto": "Centro de Operações, aqui falcão 1, Tordilho em quadricula 4471, cambio, ovário, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"quadricula 4471\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui falcão 1, cambio, ovário, câmbio.\"\n}",
+  "seg": 0.796
+ },
+ {
+  "id": "ext_298f1d1a9128dd3a",
+  "nome": "msg_0035_20241127_2023.wav",
+  "texto": "Centro de Operações, Akiage 2, Tordilho em BR 116 km 40, nada a relatar, movável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 40\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Akiage 2, nada a relatar, movável, câmbio.\"\n}",
+  "seg": 0.836
+ },
+ {
+  "id": "ext_2b8157f7550f85e1",
+  "nome": "msg_0110_20241203_1028.wav",
+  "texto": "Centro de Obrações, Aquitiga E3, Tordilho em BR 116 km 45, nada a relatar, ovável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 45\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Obrações, Aquitiga E3, Tordilho em BR 116 km 45, nada a relatar, ovável, câmbio.\"\n}",
+  "seg": 1.006
+ },
+ {
+  "id": "ext_2c009f5fb9fef8d9",
+  "nome": "msg_0044_20241128_1421.wav",
+  "texto": "Centro de Operações, aqui Copa E3. Tordilho em VC-230 e 1 km 20. Nada a relatar. Olavo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": null,\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, aqui Copa E3. Tordilho em VC-230 e 1 km 20. Nada a relatar. Olavo, câmbio.\"\n}",
+  "seg": 0.929
+ },
+ {
+  "id": "ext_2c208cec50e9f24d",
+  "nome": "msg_0002_20241125_1023.wav",
+  "texto": "Centro de Operações, aqui Pantera 3, Tordilho, BR-116 km 55, deslocamento normal, Ovalo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 55\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Pantera 3, BR-116 km 55, deslocamento normal, Ovalo, câmbio.\"\n}",
+  "seg": 0.915
+ },
+ {
+  "id": "ext_2c2d870a9b4f6ffd",
+  "nome": "msg_0052_20241129_0929.wav",
+  "texto": "Centro de Operações, aqui Jaguar 5, Tordilho em Fazenda Boiti, nada a relatar, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"fazenda boiti\",\n  \"prioridade\": null,\n  \"texto\": \"centro de operações, aqui jaguar 5, tordilho em fazenda boiti, nada a relatar, provável, câmbio.\"\n}",
+  "seg": 0.88
+ },
+ {
+  "id": "ext_2c354330c1fe3e47",
+  "nome": "msg_0127_20241204_1343.wav",
+  "texto": "Centro de Operações, Aki Kondor 2, Tordilho, PR 116 km 30, deslocamento normal, Ovalvo, Cambu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 30\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aki Kondor 2, deslocamento normal, Ovalvo, Cambu.\"\n}",
+  "seg": 0.822
+ },
+ {
+  "id": "ext_309de3bb9613350c",
+  "nome": "msg_0116_20241203_1820.wav",
+  "texto": "Centro de Operações, Akitovão 3, liguada em BR 116 km 35, barreira de troncos na estrada, ovário, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": \"BR-116 km 35\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Akitovão 3, liguada em BR 116 km 35, barreira de troncos na estrada, ovário, câmbio.\"\n}",
+  "seg": 0.967
+ },
+ {
+  "id": "ext_337a1cf3bca1536b",
+  "nome": "msg_0136_20241204_1958.wav",
+  "texto": "Centro de Operações, Aquialha 4, Tordilho, BR-116 km 55, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 55\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquialha 4, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.821
+ },
+ {
+  "id": "ext_33cd3603dd55d3e8",
+  "nome": "msg_0028_20241127_1502.wav",
+  "texto": "Centro de Operações, aqui condor 5, bigorna confirmada, proxima br 116 km 105, chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": \"bigorna\",\n  \"referencia_local\": \"BR-116 km 105\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, aqui condor 5, proxima br 116 km 105, chuva, câmbio.\"\n}",
+  "seg": 0.904
+ },
+ {
+  "id": "ext_353245f3b58ac8f3",
+  "nome": "msg_0113_20241203_1524.wav",
+  "texto": "Centro de Operações, Arquitolo 3, Tordilho em VC-231 km 30, nada a relatar, ovário, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"VC-231 km 30\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Arquitolo 3, nada a relatar, ovário, câmbio.\"\n}",
+  "seg": 0.825
+ },
+ {
+  "id": "ext_3852fa978529359b",
+  "nome": "msg_0125_20241204_1157.wav",
+  "texto": "Centro de Operações, Aquitilê 2, Tordilho em Morro do Jatobá, nada a relatar, ovavo, canlo.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Morro do Jatoba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquitilê 2, nada a relatar, ovavo, canlo.\"\n}",
+  "seg": 0.793
+ },
+ {
+  "id": "ext_39ac2ce087b1d393",
+  "nome": "msg_0111_20241203_1153.wav",
+  "texto": "Centro de Operações, aqui condor 5, tordilho em núcleo Gonçalo Alves, câmbio, ovário, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Nucleo Gonçalo-Alves\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui condor 5, câmbio, ovário, câmbio.\"\n}",
+  "seg": 0.809
+ },
+ {
+  "id": "ext_3a2a4a51da40e5c8",
+  "nome": "msg_0104_20241202_2315.wav",
+  "texto": "Centro de Operações, aqui Pantera 2, Tordilho em núcleo Jatobá, nada a relatar, ovável, tambo.",
+  "publicado": "{\n  \"codinome\": \"tambor\",\n  \"referencia_local\": \"Nucleo Jatoba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Pantera 2, Tordilho em Nucleo Jatobá, nada a relatar, ovável.\"\n}",
+  "seg": 1.085
+ },
+ {
+  "id": "ext_3a58a829600b31fb",
+  "nome": "msg_0105_20241202_2338.wav",
+  "texto": "Centro de Operações, Aquitique 4, Tordilho, VC-231 km 10, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"VC-231 km 10\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquitique 4, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.811
+ },
+ {
+  "id": "ext_3a8e4b94c7bee6d5",
+  "nome": "msg_0005_20241125_1244.wav",
+  "texto": "Centro de Operações, aqui com a dor 1. Tordilho e imposto mangaba. Câmbio, ovário, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"nucleo mangaba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui com a dor 1. Câmbio, ovário, câmbio.\"\n}",
+  "seg": 0.79
+ },
+ {
+  "id": "ext_4185d396388b188b",
+  "nome": "msg_0064_20241129_1950.wav",
+  "texto": "Centro de Operações, Aquitiga E3, Tordilho em BR 116 km 55, nada a relatar, ovário, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 55\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, Aquitiga E3, Tordilho em BR 116 km 55, nada a relatar, ovário, câmbio.\"\n}",
+  "seg": 0.994
+ },
+ {
+  "id": "ext_41d33f9870d32a78",
+  "nome": "msg_0134_20241204_1839.wav",
+  "texto": "Centro de Operações, Aquilogo 3, Tordilho em núcleo Jatoba, nada a relatar, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Nucleo Jatoba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquilogo 3, Tordilho em núcleo Jatoba, nada a relatar, provável, câmbio.\"\n}",
+  "seg": 0.884
+ },
+ {
+  "id": "ext_44854155b39aedd9",
+  "nome": "msg_0058_20241129_1254.wav",
+  "texto": "Centro de Operações, aqui Jaguar 2, Brasembr 116 km 40, viatura da facal atolada na via, chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": \"BR-116 km 40\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, aqui Jaguar 2, Brasembr 116 km 40, viatura da facal atolada na via, chuva, câmbio.\"\n}",
+  "seg": 0.957
+ },
+ {
+  "id": "ext_47b29b539388d537",
+  "nome": "msg_0114_20241203_1541.wav",
+  "texto": "Centro de Operações. Aqui área 2. Tordilho em represa da Copaiba. Nada a relatar. Provável. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"represa da copaiba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações. Aqui área 2. Nada a relatar. Provável. Câmbio.\"\n}",
+  "seg": 0.782
+ },
+ {
+  "id": "ext_4a9365d4e0dc5296",
+  "nome": "msg_0085_20241201_1102.wav",
+  "texto": "Centro de Operações, aqui Cobra 2, solicito martelo em BR-116 km 35, alvo observado, chuva, cambio.",
+  "publicado": "{\n  \"codinome\": \"martelo\",\n  \"referencia_local\": \"BR-116 km 35\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, aqui Cobra 2, solicito martelo em BR-116 km 35, alvo observado, chuva, cambio.\"\n}",
+  "seg": 0.915
+ },
+ {
+  "id": "ext_4ab9114e1f8d1b6d",
+  "nome": "msg_0144_20241205_1702.wav",
+  "texto": "Centro de Operações, Aquipantéria 2, tambor em Morro do Jatoba, iniciado há 3 minutos, relâmpago, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tambor\",\n  \"referencia_local\": \"Morro do Jatoba\",\n  \"prioridade\": \"relâmpago\",\n  \"texto\": \"Centro de Operações, Aquipantéria 2, tambor em Morro do Jatoba, iniciado há 3 minutos, relâmpago, câmbio.\"\n}",
+  "seg": 0.945
+ },
+ {
+  "id": "ext_4ca4796a306ab68b",
+  "nome": "msg_0120_20241203_2359.wav",
+  "texto": "Centro de Operações, aqui Falcão 6, Tordilho em Vila Macauba, nada a relatar, ovário, tambo.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Vila Macauba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Falcão 6, Tordilho em Vila Macauba, nada a relatar, ovário, tambo.\"\n}",
+  "seg": 0.889
+ },
+ {
+  "id": "ext_4d169e7bb8e89a0b",
+  "nome": "msg_0043_20241128_1318.wav",
+  "texto": "Centro de Operações, aqui Teovão 3, Tordilho, Represa da Copaiba, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"represa da copaiba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Teovão 3, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.79
+ },
+ {
+  "id": "ext_53a03db8a755ae86",
+  "nome": "msg_0050_20241129_0248.wav",
+  "texto": "Centro de Operações, aqui Panté E2. Tordilho em núcleo jatobá. Nada a relatar. Olavo. Tâmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Nucleo Jatoba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Panté E2. Nada a relatar. Olavo.\"\n}",
+  "seg": 0.753
+ },
+ {
+  "id": "ext_548024dccd869b2c",
+  "nome": "msg_0054_20241129_1007.wav",
+  "texto": "Centro de Operações, aqui Copa 1, Tordilho em quadricula 4571, cambio, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Quadricula 4571\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Copa 1, Tordilho em quadricula 4571, cambio, provável, câmbio.\"\n}",
+  "seg": 0.896
+ },
+ {
+  "id": "ext_55ae82c2a2e659dc",
+  "nome": "msg_0130_20241204_1604.wav",
+  "texto": "Centro de Operações, aqui falcão 4, tordilho em BR 116 km 60, câmbio, ovado, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 60\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui falcão 4, tordilho em BR 116 km 60, câmbio, ovado, câmbio.\"\n}",
+  "seg": 0.973
+ },
+ {
+  "id": "ext_55fe34e613a35b07",
+  "nome": "msg_0026_20241127_0230.wav",
+  "texto": "Centro de Operações, Akitoro 2, Tordilho, PR 116 km 25, deslocamento normal. Olhado. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 25\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Akitoro 2, PR 116 km 25, deslocamento normal. Olhado. Câmbio.\"\n}",
+  "seg": 0.918
+ },
+ {
+  "id": "ext_594c15950ee0ef62",
+  "nome": "msg_0056_20241129_1202.wav",
+  "texto": "Centro de Operações, aqui Pantéia 4. Tordilho em BR 116 km 75. Nada a relatar. Olavo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 75\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Pantéia 4. Nada a relatar. Olavo, câmbio.\"\n}",
+  "seg": 0.832
+ },
+ {
+  "id": "ext_5d62263dab149863",
+  "nome": "msg_0112_20241203_1512.wav",
+  "texto": "Centro de Operações, Aquicobra 1, Tordilho em Quadricula 4671, nada a relatar, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Quadricula 4671\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquicobra 1, em Quadricula 4671, nada a relatar, provável, câmbio.\"\n}",
+  "seg": 0.896
+ },
+ {
+  "id": "ext_5dc39723a0f82a9b",
+  "nome": "msg_0072_20241130_0954.wav",
+  "texto": "Centro de Operações, aqui falcão 4, pode ir em núcleo PECI, câmbio, ovavo, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": null,\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui falcão 4, pode ir em núcleo PECI, câmbio, ovavo, câmbio.\"\n}",
+  "seg": 0.77
+ },
+ {
+  "id": "ext_60015c783b51602f",
+  "nome": "msg_0122_20241204_1049.wav",
+  "texto": "Centro de Operações, aqui Toro 3, bigorna confirmada, proxima Quadricula 4672, chuva, tambor.",
+  "publicado": "{\n  \"codinome\": \"bigorna\",\n  \"referencia_local\": null,\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, aqui Toro 3, proxima Quadricula 4672, tambor.\"\n}",
+  "seg": 0.742
+ },
+ {
+  "id": "ext_6400c73dd6147ed1",
+  "nome": "msg_0101_20241202_2105.wav",
+  "texto": "Centro de Operações, aqui trovão 2, tordilho, fazenda sucupia, deslocamento normal, ovalo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Fazenda Sucupira\",\n  \"prioridade\": \"orvalho\",\n  \"texto\": \"Centro de Operações, aqui trovão 2, deslocamento normal, câmbio.\"\n}",
+  "seg": 0.78
+ },
+ {
+  "id": "ext_6573ddfc1f6547a6",
+  "nome": "msg_0109_20241203_0811.wav",
+  "texto": "Centro de Operações, aqui Falcão 6, Tordilho, Fazenda Buriti, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"fazenda buriti\",\n  \"prioridade\": null,\n  \"texto\": \"centro de operações, aqui falcão 6, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.782
+ },
+ {
+  "id": "ext_661aef2bb1d3c504",
+  "nome": "msg_0121_20241204_0116.wav",
+  "texto": "Centro de Operações, aqui provão 5, ponto em povoado Cagaita, drone inal identificado sobrevoando a areia, relâmpago, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": \"Povoado Cagaita\",\n  \"prioridade\": \"relâmpago\",\n  \"texto\": \"Centro de Operações, aqui provão 5, ponto em povoado Cagaita, drone inal identificado sobrevoando a areia, câmbio.\"\n}",
+  "seg": 0.918
+ },
+ {
+  "id": "ext_67b68649de97cc55",
+  "nome": "msg_0093_20241202_0209.wav",
+  "texto": "Centro de Operações, aqui Jaguar 2, Tordilho, PR 116 km 30, deslocumento normal, Olavo, Cangu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 30\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Jaguar 2, deslocamento normal, Olavo, Cangu.\"\n}",
+  "seg": 0.809
+ },
+ {
+  "id": "ext_68496e9811c6e5bc",
+  "nome": "msg_0086_20241201_1130.wav",
+  "texto": "Centro de Operações, aqui Copa 1, Tordilho, BR 116 km 5, deslocamento normal, provável. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 5\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Copa 1, Tordilho, BR 116 km 5, deslocamento normal, provável. Câmbio.\"\n}",
+  "seg": 0.935
+ },
+ {
+  "id": "ext_6925bedd0b8259fb",
+  "nome": "msg_0024_20241126_2248.wav",
+  "texto": "Centro de Operações, Aquitiga E3, Tordilho em entoncamento BR-116, VC-231, câmbio, ovável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Entroncamento BR-116 / VC-231\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, Aquitiga E3, Tordilho em entoncamento BR-116, VC-231, câmbio, ovável, câmbio.\"\n}",
+  "seg": 1.092
+ },
+ {
+  "id": "ext_69cc9dcc7a16bbc9",
+  "nome": "msg_0084_20241201_1058.wav",
+  "texto": "Centro de Operações. Aqui área 1. Tordilho em fazenda supir. Câmbio. Provável. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"fazenda sucupira\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações. Aqui área 1. Tordilho em fazenda supir. Câmbio. Provável. Câmbio.\"\n}",
+  "seg": 0.873
+ },
+ {
+  "id": "ext_6aff87f418285f59",
+  "nome": "msg_0034_20241127_2009.wav",
+  "texto": "Centro de Operações, aqui falcão prez, tordilho, núcleo jatoba, deslocamento normal, ovário, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Nucleo Jatoba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui falcão prez, deslocamento normal, ovário, câmbio.\"\n}",
+  "seg": 0.782
+ },
+ {
+  "id": "ext_6b5550c8cf6c8525",
+  "nome": "msg_0087_20241201_1444.wav",
+  "texto": "Centro de Operações, aqui área 2. Tordilho em BR 116,25 km. Câmbio, rolaro. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 25\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui área 2. Câmbio, rolaro. Câmbio.\"\n}",
+  "seg": 0.82
+ },
+ {
+  "id": "ext_70220d629ea39ea0",
+  "nome": "msg_0042_20241128_1311.wav",
+  "texto": "Centro de Operações, aqui falcão 6, Tordilho, Fazenda Buriti, deslocamento normal, ovavo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"fazenda buriti\",\n  \"prioridade\": null,\n  \"texto\": \"centro de operações, aqui falcão 6, deslocamento normal, ovavo, câmbio.\"\n}",
+  "seg": 0.783
+ },
+ {
+  "id": "ext_720a87e5f1e0eb36",
+  "nome": "msg_0089_20241201_1736.wav",
+  "texto": "Centro de Operações, Akitoro 3, Tordilho, Nucleopec, deslocamento normal, movável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": null,\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Akitoro 3, Nucleopec, deslocamento normal, movável, câmbio.\"\n}",
+  "seg": 0.783
+ },
+ {
+  "id": "ext_75a8a81339d0163b",
+  "nome": "msg_0115_20241203_1621.wav",
+  "texto": "Centro de Operações, Akitoro 4, Tordilho, BR-116 km 70, deslocamento normal, provável, tambor.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 70\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Akitoro 4, deslocamento normal, provável, tambor.\"\n}",
+  "seg": 0.813
+ },
+ {
+  "id": "ext_75adb270343935b3",
+  "nome": "msg_0123_20241204_1106.wav",
+  "texto": "Centro de Operações, aqui falcão 5, Tordilho, BR-116 km 70, deslocamento normal, bovado, camu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 70\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui falcão 5, deslocamento normal, bovado, camu.\"\n}",
+  "seg": 0.827
+ },
+ {
+  "id": "ext_786d4d7db07bbac2",
+  "nome": "msg_0099_20241202_1730.wav",
+  "texto": "Cento de Operações, Hague 2, Tordilho, BR-116 km 35, deslocamento normal, Ovavel, Camu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 35\",\n  \"prioridade\": null,\n  \"texto\": \"Centros de Operações, Hague 2, deslocamento normal, Ovavel, Camu.\"\n}",
+  "seg": 0.806
+ },
+ {
+  "id": "ext_7b53171cbdc4b869",
+  "nome": "msg_0040_20241128_1100.wav",
+  "texto": "Centro de Operações, aqui Toro 4, Tordilho, Quadricula 4670-N3, deslocamento normal, provável, cambio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": null,\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Toro 4, Quadricula 4670-N3, deslocamento normal, provável, cambio.\"\n}",
+  "seg": 0.759
+ },
+ {
+  "id": "ext_7de2dfe5fb2a6415",
+  "nome": "msg_0038_20241128_0217.wav",
+  "texto": "Centro de Operações, aqui Condor 2, Tordilho em Vila Copaiba, câmbio, ovavo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"vila copaiba\",\n  \"prioridade\": null,\n  \"texto\": \"centro de operações, aqui condor 2, tordilho em vila copaiba, câmbio, ovavo, câmbio.\"\n}",
+  "seg": 0.848
+ },
+ {
+  "id": "ext_8118e9a11bec6cc7",
+  "nome": "msg_0045_20241128_1642.wav",
+  "texto": "Centro de Operações, aqui Pantera 2, Tordilho em represa da Copaiba, nada a relatar, ovado, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"represa da copaiba\",\n  \"prioridade\": null,\n  \"texto\": \"centro de operações, aqui pantera 2, nada a relatar, ovado, câmbio.\"\n}",
+  "seg": 0.792
+ },
+ {
+  "id": "ext_828e2cbf51728be0",
+  "nome": "msg_0001_20241125_0932.wav",
+  "texto": "Centro de Operações, Akitoro 5, Brasen Quadricula 4574, viatura da facal atulada na via, chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": \"Quadricula 4574\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, Akitoro 5, Brasen atulada na via, chuva, câmbio.\"\n}",
+  "seg": 0.811
+ },
+ {
+  "id": "ext_83336f4070c88ba6",
+  "nome": "msg_0063_20241129_1928.wav",
+  "texto": "Centro de Operações, aqui Jaguar 3, Brasembr 116 km 40, militar com desal durante deslocamento, chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": \"BR-116 km 40\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, aqui Jaguar 3, militar com desal durante deslocamento, câmbio.\"\n}",
+  "seg": 0.8
+ },
+ {
+  "id": "ext_83ab618215b08818",
+  "nome": "msg_0145_20241205_1758.wav",
+  "texto": "Centro de Operações, aqui condor 2. Tordilho em represa da Copaiba, câmbio. Olavo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"represa da copaiba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui condor 2. Olavo, câmbio.\"\n}",
+  "seg": 0.743
+ },
+ {
+  "id": "ext_849c6a01af73883a",
+  "nome": "msg_0077_20241130_1715.wav",
+  "texto": "Centro de Operações, Aquituvão 5, Tordilho em Quadricula 4673, nada a relatar, ovário, canlu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Quadricula 4673\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquituvão 5, nada a relatar, ovário, canlu.\"\n}",
+  "seg": 0.811
+ },
+ {
+  "id": "ext_8579ddeb07446ea3",
+  "nome": "msg_0012_20241126_0043.wav",
+  "texto": "Centro de Operações, aqui falcão 1, Tordilho em BR 116 km 5, nada a relatar, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 5\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, aqui falcão 1, Tordilho em BR 116 km 5, nada a relatar, provável, câmbio.\"\n}",
+  "seg": 0.981
+ },
+ {
+  "id": "ext_85a81d9b1fd21b6f",
+  "nome": "msg_0067_20241129_2256.wav",
+  "texto": "Centro de Operações, aqui Panté E2, Tordilho em Morro do Jatoba, câmbio, movável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Morro do Jatoba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Panté E2, Tordilho em Morro do Jatoba, câmbio, movável, câmbio.\"\n}",
+  "seg": 0.894
+ },
+ {
+  "id": "ext_87c4ccf3009d130d",
+  "nome": "msg_0076_20241130_1540.wav",
+  "texto": "Centro de Operações, aqui Falcão 3, Tordilho em núcleo Jatoba, nada a relatar, ovável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"nucleo jatoba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Falcão 3, Tordilho em núcleo Jatoba, nada a relatar, ovável, câmbio.\"\n}",
+  "seg": 0.898
+ },
+ {
+  "id": "ext_8b182ae9e086851b",
+  "nome": "msg_0097_20241202_1602.wav",
+  "texto": "Centro de Operações, Aquilogo 1, Tordil, onde sobe o corrego aroeia, deslocamento normal, o vaso, tambu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Ponte sobre o Corrego Aroeira\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquilogo 1, onde sobe o corrego aroeira, deslocamento normal, o vaso.\"\n}",
+  "seg": 0.887
+ },
+ {
+  "id": "ext_8b8269f4afccb687",
+  "nome": "msg_0057_20241129_1239.wav",
+  "texto": "Centro de Operações, aqui falcão 1, Tordilho em BR 116 km 5, câmbio, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 5\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui falcão 1, Tordilho em BR 116 km 5, câmbio, provável, câmbio.\"\n}",
+  "seg": 0.954
+ },
+ {
+  "id": "ext_8bc16788a7c41c0d",
+  "nome": "msg_0147_20241205_2056.wav",
+  "texto": "Centro de Operações, Aquitovão 1, Tordilho em BR 116 km 20, nada a relatar, provável, camu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 20\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquitovão 1, em BR 116 km 20, nada a relatar, provável, camu.\"\n}",
+  "seg": 0.935
+ },
+ {
+  "id": "ext_8d23da3ac49b57f6",
+  "nome": "msg_0049_20241129_0129.wav",
+  "texto": "Centro de Operações, Aquilogo 2. Tordilho em Vila Copaiba. Câmbio. Ovalo. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Vila Copaiba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquilogo 2. Câmbio. Ovalo. Câmbio.\"\n}",
+  "seg": 0.769
+ },
+ {
+  "id": "ext_8da83178097929e3",
+  "nome": "msg_0070_20241130_0119.wav",
+  "texto": "Sendo de operações, aqui condor 4, Brasendil Macauba, artefato suspeito encontrado na via. Provável, camu.",
+  "publicado": "{\n  \"codinome\": \"brasa\",\n  \"referencia_local\": \"Vila Macauba\",\n  \"prioridade\": null,\n  \"texto\": \"Sendo de operações, aqui condor 4, artefato suspeito encontrado na via. Provável, camu.\"\n}",
+  "seg": 0.784
+ },
+ {
+  "id": "ext_8ebf7b910825d355",
+  "nome": "msg_0133_20241204_1814.wav",
+  "texto": "Centro de Operações, aqui Pantera 2, Tordilho em BR 116,25 km, câmbio, ovado, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 25\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Pantera 2, Tordilho em BR 116,25 km, câmbio, ovado, câmbio.\"\n}",
+  "seg": 0.963
+ },
+ {
+  "id": "ext_8ecbfa528dad974c",
+  "nome": "msg_0017_20241126_1608.wav",
+  "texto": "Centro de Operações, aqui Pandera 2, de Guarnem BR 116 km 30, fosso anticarro, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": \"BR-116 km 30\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Pandera 2, de Guarnem BR 116 km 30, fosso anticarro, provável, câmbio.\"\n}",
+  "seg": 0.928
+ },
+ {
+  "id": "ext_8ef40b795eebb5d2",
+  "nome": "msg_0036_20241128_0152.wav",
+  "texto": "Centro de Operações, Akitoro 2, Tordilho, BR-116 km 35, deslocamento normal, ovável, tambo.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 35\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Akitoro 2, deslocamento normal, ovável, tambo.\"\n}",
+  "seg": 0.814
+ },
+ {
+  "id": "ext_90a5bba73b087dba",
+  "nome": "msg_0128_20241204_1413.wav",
+  "texto": "Centro de Operações, Aquitiga E2, três cavalos observados em Vila Copaiba, chula, câmbio.",
+  "publicado": "{\n  \"codinome\": \"cavalo\",\n  \"referencia_local\": \"Vila Copaiba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquitiga E2, três cavalos observados em Vila Copaiba, chula, câmbio.\"\n}",
+  "seg": 0.822
+ },
+ {
+  "id": "ext_9476780b3a608c75",
+  "nome": "msg_0075_20241130_1241.wav",
+  "texto": "Centro de Operações, Aquilobo 4. Tordilho em núcleo Pekê. Nada a relatar. Olavo. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"nucleo pequi\",\n  \"prioridade\": \"relampago\",\n  \"texto\": \"Centro de Operações, Aquilobo 4. Tordilho em núcleo Pekê. Nada a relatar. Olavo. Câmbio.\"\n}",
+  "seg": 0.908
+ },
+ {
+  "id": "ext_9523010a7dd1b3e6",
+  "nome": "msg_0059_20241129_1329.wav",
+  "texto": "Centro de Operações. Aqui Toro 1. Tordilho em posto maniaba. Câmbio. Provável. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Posto Mangaba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações. Aqui Toro 1. Tordilho em posto maniaba. Câmbio. Provável. Câmbio.\"\n}",
+  "seg": 0.847
+ },
+ {
+  "id": "ext_9560245971758c64",
+  "nome": "msg_0013_20241126_0115.wav",
+  "texto": "Centro de Operações, aqui falcão 4, Tordilho em VC-231 km 15, câmbio, ovavo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"VC-231 km 15\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui falcão 4, câmbio, ovavo, câmbio.\"\n}",
+  "seg": 0.83
+ },
+ {
+  "id": "ext_960fd08eff4aa8ee",
+  "nome": "msg_0091_20241201_2343.wav",
+  "texto": "Centro de Operações, aqui Jaguar 4, outro em quadricula 4672, drone inal identificado sobrevoando a areia, chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": \"Quadricula 4672\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, aqui Jaguar 4, outro em quadricula 4672, drone inal identificado sobrevoando a areia, chuva, câmbio.\"\n}",
+  "seg": 0.913
+ },
+ {
+  "id": "ext_989926b9ece7494a",
+  "nome": "msg_0030_20241127_1518.wav",
+  "texto": "Centro de Operações, aqui falcão 1, cavalo parado em BR-116 km 5, em observação, olavo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"cavalo\",\n  \"referencia_local\": \"BR-116 km 5\",\n  \"prioridade\": null,\n  \"texto\": \"parado em observação, olavo, câmbio.\"\n}",
+  "seg": 0.712
+ },
+ {
+  "id": "ext_9c3680a9f3043cae",
+  "nome": "msg_0090_20241201_2030.wav",
+  "texto": "Centro de Operações, aqui torvão 4, bigorna em quadricula 4472, barreira de troncos na estrada, chuva, tambo.",
+  "publicado": "{\n  \"codinome\": \"bigorna\",\n  \"referencia_local\": null,\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, aqui torvão 4, barreira de troncos na estrada, tambo.\"\n}",
+  "seg": 0.734
+ },
+ {
+  "id": "ext_9cfb51c8ee0b1a84",
+  "nome": "msg_0088_20241201_1507.wav",
+  "texto": "Centro de Operações, Aquipandera 2, brasa na altura de BR 116 km 35, viatura da facal atolada na via, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"brasa\",\n  \"referencia_local\": \"BR-116 km 35\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquipandera 2, brasa na altura de BR 116 km 35, viatura da facal atolada na via, provável, câmbio.\"\n}",
+  "seg": 1.026
+ },
+ {
+  "id": "ext_a1748821d42ae7f5",
+  "nome": "msg_0061_20241129_1746.wav",
+  "texto": "Centro de Operações, Aquitiga E5, 9 cavalos observados em BR-116 km 95, Relampoglu, Canlu.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": \"BR-116 km 95\",\n  \"prioridade\": \"relampago\",\n  \"texto\": \"Centro de Operações, Aquitiga E5, 9 cavalos observados em BR-116 km 95, Relampoglu, Canlu.\"\n}",
+  "seg": 0.944
+ },
+ {
+  "id": "ext_a1b1ae7f8d379896",
+  "nome": "msg_0048_20241128_2302.wav",
+  "texto": "Centro de Operações, Akitoro 2, solicito martelo em Vila Copaiba, alvo observado, relâmpago, canlu.",
+  "publicado": "{\n  \"codinome\": \"martelo\",\n  \"referencia_local\": \"Vila Copaiba\",\n  \"prioridade\": \"relampago\",\n  \"texto\": \"Centro de Operações, Akitoro 2, solicito martelo em Vila Copaiba, alvo observado, canlu.\"\n}",
+  "seg": 0.819
+ },
+ {
+  "id": "ext_a2588afa909933e1",
+  "nome": "msg_0079_20241130_2043.wav",
+  "texto": "Centro de Operações, Aquitiga E3, Tordilho, Quadricula 4572, deslocamento normal, Olavo, Canlu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Quadricula 4572\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquitiga E3, deslocamento normal, Olavo, Canlu.\"\n}",
+  "seg": 0.793
+ },
+ {
+  "id": "ext_a5baa6657455ba03",
+  "nome": "msg_0037_20241128_0159.wav",
+  "texto": "Centro de Operações, Akitovão 4, Tordilho em VC-230 e 1 km 25, nada a relatar, ovavo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"VC-231 km 25\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, Akitovão 4, nada a relatar, ovavo, câmbio.\"\n}",
+  "seg": 0.861
+ },
+ {
+  "id": "ext_a6fd6bdeac4c0595",
+  "nome": "msg_0065_20241129_2032.wav",
+  "texto": "Centro de Operações. Aqui Falcão 6. Tordilho em Vila Macauba. Nada a relatar. Olavo. Pambu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Vila Macauba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações. Aqui Falcão 6. Nada a relatar. Olavo. Pambu.\"\n}",
+  "seg": 0.79
+ },
+ {
+  "id": "ext_a89cd1dad8b76507",
+  "nome": "msg_0143_20241205_1339.wav",
+  "texto": "Centro de Operações, Aki Kondor 1, Tordilho em Fazenda Sucupia. Câmbio. Olavo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Fazenda Sucupira\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aki Kondor 1, Tordilho em Fazenda Sucupia. Câmbio. Olavo, câmbio.\"\n}",
+  "seg": 0.898
+ },
+ {
+  "id": "ext_acb43fe90b30b22a",
+  "nome": "msg_0103_20241202_2142.wav",
+  "texto": "Centro de Operações, Akitovão 3, Tordilho, ER 116 km 25, deslocamento normal, provável, cambio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 25\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Akitovão 3, ER 116 km 25, deslocamento normal, provável, cambio.\"\n}",
+  "seg": 0.91
+ },
+ {
+  "id": "ext_adca0fe80d106609",
+  "nome": "msg_0011_20241125_2338.wav",
+  "texto": "Centro de Operações, aqui Jaguar E6, Tordilho, Fazenda Boriti, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"fazenda boriti\",\n  \"prioridade\": null,\n  \"texto\": \"deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.678
+ },
+ {
+  "id": "ext_b1071b5fb063bd0d",
+  "nome": "msg_0080_20241130_2114.wav",
+  "texto": "Centro de Operações, Aquitiga I3, Tordilho, PR 116 km 45, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 45\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquitiga I3, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.824
+ },
+ {
+  "id": "ext_b1979e69ed6bba67",
+  "nome": "msg_0029_20241127_1504.wav",
+  "texto": "Centro de Operações, aqui Jaguar 5. Tordilho em ponte sobre o corrego Pequi. Câmbio. Provável. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Ponte sobre o Corrego Pequi\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Jaguar 5. Tordilho em Ponte sobre o Corrego Pequi. Câmbio. Provável. Câmbio.\"\n}",
+  "seg": 0.933
+ },
+ {
+  "id": "ext_b1c18f52d9b182e6",
+  "nome": "msg_0083_20241201_0828.wav",
+  "texto": "Centro de Operações, aqui condor 4, Tordilho em BR 116 km 70, cambio, ovável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 70\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui condor 4, Tordilho em BR 116 km 70, cambio, ovável, câmbio.\"\n}",
+  "seg": 0.942
+ },
+ {
+  "id": "ext_b389205e9ce25c4e",
+  "nome": "msg_0078_20241130_1948.wav",
+  "texto": "Centro de Operações, Aquitique 3, cavalo passando proximo a curva do Baru, sentido leste, ovário, câmbio.",
+  "publicado": "{\n  \"codinome\": \"cavalo\",\n  \"referencia_local\": \"Curva do Baru\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquitique 3, cavalo passando proximo a curva do Baru, sentido leste, ovário, câmbio.\"\n}",
+  "seg": 0.85
+ },
+ {
+  "id": "ext_b40e4d9f835630f3",
+  "nome": "msg_0131_20241204_1615.wav",
+  "texto": "Centro de Operações, aqui Pantera 5. Tordilho, BR-116 km 100, deslocamento normal. Olavo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 100\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Pantera 5. Tordilho, BR-116 km 100, deslocamento normal. Olavo, câmbio.\"\n}",
+  "seg": 0.979
+ },
+ {
+  "id": "ext_b5be011b35d921b7",
+  "nome": "msg_0018_20241126_1644.wav",
+  "texto": "Cento de operações, Aquilobo 3, Tordilho em represa da Copaiba, cambio, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"represa da copaiba\",\n  \"prioridade\": null,\n  \"texto\": \"Cento de operações, Aquilobo 3, Tordilho em represa da Copaiba, cambio, provável, câmbio.\"\n}",
+  "seg": 0.867
+ },
+ {
+  "id": "ext_b5cc78338f48cc01",
+  "nome": "msg_0071_20241130_0928.wav",
+  "texto": "Centro de Operações, aqui Pantera 1, Tordilho, BR-116 km 10, deslocamento normal, ovarvo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 10\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Pantera 1, deslocamento normal, ovarvo, câmbio.\"\n}",
+  "seg": 0.82
+ },
+ {
+  "id": "ext_b5f8340e4aa4369c",
+  "nome": "msg_0009_20241125_1657.wav",
+  "texto": "Centro de Operações, aqui Jaguar 6, cavalo passando próximo a Vila Macauba, sentido oeste. Chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": \"cavalo\",\n  \"referencia_local\": \"Vila Macauba\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Jaguar 6, cavalo passando próximo a Vila Macauba, sentido oeste. Chuva, câmbio.\"\n}",
+  "seg": 0.827
+ },
+ {
+  "id": "ext_b935bf9d2f13a4ed",
+  "nome": "msg_0142_20241205_1329.wav",
+  "texto": "Centro de Operações, aqui Coandor 4, Tordilho em Vila Macauba, nada a relatar, o Varvo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"vila macauba\",\n  \"prioridade\": null,\n  \"texto\": \"centro de operações, aqui coandor 4, nada a relatar, o varvo, câmbio.\"\n}",
+  "seg": 0.805
+ },
+ {
+  "id": "ext_b9c73d970931bcf3",
+  "nome": "msg_0003_20241125_1052.wav",
+  "texto": "Centro de Operações, aqui Cobra 3, Tordilho, BR-116 km 60, deslocamento normal, Olavo, Cambu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 60\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Cobra 3, BR-116 km 60, deslocamento normal, Olavo, Cambu.\"\n}",
+  "seg": 0.893
+ },
+ {
+  "id": "ext_bcbe664bd9898bf0",
+  "nome": "msg_0126_20241204_1254.wav",
+  "texto": "Centro de Operações, aqui Falcão 3, Tordilho em BR 116 km 30, câmbio, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 30\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Falcão 3, Tordilho em BR 116 km 30, câmbio, provável, câmbio.\"\n}",
+  "seg": 0.973
+ },
+ {
+  "id": "ext_bcdad7324cd60e79",
+  "nome": "msg_0015_20241126_1456.wav",
+  "texto": "Cento de Obrações, Akitoro 2, cavalo passando próximo à represa da Copaiba, sentido norte, relâmpago, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": \"Represa da Copaiba\",\n  \"prioridade\": \"relampago\",\n  \"texto\": \"Cento de Obrações, Akitoro 2, cavalo passando próximo à represa da Copaiba, sentido norte, relâmpago, câmbio.\"\n}",
+  "seg": 0.917
+ },
+ {
+  "id": "ext_be461bafe343853c",
+  "nome": "msg_0092_20241202_0008.wav",
+  "texto": "Centro de Operações. Aqui área 3. Tordilho em curva do Baru. Câmbio. Olavo. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Curva do Baru\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações. Aqui área 3. Câmbio. Olavo. Câmbio.\"\n}",
+  "seg": 0.77
+ },
+ {
+  "id": "ext_bebcedf3f7344680",
+  "nome": "msg_0008_20241125_1444.wav",
+  "texto": "Centro de Operações, Aki Kondor 4, Tordilho, Fazenda Buriti, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"fazenda buriti\",\n  \"prioridade\": null,\n  \"texto\": \"centro de operações, aki kondor 4, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.775
+ },
+ {
+  "id": "ext_bee3347b435613ac",
+  "nome": "msg_0032_20241127_1829.wav",
+  "texto": "Centro de Operações, aqui Pantera 1, brasa em povoado sucubi, artefato suspeito encontrado a nave, chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": \"brasa\",\n  \"referencia_local\": null,\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, aqui Pantera 1, artefato suspeito encontrado a nave, câmbio.\"\n}",
+  "seg": 0.734
+ },
+ {
+  "id": "ext_bfc6ba3ce1514653",
+  "nome": "msg_0068_20241129_2357.wav",
+  "texto": "Centro de Operacion, Aquitolo 2, cavalo passando próximo a núcleo Jatoba, sentido norte, chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": \"cavalo\",\n  \"referencia_local\": \"Nucleo Jatoba\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operacion, Aquitolo 2, cavalo passando próximo a núcleo Jatoba, sentido norte, chuva, câmbio.\"\n}",
+  "seg": 0.862
+ },
+ {
+  "id": "ext_c02b6a645c447911",
+  "nome": "msg_0053_20241129_0959.wav",
+  "texto": "Centro de Operações, aqui Falcão 5, Tordilho, PR 116 km 65, deslocamento normal, provável. Câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 65\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Falcão 5, deslocamento normal, provável. Câmbio.\"\n}",
+  "seg": 0.833
+ },
+ {
+  "id": "ext_c12c401f19ad48c2",
+  "nome": "msg_0117_20241203_1828.wav",
+  "texto": "Centro de Operações, Aricola 5, Tordilho em BR 116 km 80, nada a relatar, provável, cambio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 80\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aricola 5, Tordilho em BR 116 km 80, nada a relatar, provável, cambio.\"\n}",
+  "seg": 0.946
+ },
+ {
+  "id": "ext_c15f8d932f77b9a5",
+  "nome": "msg_0135_20241204_1851.wav",
+  "texto": "Centro de Operações, Aquitiga E3, Tordilho, entornamento BR-116, VC-231, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"entornamento BR-116 / VC-231\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquitiga E3, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.871
+ },
+ {
+  "id": "ext_c34174c100e12842",
+  "nome": "msg_0006_20241125_1302.wav",
+  "texto": "Centro de Operações, Aquituvão 2, Tordilho em BR 116 km 20, nada a relatar, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 20\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, Aquituvão 2, Tordilho em BR 116 km 20, nada a relatar, provável, câmbio.\"\n}",
+  "seg": 0.999
+ },
+ {
+  "id": "ext_c343f70818efbecd",
+  "nome": "msg_0021_20241126_1950.wav",
+  "texto": "Centro de Operações, aqui Jaguar 4, Tordilho, Curva do Baru, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"curva do baru\",\n  \"prioridade\": null,\n  \"texto\": \"deslocamento normal, provável, câmbio\"\n}",
+  "seg": 0.677
+ },
+ {
+  "id": "ext_c4d9a175eaac4bed",
+  "nome": "msg_0047_20241128_2118.wav",
+  "texto": "Centro de Operações, aqui ADE-5, Tordilho em BR 116 km 95, câmbio, rolaro, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 95\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui ADE-5, Tordilho em BR 116 km 95, câmbio, rolaro, câmbio.\"\n}",
+  "seg": 0.97
+ },
+ {
+  "id": "ext_c64b7fa5a57a7c07",
+  "nome": "msg_0014_20241126_1351.wav",
+  "texto": "Centro de Operações, Aquituvão 4, Tordilho em BR 116 km 60, nada a relatar, provável, camu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 60\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, Aquituvão 4, Tordilho em BR 116 km 60, nada a relatar, provável, camu.\"\n}",
+  "seg": 0.992
+ },
+ {
+  "id": "ext_c70410779b05a5fc",
+  "nome": "msg_0019_20241126_1705.wav",
+  "texto": "Centro de Operações, Aquilobo 3, Tordilho em BR 116 km 30, câmbio, ovável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 30\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquilobo 3, Tordilho em BR 116 km 30, câmbio, ovável, câmbio.\"\n}",
+  "seg": 0.963
+ },
+ {
+  "id": "ext_c727578400f038da",
+  "nome": "msg_0149_20241205_2141.wav",
+  "texto": "Centro de Operações, aqui condor 3, Tordilho, VC-231 km 20, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"VC-231 km 20\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui condor 3, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.819
+ },
+ {
+  "id": "ext_c81e0ac6670e2c77",
+  "nome": "msg_0073_20241130_1226.wav",
+  "texto": "Centro de Operações. Aqui Jaguar 4. Tordilho em VC-230 de 1 km 30. Nada a relatar. Ovarro. Camu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": null,\n  \"prioridade\": \"relampago\",\n  \"texto\": \"Centro de Operações. Aqui Jaguar 4. Tordilho em VC-230 de 1 km 30. Nada a relatar. Ovarro. Camu.\"\n}",
+  "seg": 0.946
+ },
+ {
+  "id": "ext_c86072ee3f5e7e0a",
+  "nome": "msg_0016_20241126_1505.wav",
+  "texto": "Centro de Operações, aqui condor 1, 8 cavalos observados em quadricula 4471, relâmpago, câmbio.",
+  "publicado": "{\n  \"codinome\": \"cavalo\",\n  \"referencia_local\": \"Quadricula 4471\",\n  \"prioridade\": \"relampago\",\n  \"texto\": \"Centro de Operações, aqui condor 1, 8 cavalos observados em quadricula 4471, relâmpago, câmbio.\"\n}",
+  "seg": 0.951
+ },
+ {
+  "id": "ext_cd9ad82962c35750",
+  "nome": "msg_0107_20241203_0008.wav",
+  "texto": "Centro de Operações, Aquitrovão 5, Potemvila Macaubo, Embaca-caunal identificada no curso d'água, chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": null,\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Potemvila Macaubo, Embaca-caunal identificada no curso d'água, chuva, câmbio.\"\n}",
+  "seg": 0.759
+ },
+ {
+  "id": "ext_d3baee06f4d6c21b",
+  "nome": "msg_0020_20241126_1821.wav",
+  "texto": "Centro de Operações, aqui COBA-5, Tordilho, Vila Baru, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"vila baru\",\n  \"prioridade\": null,\n  \"texto\": \"centro de operações, aqui cobra-5, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.754
+ },
+ {
+  "id": "ext_d5b58bf8f807e2ac",
+  "nome": "msg_0100_20241202_1916.wav",
+  "texto": "Centro de Operações, Aquipante A4, Tordilho em ponte sobre o corrego PEQUI, câmbio, ovado, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Ponte sobre o Corrego Pequi\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquipante A4, Tordilho em ponte sobre o corrego PEQUI, câmbio, ovado, câmbio.\"\n}",
+  "seg": 0.939
+ },
+ {
+  "id": "ext_d79c0a72b2323bf8",
+  "nome": "msg_0027_20241127_0235.wav",
+  "texto": "Centro de Operações, aqui área 4. Tordilho em BR-116 km 45. Câmbio. Olavo, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 45\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui área 4. Câmbio. Olavo, câmbio.\"\n}",
+  "seg": 0.811
+ },
+ {
+  "id": "ext_dcc555498d68296b",
+  "nome": "msg_0150_20241206_0055.wav",
+  "texto": "Centro de Operações, Aquilobo 5, Tordil, ponte sobre o corrego Pekí, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"ponte sobre o Corrego Pequi\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquilobo 5, Tordil, ponte sobre o corrego Pekí, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.928
+ },
+ {
+  "id": "ext_de1d23dc96af2a36",
+  "nome": "msg_0141_20241205_1138.wav",
+  "texto": "Cento de Operações, Aquilobo 4, Tordilho, VC-230 e 1 km 25, deslocamento normal, provável, tambor.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": null,\n  \"prioridade\": null,\n  \"texto\": \"Cento de Operações, Aquilobo 4, VC-230 e 1 km 25, deslocamento normal, provável, tambor.\"\n}",
+  "seg": 0.858
+ },
+ {
+  "id": "ext_e0f68224b4c8eae0",
+  "nome": "msg_0010_20241125_1753.wav",
+  "texto": "Centro de Operações, aqui falcão 1, martelo solicitado sobre ponto mangarbo, relampogu, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": null,\n  \"prioridade\": \"relampago\",\n  \"texto\": \"Centro de Operações, aqui falcão 1, martelo solicitado sobre ponto mangarbo, câmbio.\"\n}",
+  "seg": 0.754
+ },
+ {
+  "id": "ext_e237ca8f3c755f26",
+  "nome": "msg_0062_20241129_1750.wav",
+  "texto": "Centro de Operações, aqui falcão 3, Tordilho em BR 116 km 30, cambio, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 30\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui falcão 3, Tordilho em BR 116 km 30, cambio, provável, câmbio.\"\n}",
+  "seg": 0.959
+ },
+ {
+  "id": "ext_e552fafd43f30477",
+  "nome": "msg_0039_20241128_0834.wav",
+  "texto": "Centro de Operações, Aquilogo 2, cavalo passando próximo a Núcleo Jatoba, sentido norte, relâmpago, tumble.",
+  "publicado": "{\n  \"codinome\": \"cavalo\",\n  \"referencia_local\": \"Nucleo Jatoba\",\n  \"prioridade\": \"relampago\",\n  \"texto\": \"Centro de Operações, Aquilogo 2, cavalo passando próximo a Núcleo Jatoba, sentido norte, relâmpago, tumble.\"\n}",
+  "seg": 0.893
+ },
+ {
+  "id": "ext_e5dc4fc760870803",
+  "nome": "msg_0129_20241204_1440.wav",
+  "texto": "Centro de Operações, aqui H2, Tordilho, PR 116 km 35, deslocamento normal, provável, canlu.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 35\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui H2, deslocamento normal, provável, canlu.\"\n}",
+  "seg": 0.793
+ },
+ {
+  "id": "ext_e6fdc448f5721a48",
+  "nome": "msg_0124_20241204_1114.wav",
+  "texto": "Centro de Operações, Háguia 3, Tordilho em VC-231 km 10, câmbio, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"VC-231 km 10\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Háguia 3, câmbio, provável, câmbio.\"\n}",
+  "seg": 0.819
+ },
+ {
+  "id": "ext_e92502478921835f",
+  "nome": "msg_0022_20241126_2104.wav",
+  "texto": "Centro de Operações, AQUIADE E5, Tordilho, Morro da Barriguda, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Morro da Barriguda\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, AQUIADE E5, Morro da Barriguda, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.86
+ },
+ {
+  "id": "ext_eba34a3ea23525a3",
+  "nome": "msg_0118_20241203_2105.wav",
+  "texto": "Centro de Operações, Aquilobu 4, Tordilho em VC-231 km 20, nada a relatar, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"VC-231 km 20\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, Aquilobu 4, Tordilho em VC-231 km 20, nada a relatar, provável, câmbio.\"\n}",
+  "seg": 1.0
+ },
+ {
+  "id": "ext_ee878e90b7ebf373",
+  "nome": "msg_0139_20241205_0134.wav",
+  "texto": "Cento de operações, aqui falcão 3, tordilho em BR 116 km 30, câmbio, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 30\",\n  \"prioridade\": null,\n  \"texto\": \"Cento de operações, aqui falcão 3, tordilho em BR 116 km 30, câmbio, provável, câmbio.\"\n}",
+  "seg": 0.972
+ },
+ {
+  "id": "ext_eef327fa12c353b1",
+  "nome": "msg_0140_20241205_1114.wav",
+  "texto": "Centro de Operações, aqui Condor 1, Tordilho em Quadricula 4671, nada a relatar, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"Quadricula 4671\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Condor 1, Tordilho em Quadricula 4671, nada a relatar, provável, câmbio.\"\n}",
+  "seg": 0.935
+ },
+ {
+  "id": "ext_ef75bed7d6815bdf",
+  "nome": "msg_0055_20241129_1045.wav",
+  "texto": "Centro de Operações, Aquitrovão 1, Brasembr 116 km 15, acidente com deatura, sem vitimas, chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": null,\n  \"referencia_local\": \"BR-116 km 15\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, Aquitrovão 1, Brasembr 116 km 15, acidente com deatura, sem vitimas, câmbio.\"\n}",
+  "seg": 0.931
+ },
+ {
+  "id": "ext_f3e3a0c71a808d20",
+  "nome": "msg_0081_20241130_2119.wav",
+  "texto": "Centro de Operações, aqui Cobra 4, Tordilho em BR 116 km 75, câmbio, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 75\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Cobra 4, Tordilho em BR 116 km 75, câmbio, provável, câmbio.\"\n}",
+  "seg": 0.952
+ },
+ {
+  "id": "ext_f46d840c88d05c45",
+  "nome": "msg_0033_20241127_1935.wav",
+  "texto": "Centro de Operações, aqui Jaguar 5, Tordilho em BR 116 km 65, nada a relatar, ovário, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 65\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Jaguar 5, Tordilho em BR 116 km 65, nada a relatar, ovário, câmbio.\"\n}",
+  "seg": 0.961
+ },
+ {
+  "id": "ext_f68f184125816f21",
+  "nome": "msg_0095_20241202_1212.wav",
+  "texto": "Centro de Operações, Aquitique 4, Tordilho, VC-231 km 25, deslocamento normal, provável, tambor.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"VC-231 km 25\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquitique 4, deslocamento normal, provável, tambor.\"\n}",
+  "seg": 0.802
+ },
+ {
+  "id": "ext_f9617dddf4ff1568",
+  "nome": "msg_0074_20241130_1228.wav",
+  "texto": "Centro de Operações, Aquicobra 2, Tordilho, BR-116 km 40, deslocamento normal, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"BR-116 km 40\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, Aquicobra 2, deslocamento normal, provável, câmbio.\"\n}",
+  "seg": 0.821
+ },
+ {
+  "id": "ext_fa0e46097c1ce63e",
+  "nome": "msg_0108_20241203_0135.wav",
+  "texto": "Centro de Operações, aqui Cobra 5, bigorna confirmada, próxima a quadricula 4571, chuva, câmbio.",
+  "publicado": "{\n  \"codinome\": \"bigorna\",\n  \"referencia_local\": \"Quadricula 4571\",\n  \"prioridade\": \"chuva\",\n  \"texto\": \"Centro de Operações, aqui Cobra 5, bigorna confirmada, próxima a quadricula 4571, chuva, câmbio.\"\n}",
+  "seg": 0.893
+ },
+ {
+  "id": "ext_fabff63fe5359e07",
+  "nome": "msg_0148_20241205_2104.wav",
+  "texto": "Centro de Operações, FALCÃO 6, Tordilho em Vila Macauba, câmbio, provável, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"vila macauba\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, FALCÃO 6, em Vila Macauba, câmbio, provável, câmbio.\"\n}",
+  "seg": 0.847
+ },
+ {
+  "id": "ext_ffa85c3c1c77824b",
+  "nome": "msg_0146_20241205_1919.wav",
+  "texto": "Centro de Operações, aqui Pantera 3, Tordilho em povoado barriguda, câmbio, ovário, câmbio.",
+  "publicado": "{\n  \"codinome\": \"tordilho\",\n  \"referencia_local\": \"povoado barriguda\",\n  \"prioridade\": null,\n  \"texto\": \"Centro de Operações, aqui Pantera 3, Tordilho em povoado barriguda, câmbio, ovário, câmbio.\"\n}",
+  "seg": 0.907
+ }
+]

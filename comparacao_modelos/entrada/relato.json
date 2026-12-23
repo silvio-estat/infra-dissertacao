@@ -1,0 +1,2102 @@
+[
+ {
+  "id": "rcp_0009c9c8fb0d9324",
+  "texto": "Fracao instalada em Represa da Copaiba, PC operando normalmente. Sem necessidade de apoio.",
+  "registro": "{\"id\":10124,\"data\":\"30/11/2024 11:49:32\",\"relator\":\"Cap SCmt Pel Ap/512o Btl Inf Mtz - 6122743180\",\"localizacao\":\"22° 36' 06.3\\\" S, 44° 55' 21.4\\\" W\",\"situacao\":\"Fracao instalada em Represa da Copaiba, PC operando normalmente. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.499
+ },
+ {
+  "id": "rcp_029c6c3eaf2f35fa",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10286,\"data\":\"05/12/2024 13:55:49\",\"relator\":\"2o Sgt Adj 2o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 6928702097\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.408
+ },
+ {
+  "id": "rcp_040c663c3718718e",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10092,\"data\":\"29/11/2024 13:12:12\",\"relator\":\"1o Sgt Adj 1o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 8371698452\",\"localizacao\":\"22° 40' 27.4\\\" S, 44° 59' 09.1\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.407
+ },
+ {
+  "id": "rcp_041aead342f6b3e1",
+  "texto": "Deslocamento para Posto Mangaba concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10017,\"data\":\"26/11/2024 05:29:41\",\"relator\":\"Asp Rd Op Pel Ap/511o Btl Inf Mtz - 5738189266\",\"localizacao\":\"22° 43' 03.6\\\" S, 45° 09' 38.7\\\" W\",\"situacao\":\"Deslocamento para Posto Mangaba concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.405
+ },
+ {
+  "id": "rcp_0428f70fc06a74c3",
+  "texto": "Fracao instalada em BR-116 km 20, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10255,\"data\":\"04/12/2024 17:36:47\",\"relator\":\"2o Ten Adj Pel Ap/511o Btl Inf Mtz - 4006483085\",\"localizacao\":\"22° 42' 25.7\\\" S, 45° 04' 51.4\\\" W\",\"situacao\":\"Fracao instalada em BR-116 km 20, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.411
+ },
+ {
+  "id": "rcp_0432f71238c98480",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10232,\"data\":\"03/12/2024 23:18:20\",\"relator\":\"Asp Rd Op 2o Pel Cav Mec/51o Esqd Cav Mec - 5592097625\",\"localizacao\":\"22° 20' 07.3\\\" S, 44° 20' 40.7\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.384
+ },
+ {
+  "id": "rcp_043b1dd33ea162a5",
+  "texto": "contato com lideranca local em vila aroeira, sem ocorrencias. situacao sob controle.",
+  "registro": "{\"id\":10277,\"data\":\"05/12/2024 09:38:48\",\"relator\":\"2o Ten SCmt 3o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 6780262230\",\"localizacao\":\"22° 48' 02.1\\\" S, 45° 10' 06.0\\\" W\",\"situacao\":\"contato com lideranca local em vila aroeira, sem ocorrencias. situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_09955de1b55e1397",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10037,\"data\":\"27/11/2024 05:03:56\",\"relator\":\"1o Sgt SCmt Pel Ap/512o Btl Inf Mtz - 6054819251\",\"localizacao\":\"22° 38' 31.0\\\" S, 44° 59' 36.0\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.385
+ },
+ {
+  "id": "rcp_0a3dc10902e9d9d1",
+  "texto": "Fracao instalada em BR-116 km 110, PC operando normalmente. Situacao sob controle.",
+  "registro": "{\"id\":10018,\"data\":\"26/11/2024 05:59:32\",\"relator\":\"Asp Obs 1o Pel Cav Mec/51o Esqd Cav Mec - 6079229226\",\"localizacao\":\"22° 24' 05.2\\\" S, 44° 15' 51.1\\\" W\",\"situacao\":\"Fracao instalada em BR-116 km 110, PC operando normalmente. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_0b319826b6dd93a7",
+  "texto": "Contato com lideranca local em BR-116 km 30, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10042,\"data\":\"27/11/2024 08:18:21\",\"relator\":\"1o Sgt Ch Pel 3o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz - 7763014785\",\"localizacao\":\"22° 40' 29.6\\\" S, 44° 59' 19.9\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 30, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_0befef9a07c94d57",
+  "texto": "Contato com lideranca local em Povoado Cagaita, sem ocorrencias. Nada mais a relatar.",
+  "registro": "{\"id\":10207,\"data\":\"02/12/2024 23:37:23\",\"relator\":\"Asp Obs 1o Pel O/3a Bia O/51o GAC - 2252519575\",\"localizacao\":\"22° 29' 05.4\\\" S, 44° 38' 26.4\\\" W\",\"situacao\":\"Contato com lideranca local em Povoado Cagaita, sem ocorrencias. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.405
+ },
+ {
+  "id": "rcp_0c077bcba30ae196",
+  "texto": "deslocamento para br-116 km 10 concluido, efetivo completo. sem necessidade de apoio.",
+  "registro": "{\"id\":10297,\"data\":\"05/12/2024 19:21:41\",\"relator\":\"Cb Ch Pel Pel Com/511o Btl Inf Mtz - 6755749190\",\"localizacao\":\"22° 44' 31.3\\\" S, 45° 10' 06.6\\\" W\",\"situacao\":\"deslocamento para br-116 km 10 concluido, efetivo completo. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_0cbab75632008269",
+  "texto": "Reabastecimento de Cl III concluido em Quadricula 4671. Nada mais a relatar.",
+  "registro": "{\"id\":10300,\"data\":\"05/12/2024 23:42:35\",\"relator\":\"2o Sgt SCmt 3o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 3200486036\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Reabastecimento de Cl III concluido em Quadricula 4671. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.367
+ },
+ {
+  "id": "rcp_0d15b930f366ba81",
+  "texto": "Deslocamento para Fazenda Buriti concluido, efetivo completo. Nada mais a relatar.",
+  "registro": "{\"id\":10075,\"data\":\"28/11/2024 15:38:25\",\"relator\":\"1o Sgt Cmt Pel C Ap/51a Cia Com - 9115687585\",\"localizacao\":\"22° 39' 26.1\\\" S, 44° 41' 06.9\\\" W\",\"situacao\":\"Deslocamento para Fazenda Buriti concluido, efetivo completo. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.406
+ },
+ {
+  "id": "rcp_0d972fc76532ac4c",
+  "texto": "Deslocamento para Entroncamento BR-116 / VC-231 concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10229,\"data\":\"03/12/2024 20:14:16\",\"relator\":\"Cap Adj 3o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 6812569966\",\"localizacao\":\"22° 37' 27.5\\\" S, 44° 51' 23.4\\\" W\",\"situacao\":\"Deslocamento para Entroncamento BR-116 / VC-231 concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.41
+ },
+ {
+  "id": "rcp_0e28e82bcf0c6ab8",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Nada mais a relatar.",
+  "registro": "{\"id\":10013,\"data\":\"25/11/2024 20:14:00\",\"relator\":\"1o Ten Rd Op 3o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz - 7723450351\",\"localizacao\":\"22° 38' 30.0\\\" S, 44° 53' 53.3\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_0e60ef761df3a434",
+  "texto": "Fracao instalada em Quadricula 4571, PC operando normalmente. Situacao sob controle.",
+  "registro": "{\"id\":10039,\"data\":\"27/11/2024 06:47:12\",\"relator\":\"2o Ten Adj 1o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 8476614158\",\"localizacao\":\"22° 43' 30.7\\\" S, 45° 07' 37.3\\\" W\",\"situacao\":\"Fracao instalada em Quadricula 4571, PC operando normalmente. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_0f7cd2255253b709",
+  "texto": "reabastecimento de cl iii concluido em br-116 km 75. situacao sob controle.",
+  "registro": "{\"id\":10224,\"data\":\"03/12/2024 17:55:57\",\"relator\":\"Cap Cmt 2o Pel O/1a Bia O/51o GAC - 5167434359\",\"localizacao\":\"22° 31' 32.8\\\" S, 44° 35' 11.4\\\" W\",\"situacao\":\"reabastecimento de cl iii concluido em br-116 km 75. situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_0f8bf5bcc442191d",
+  "texto": "Contato com lideranca local em Povoado Barriguda, sem ocorrencias. Nada mais a relatar.",
+  "registro": "{\"id\":10262,\"data\":\"04/12/2024 19:30:00\",\"relator\":\"2o Ten Rd Op 2o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 8043958086\",\"localizacao\":\"22° 40' 36.9\\\" S, 44° 50' 17.9\\\" W\",\"situacao\":\"Contato com lideranca local em Povoado Barriguda, sem ocorrencias. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.414
+ },
+ {
+  "id": "rcp_0fb071446723c293",
+  "texto": "Contato com lideranca local em Quadricula 4572, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10116,\"data\":\"30/11/2024 07:42:33\",\"relator\":\"2o Ten Ch Pel 3o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 8614894407\",\"localizacao\":\"22° 37' 23.6\\\" S, 44° 51' 14.5\\\" W\",\"situacao\":\"Contato com lideranca local em Quadricula 4572, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.415
+ },
+ {
+  "id": "rcp_10d3c1c0e27103ea",
+  "texto": "Contato com lideranca local em Morro do Jatoba, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10291,\"data\":\"05/12/2024 16:30:21\",\"relator\":\"1o Sgt Cmt 3o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 6180539108\",\"localizacao\":\"22° 38' 18.1\\\" S, 44° 59' 50.4\\\" W\",\"situacao\":\"Contato com lideranca local em Morro do Jatoba, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.406
+ },
+ {
+  "id": "rcp_12f4168bca618cc2",
+  "texto": "Reabastecimento de Cl III concluido em BR-116 km 15. Sem necessidade de apoio.",
+  "registro": "{\"id\":10259,\"data\":\"04/12/2024 18:53:12\",\"relator\":\"2o Ten Adj 2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 1395407861\",\"localizacao\":\"22° 43' 29.6\\\" S, 45° 07' 21.9\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em BR-116 km 15. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.366
+ },
+ {
+  "id": "rcp_12fc4cfebd85117c",
+  "texto": "Reabastecimento de Cl III concluido em BR-116 km 25. Situacao sob controle.",
+  "registro": "{\"id\":10054,\"data\":\"27/11/2024 14:51:27\",\"relator\":\"3o Sgt Cmt 3o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz - 9736574370\",\"localizacao\":\"22° 41' 38.5\\\" S, 45° 02' 04.9\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em BR-116 km 25. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_131c0a53087e384e",
+  "texto": "Reabastecimento de Cl III concluido em Vila Copaiba. Sem necessidade de apoio.",
+  "registro": "{\"id\":10203,\"data\":\"02/12/2024 21:38:40\",\"relator\":\"3o Sgt Ch Pel 1o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 9496902695\",\"localizacao\":\"22° 36' 33.4\\\" S, 44° 58' 11.9\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Vila Copaiba. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_14776f50b3735907",
+  "texto": "Fracao instalada em BR-116 km 80, PC operando normalmente. Situacao sob controle.",
+  "registro": "{\"id\":10030,\"data\":\"26/11/2024 16:46:08\",\"relator\":\"1o Ten Ch Pel 2o Pel Eng Cmb/51a Cia Eng Cmb - 1879469607\",\"localizacao\":\"22° 30' 19.3\\\" S, 44° 32' 07.0\\\" W\",\"situacao\":\"Fracao instalada em BR-116 km 80, PC operando normalmente. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.405
+ },
+ {
+  "id": "rcp_15d00b64101df535",
+  "texto": "Deslocamento para BR-116 km 50 concluido, efetivo completo. Nada mais a relatar.",
+  "registro": "{\"id\":10123,\"data\":\"30/11/2024 11:21:34\",\"relator\":\"1o Ten Rd Op 2o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 9987734208\",\"localizacao\":\"22° 36' 26.1\\\" S, 44° 48' 22.2\\\" W\",\"situacao\":\"Deslocamento para BR-116 km 50 concluido, efetivo completo. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_16aa024381e43344",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Sem necessidade de apoio.",
+  "registro": "{\"id\":10144,\"data\":\"01/12/2024 05:49:05\",\"relator\":\"2o Ten Rd Op 1o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 3463572995\",\"localizacao\":\"22° 43' 40.7\\\" S, 45° 07' 32.1\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_194917db91e80f96",
+  "texto": "posto de bloqueio em br-116 km 95 montado e operando. sem necessidade de apoio.",
+  "registro": "{\"id\":10112,\"data\":\"30/11/2024 06:17:01\",\"relator\":\"Asp Cmt 1o Pel Eng Cmb/51a Cia Eng Cmb - 6363745317\",\"localizacao\":\"22° 27' 11.9\\\" S, 44° 23' 56.0\\\" W\",\"situacao\":\"posto de bloqueio em br-116 km 95 montado e operando. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_1a901c7b802ca5a9",
+  "texto": "Contato com lideranca local em BR-116 km 5, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10009,\"data\":\"25/11/2024 16:09:44\",\"relator\":\"2o Ten Ch Pel 1o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 7779096572\",\"localizacao\":\"22° 45' 48.3\\\" S, 45° 12' 57.1\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 5, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_1bf9b47b8b6293ad",
+  "texto": "reabastecimento de cl iii concluido em br-116 km 80. sem necessidade de apoio.",
+  "registro": "{\"id\":10117,\"data\":\"30/11/2024 07:58:10\",\"relator\":\"2o Ten Rd Op 1o Pel Eng Cmb/51a Cia Eng Cmb - 3366516113\",\"localizacao\":\"22° 30' 37.1\\\" S, 44° 32' 23.8\\\" W\",\"situacao\":\"reabastecimento de cl iii concluido em br-116 km 80. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_1cf59a71e29c333c",
+  "texto": "Deslocamento para VC-231 km 25 concluido, efetivo completo. Nada mais a relatar.",
+  "registro": "{\"id\":10195,\"data\":\"02/12/2024 17:55:13\",\"relator\":\"Cap SCmt 1o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 1081494051\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Deslocamento para VC-231 km 25 concluido, efetivo completo. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_1d40e775bc14e74e",
+  "texto": "Posto de bloqueio em BR-116 km 40 montado e operando. Situacao sob controle.",
+  "registro": "{\"id\":10216,\"data\":\"03/12/2024 11:46:20\",\"relator\":\"3o Sgt Rd Op 1o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz - 8458485214\",\"localizacao\":\"22° 38' 45.7\\\" S, 44° 53' 56.3\\\" W\",\"situacao\":\"Posto de bloqueio em BR-116 km 40 montado e operando. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_1e0cd2136161d899",
+  "texto": "Posto de bloqueio em Quadricula 4573 montado e operando. Sem necessidade de apoio.",
+  "registro": "{\"id\":10139,\"data\":\"30/11/2024 22:24:14\",\"relator\":\"Asp Ch Pel Pel Obs/51o GAC - 9076500581\",\"localizacao\":\"22° 31' 26.5\\\" S, 44° 34' 47.8\\\" W\",\"situacao\":\"Posto de bloqueio em Quadricula 4573 montado e operando. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_2077f4c098dd1135",
+  "texto": "Deslocamento para VC-231 km 25 concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10290,\"data\":\"05/12/2024 14:36:24\",\"relator\":\"Asp Adj 3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 1513814105\",\"localizacao\":\"22° 35' 07.6\\\" S, 44° 52' 31.1\\\" W\",\"situacao\":\"Deslocamento para VC-231 km 25 concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_2094927714fc6b93",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10108,\"data\":\"29/11/2024 22:06:56\",\"relator\":\"2o Ten Obs 3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 2395640034\",\"localizacao\":\"22° 37' 45.7\\\" S, 44° 51' 06.3\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_20cdd53a84cabd3c",
+  "texto": "Reabastecimento de Cl III concluido em BR-116 km 100. Situacao sob controle.",
+  "registro": "{\"id\":10268,\"data\":\"04/12/2024 23:07:50\",\"relator\":\"Asp Ch Pel 3o Pel Cav Mec/51o Esqd Cav Mec - 8922109780\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Reabastecimento de Cl III concluido em BR-116 km 100. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.406
+ },
+ {
+  "id": "rcp_213a0d09d423e3fe",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Nada mais a relatar.",
+  "registro": "{\"id\":10218,\"data\":\"03/12/2024 14:52:00\",\"relator\":\"3o Sgt Adj 2o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 7800355499\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_22203c976694d6f3",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10180,\"data\":\"02/12/2024 05:16:50\",\"relator\":\"1o Sgt Rd Op Pel Com/51o GAC - 5300635658\",\"localizacao\":\"22° 36' 55.5\\\" S, 44° 40' 37.4\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_23811f45f07bfe2f",
+  "texto": "Posto de bloqueio em Curva do Baru montado e operando. Situacao sob controle.",
+  "registro": "{\"id\":10252,\"data\":\"04/12/2024 16:33:34\",\"relator\":\"3o Sgt Adj 2o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 8422320825\",\"localizacao\":\"22° 35' 28.5\\\" S, 44° 47' 37.7\\\" W\",\"situacao\":\"Posto de bloqueio em Curva do Baru montado e operando. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_23aa90b956059ee8",
+  "texto": "Contato com lideranca local em VC-231 km 15, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10238,\"data\":\"04/12/2024 08:01:47\",\"relator\":\"1o Sgt SCmt Pel Mrt/513o Btl Inf Mtz - 3771656673\",\"localizacao\":\"22° 39' 47.3\\\" S, 44° 50' 08.8\\\" W\",\"situacao\":\"Contato com lideranca local em VC-231 km 15, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.405
+ },
+ {
+  "id": "rcp_242b5610bf11bfd3",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Sem necessidade de apoio.",
+  "registro": "{\"id\":10023,\"data\":\"26/11/2024 11:22:42\",\"relator\":\"Cb Obs 3o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz - 8063121062\",\"localizacao\":\"22° 36' 34.1\\\" S, 44° 58' 10.0\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.408
+ },
+ {
+  "id": "rcp_268b7a528105ee38",
+  "texto": "revezamento de guarda realizado, nada a relatar. sem necessidade de apoio.",
+  "registro": "{\"id\":10249,\"data\":\"04/12/2024 15:51:27\",\"relator\":\"3o Sgt Obs 3o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 6933007689\",\"localizacao\":\"22° 38' 45.8\\\" S, 45° 09' 26.5\\\" W\",\"situacao\":\"revezamento de guarda realizado, nada a relatar. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.383
+ },
+ {
+  "id": "rcp_26da9712d71b21d7",
+  "texto": "Reabastecimento de Cl III concluido em Quadricula 4671. Nada mais a relatar.",
+  "registro": "{\"id\":10056,\"data\":\"27/11/2024 15:39:43\",\"relator\":\"Cb Rd Op Pel Com/511o Btl Inf Mtz - 5414607590\",\"localizacao\":\"22° 38' 41.2\\\" S, 45° 09' 37.6\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Quadricula 4671. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.366
+ },
+ {
+  "id": "rcp_286f246ed170df72",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10184,\"data\":\"02/12/2024 08:25:02\",\"relator\":\"Cb Ch Pel 3o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 8472454689\",\"localizacao\":\"22° 45' 45.7\\\" S, 45° 12' 38.7\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_289cec15de669bb8",
+  "texto": "Reabastecimento de Cl III concluido em Posto Mangaba. Sem necessidade de apoio.",
+  "registro": "{\"id\":10146,\"data\":\"01/12/2024 07:41:02\",\"relator\":\"1o Sgt Obs 3o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 4782760975\",\"localizacao\":\"22° 43' 27.1\\\" S, 45° 09' 30.2\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Posto Mangaba. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.393
+ },
+ {
+  "id": "rcp_293f224a4ab08f4f",
+  "texto": "revezamento de guarda realizado, nada a relatar. sem necessidade de apoio.",
+  "registro": "{\"id\":10296,\"data\":\"05/12/2024 19:15:46\",\"relator\":\"1o Sgt Ch Pel 1o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz - 2706098233\",\"localizacao\":\"22° 34' 50.6\\\" S, 44° 52' 09.9\\\" W\",\"situacao\":\"revezamento de guarda realizado, nada a relatar. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.387
+ },
+ {
+  "id": "rcp_2be1964a25433909",
+  "texto": "revezamento de guarda realizado, nada a relatar. sem necessidade de apoio.",
+  "registro": "{\"id\":10086,\"data\":\"28/11/2024 21:46:57\",\"relator\":\"1o Sgt Cmt 2o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 9258748129\",\"localizacao\":\"22° 44' 48.3\\\" S, 45° 10' 21.4\\\" W\",\"situacao\":\"revezamento de guarda realizado, nada a relatar. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.273
+ },
+ {
+  "id": "rcp_2c4064f915ba6f4e",
+  "texto": "posto de bloqueio em br-116 km 65 montado e operando. sem necessidade de apoio.",
+  "registro": "{\"id\":10024,\"data\":\"26/11/2024 11:57:34\",\"relator\":\"3o Sgt Rd Op 1o Pel O/2a Bia O/51o GAC - 3547009634\",\"localizacao\":\"22° 33' 39.6\\\" S, 44° 40' 16.9\\\" W\",\"situacao\":\"posto de bloqueio em br-116 km 65 montado e operando. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.409
+ },
+ {
+  "id": "rcp_2c7220026824703d",
+  "texto": "posto de bloqueio em br-116 km 100 montado e operando. nada mais a relatar.",
+  "registro": "{\"id\":10104,\"data\":\"29/11/2024 17:23:56\",\"relator\":\"3o Sgt Ch Pel 3o Pel Cav Mec/51o Esqd Cav Mec - 7204482745\",\"localizacao\":\"22° 26' 31.7\\\" S, 44° 21' 25.2\\\" W\",\"situacao\":\"posto de bloqueio em br-116 km 100 montado e operando. nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.408
+ },
+ {
+  "id": "rcp_2d021ed5018f5d94",
+  "texto": "Contato com lideranca local em BR-116 km 60, sem ocorrencias. Nada mais a relatar.",
+  "registro": "{\"id\":10065,\"data\":\"28/11/2024 06:54:05\",\"relator\":\"2o Ten Obs 3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 2250175006\",\"localizacao\":\"22° 34' 26.5\\\" S, 44° 43' 20.1\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 60, sem ocorrencias. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_2db74e6c3176d80b",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10109,\"data\":\"29/11/2024 22:55:30\",\"relator\":\"Asp SCmt 1o Pel O/3a Bia O/51o GAC - 5287311775\",\"localizacao\":\"22° 33' 47.2\\\" S, 44° 41' 43.7\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.406
+ },
+ {
+  "id": "rcp_2ea66abc3d8bf156",
+  "texto": "Contato com lideranca local em Vila Baru, sem ocorrencias. Nada mais a relatar.",
+  "registro": "{\"id\":10148,\"data\":\"01/12/2024 10:03:47\",\"relator\":\"2o Sgt Rd Op 3o Pel Eng Cmb/51a Cia Eng Cmb - 3899705338\",\"localizacao\":\"22° 25' 40.7\\\" S, 44° 28' 52.8\\\" W\",\"situacao\":\"Contato com lideranca local em Vila Baru, sem ocorrencias. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.615
+ },
+ {
+  "id": "rcp_2f139bdc9342b3d3",
+  "texto": "reabastecimento de cl iii concluido em represa da copaiba. nada mais a relatar.",
+  "registro": "{\"id\":10247,\"data\":\"04/12/2024 13:08:17\",\"relator\":\"Asp Obs 1o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 9390086717\",\"localizacao\":\"22° 36' 23.0\\\" S, 44° 55' 36.2\\\" W\",\"situacao\":\"reabastecimento de cl iii concluido em represa da copaiba. nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.367
+ },
+ {
+  "id": "rcp_2f43040dca906f87",
+  "texto": "Deslocamento para Quadricula 4573 concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10115,\"data\":\"30/11/2024 07:28:35\",\"relator\":\"2o Ten Obs 1o Pel O/1a Bia O/51o GAC - 9253258230\",\"localizacao\":\"22° 31' 18.3\\\" S, 44° 34' 59.7\\\" W\",\"situacao\":\"Deslocamento para Quadricula 4573 concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_2fb1e6f13a71b6fb",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10257,\"data\":\"04/12/2024 18:31:04\",\"relator\":\"2o Ten Adj 1o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 8063587366\",\"localizacao\":\"22° 46' 37.7\\\" S, 45° 04' 45.6\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_31e46bbdefa8bb1b",
+  "texto": "Deslocamento para BR-116 km 40 concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10199,\"data\":\"02/12/2024 20:07:43\",\"relator\":\"1o Ten Obs Pel Com/512o Btl Inf Mtz - 6751522900\",\"localizacao\":\"22° 38' 29.2\\\" S, 44° 54' 02.8\\\" W\",\"situacao\":\"Deslocamento para BR-116 km 40 concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_31f92b7d414ed8a8",
+  "texto": "Reabastecimento de Cl III concluido em Quadricula 4573. Sem necessidade de apoio.",
+  "registro": "{\"id\":10043,\"data\":\"27/11/2024 08:37:27\",\"relator\":\"Cap Obs 2o Pel O/1a Bia O/51o GAC - 1461716345\",\"localizacao\":\"22° 31' 35.6\\\" S, 44° 34' 58.5\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Quadricula 4573. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.369
+ },
+ {
+  "id": "rcp_323d65787cc37b90",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10064,\"data\":\"27/11/2024 23:44:25\",\"relator\":\"2o Sgt Rd Op Pel Com/511o Btl Inf Mtz - 4856954571\",\"localizacao\":\"22° 43' 29.1\\\" S, 45° 07' 27.9\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_32b8ccc7bb197eec",
+  "texto": "reabastecimento de cl iii concluido em entroncamento br-116 / vc-231. nada mais a relatar.",
+  "registro": "{\"id\":10095,\"data\":\"29/11/2024 13:56:31\",\"relator\":\"3o Sgt Cmt 2o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 7067335697\",\"localizacao\":\"22° 37' 29.3\\\" S, 44° 51' 28.8\\\" W\",\"situacao\":\"reabastecimento de cl iii concluido em entroncamento br-116 / vc-231. nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.371
+ },
+ {
+  "id": "rcp_32bee49d569da8d5",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10174,\"data\":\"01/12/2024 22:08:45\",\"relator\":\"1o Sgt SCmt 2o Pel O/3a Bia O/51o GAC - 9502060325\",\"localizacao\":\"22° 32' 18.0\\\" S, 44° 37' 52.4\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_32ccdd45f68d8a20",
+  "texto": "revezamento de guarda realizado, nada a relatar. situacao sob controle.",
+  "registro": "{\"id\":10204,\"data\":\"02/12/2024 21:54:10\",\"relator\":\"2o Ten Adj 3o Pel Eng Cmb/51a Cia Eng Cmb - 1776350043\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"revezamento de guarda realizado, nada a relatar. situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_33631f30782df716",
+  "texto": "Fracao instalada em Nucleo Pequi, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10194,\"data\":\"02/12/2024 16:12:04\",\"relator\":\"2o Sgt Adj 3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 2396552907\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Fracao instalada em Nucleo Pequi, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_34417d664762fa98",
+  "texto": "Reabastecimento de Cl III concluido em VC-231 km 20. Nada mais a relatar.",
+  "registro": "{\"id\":10159,\"data\":\"01/12/2024 16:03:03\",\"relator\":\"2o Sgt Adj 3o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 1176544058\",\"localizacao\":\"22° 37' 42.9\\\" S, 44° 51' 01.5\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em VC-231 km 20. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.369
+ },
+ {
+  "id": "rcp_34babf80c776488a",
+  "texto": "Reabastecimento de Cl III concluido em Curva do Baru. Situacao sob controle.",
+  "registro": "{\"id\":10284,\"data\":\"05/12/2024 13:12:10\",\"relator\":\"Cb Rd Op 3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 3823054288\",\"localizacao\":\"22° 35' 33.8\\\" S, 44° 47' 30.4\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Curva do Baru. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_34c1c3dea8aa1137",
+  "texto": "As 1137, 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz informa embarcacao nao identificada no curso d'agua nas proximidades de Nucleo Jatoba. Mantendo Obs.",
+  "registro": "{\"id\":10283,\"data\":\"05/12/2024 12:02:13\",\"relator\":\"Cap Cmt 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 4125602483\",\"localizacao\":\"22° 44' 25.2\\\" S, 45° 00' 13.7\\\" W\",\"situacao\":\"As 1137, 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz informa embarcacao nao identificada no curso d'agua nas proximidades de Nucleo Jatoba. Mantendo Obs.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"AVISTAMENTO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.412
+ },
+ {
+  "id": "rcp_3678b2eff2d4c1f6",
+  "texto": "Contato com lideranca local em Quadricula 4572, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10068,\"data\":\"28/11/2024 09:16:48\",\"relator\":\"1o Sgt SCmt 1o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz - 5013871500\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Contato com lideranca local em Quadricula 4572, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_36a5e07fc7bdcd4b",
+  "texto": "Posto de bloqueio em Vila Macauba montado e operando. Sem necessidade de apoio.",
+  "registro": "{\"id\":10165,\"data\":\"01/12/2024 18:14:23\",\"relator\":\"1o Sgt Ch Pel Pel C2/51a Cia Com - 2986496400\",\"localizacao\":\"22° 37' 13.7\\\" S, 44° 40' 34.4\\\" W\",\"situacao\":\"Posto de bloqueio em Vila Macauba montado e operando. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.399
+ },
+ {
+  "id": "rcp_3890047561f3df2c",
+  "texto": "Deslocamento para Vila Baru concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10170,\"data\":\"01/12/2024 19:40:06\",\"relator\":\"1o Sgt SCmt 1o Pel Eng Cmb/51a Cia Eng Cmb - 2872197754\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Deslocamento para Vila Baru concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_3913893f7ca6fa6c",
+  "texto": "Fracao instalada em Quadricula 4672, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10130,\"data\":\"30/11/2024 15:51:03\",\"relator\":\"Asp Obs 1o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 9576527360\",\"localizacao\":\"22° 32' 45.6\\\" S, 44° 53' 22.1\\\" W\",\"situacao\":\"Fracao instalada em Quadricula 4672, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.406
+ },
+ {
+  "id": "rcp_39be63f7525b7aa6",
+  "texto": "Reabastecimento de Cl III concluido em Quadricula 4472. Sem necessidade de apoio.",
+  "registro": "{\"id\":10129,\"data\":\"30/11/2024 14:27:15\",\"relator\":\"Asp Obs 2o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 4160982153\",\"localizacao\":\"22° 42' 44.7\\\" S, 44° 49' 03.5\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Quadricula 4472. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.367
+ },
+ {
+  "id": "rcp_3a84e9bd308b6dc4",
+  "texto": "Reabastecimento de Cl III concluido em Nucleo Jatoba. Nada mais a relatar.",
+  "registro": "{\"id\":10183,\"data\":\"02/12/2024 07:22:23\",\"relator\":\"Asp Adj 1o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 5303612728\",\"localizacao\":\"22° 44' 27.1\\\" S, 44° 59' 59.6\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Nucleo Jatoba. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.407
+ },
+ {
+  "id": "rcp_3b6e1d5a40f25b53",
+  "texto": "Deslocamento para Represa da Copaiba concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10135,\"data\":\"30/11/2024 19:30:23\",\"relator\":\"1o Sgt Obs Pel Mrt/512o Btl Inf Mtz - 3938030091\",\"localizacao\":\"22° 36' 16.0\\\" S, 44° 55' 29.4\\\" W\",\"situacao\":\"Deslocamento para Represa da Copaiba concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.406
+ },
+ {
+  "id": "rcp_3bb6e55468aceace",
+  "texto": "revezamento de guarda realizado, nada a relatar. situacao sob controle.",
+  "registro": "{\"id\":10143,\"data\":\"30/11/2024 23:50:00\",\"relator\":\"1o Ten Adj Pel C Ap/51a Cia Com - 8284355280\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"revezamento de guarda realizado, nada a relatar. situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.407
+ },
+ {
+  "id": "rcp_3bc8c36b4b433a80",
+  "texto": "Fracao instalada em Morro do Jatoba, PC operando normalmente. Sem necessidade de apoio.",
+  "registro": "{\"id\":10285,\"data\":\"05/12/2024 13:27:06\",\"relator\":\"2o Ten Rd Op 1o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 6340379369\",\"localizacao\":\"22° 38' 25.6\\\" S, 44° 59' 23.5\\\" W\",\"situacao\":\"Fracao instalada em Morro do Jatoba, PC operando normalmente. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.409
+ },
+ {
+  "id": "rcp_3d35c8f8c5d83e4f",
+  "texto": "Reabastecimento de Cl III concluido em BR-116 km 45. Nada mais a relatar.",
+  "registro": "{\"id\":10231,\"data\":\"03/12/2024 22:17:29\",\"relator\":\"Asp SCmt 2o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 9628541302\",\"localizacao\":\"22° 37' 19.8\\\" S, 44° 51' 21.1\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em BR-116 km 45. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.364
+ },
+ {
+  "id": "rcp_3d93f0023862fbed",
+  "texto": "Fracao instalada em Quadricula 4571, PC operando normalmente. Sem necessidade de apoio.",
+  "registro": "{\"id\":10061,\"data\":\"27/11/2024 22:14:53\",\"relator\":\"3o Sgt Cmt 1o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 2855099330\",\"localizacao\":\"22° 43' 47.0\\\" S, 45° 07' 14.4\\\" W\",\"situacao\":\"Fracao instalada em Quadricula 4571, PC operando normalmente. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_3e56581919d22b0e",
+  "texto": "As 1108, 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz informa coluna de 4 Vtrs leves da forca oponente nas proximidades de Vila Copaiba. Mantendo Obs.",
+  "registro": "{\"id\":10244,\"data\":\"04/12/2024 11:32:33\",\"relator\":\"Cap Rd Op 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 3174771352\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"As 1108, 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz informa coluna de 4 Vtrs leves da forca oponente nas proximidades de Vila Copaiba. Mantendo Obs.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"AVISTAMENTO_INIMIGO\",\n  \"PRIORIDADE_COD\": \"URGENTE\"\n}",
+  "seg": 0.431
+ },
+ {
+  "id": "rcp_3e575d032ba75346",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10122,\"data\":\"30/11/2024 11:20:57\",\"relator\":\"Asp Adj 1o Pel Cav Mec/51o Esqd Cav Mec - 7122854684\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_3e859eccaa855c06",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10173,\"data\":\"01/12/2024 21:10:07\",\"relator\":\"3o Sgt SCmt Pel Mrt/513o Btl Inf Mtz - 3324408932\",\"localizacao\":\"22° 35' 29.3\\\" S, 44° 45' 33.8\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.295
+ },
+ {
+  "id": "rcp_3ef7e46b74a180dc",
+  "texto": "Deslocamento para VC-231 km 25 concluido, efetivo completo. Nada mais a relatar.",
+  "registro": "{\"id\":10298,\"data\":\"05/12/2024 20:59:22\",\"relator\":\"2o Sgt Rd Op Pel Ap/513o Btl Inf Mtz - 7870080501\",\"localizacao\":\"22° 34' 56.8\\\" S, 44° 52' 14.1\\\" W\",\"situacao\":\"Deslocamento para VC-231 km 25 concluido, efetivo completo. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.412
+ },
+ {
+  "id": "rcp_3f395eb276e44639",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10214,\"data\":\"03/12/2024 11:12:38\",\"relator\":\"3o Sgt SCmt 3o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 9039239768\",\"localizacao\":\"22° 44' 30.4\\\" S, 45° 00' 02.5\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.405
+ },
+ {
+  "id": "rcp_3f692b8423429fd4",
+  "texto": "Deslocamento para Quadricula 4472 concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10083,\"data\":\"28/11/2024 20:25:09\",\"relator\":\"Cap Adj 1o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 9421610462\",\"localizacao\":\"22° 42' 26.0\\\" S, 44° 48' 57.2\\\" W\",\"situacao\":\"Deslocamento para Quadricula 4472 concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_3ffe9623d170cd3f",
+  "texto": "Fracao instalada em Nucleo Gonçalo-Alves, PC operando normalmente. Sem necessidade de apoio.",
+  "registro": "{\"id\":10248,\"data\":\"04/12/2024 13:37:23\",\"relator\":\"2o Sgt Obs 3o Pel Cav Mec/51o Esqd Cav Mec - 5183442840\",\"localizacao\":\"22° 21' 46.7\\\" S, 44° 19' 09.8\\\" W\",\"situacao\":\"Fracao instalada em Nucleo Gonçalo-Alves, PC operando normalmente. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_405d4bc29d7a61df",
+  "texto": "Fracao instalada em Serra da Cagaita, PC operando normalmente. Situacao sob controle.",
+  "registro": "{\"id\":10137,\"data\":\"30/11/2024 20:49:11\",\"relator\":\"1o Sgt Adj 2o Pel Cav Mec/51o Esqd Cav Mec - 7077282104\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Fracao instalada em Serra da Cagaita, PC operando normalmente. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_40ad5e49c2cf33ed",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10001,\"data\":\"25/11/2024 05:27:05\",\"relator\":\"1o Ten Adj 2o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 9227111586\",\"localizacao\":\"22° 42' 35.1\\\" S, 45° 04' 33.4\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_410b647e7e2903a7",
+  "texto": "Contato com lideranca local em BR-116 km 10, sem ocorrencias. Nada mais a relatar.",
+  "registro": "{\"id\":10226,\"data\":\"03/12/2024 19:10:07\",\"relator\":\"1o Sgt Obs Pel Com/511o Btl Inf Mtz - 9150621131\",\"localizacao\":\"22° 44' 31.5\\\" S, 45° 09' 59.3\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 10, sem ocorrencias. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.409
+ },
+ {
+  "id": "rcp_410ea96eca8de71d",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10120,\"data\":\"30/11/2024 09:31:13\",\"relator\":\"3o Sgt Adj 2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 1226185771\",\"localizacao\":\"22° 45' 40.6\\\" S, 45° 12' 37.1\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_41981cdfb96b30a7",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.",
+  "registro": "{\"id\":10163,\"data\":\"01/12/2024 16:56:46\",\"relator\":\"2o Sgt Ch Pel 2o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz - 4398022639\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.383
+ },
+ {
+  "id": "rcp_42354660afd15929",
+  "texto": "Deslocamento para Morro do Jatoba concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10071,\"data\":\"28/11/2024 10:07:21\",\"relator\":\"3o Sgt Cmt 3o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 3878580068\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Deslocamento para Morro do Jatoba concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_435f5200d724b339",
+  "texto": "revezamento de guarda realizado, nada a relatar. nada mais a relatar.",
+  "registro": "{\"id\":10119,\"data\":\"30/11/2024 09:11:27\",\"relator\":\"Cb SCmt 1o Pel O/1a Bia O/51o GAC - 5915258193\",\"localizacao\":\"22° 36' 15.8\\\" S, 44° 32' 35.2\\\" W\",\"situacao\":\"revezamento de guarda realizado, nada a relatar. nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.384
+ },
+ {
+  "id": "rcp_4366464446c4f112",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10188,\"data\":\"02/12/2024 12:36:34\",\"relator\":\"Cb Obs 2o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 9793630650\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_4603286d8ba2b381",
+  "texto": "contato com lideranca local em fazenda buriti, sem ocorrencias. sem necessidade de apoio.",
+  "registro": "{\"id\":10007,\"data\":\"25/11/2024 15:12:47\",\"relator\":\"1o Ten Cmt Pel C2/51a Cia Com - 3425127525\",\"localizacao\":\"22° 39' 28.4\\\" S, 44° 40' 56.5\\\" W\",\"situacao\":\"contato com lideranca local em fazenda buriti, sem ocorrencias. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_4637b1a9ea4f0eee",
+  "texto": "Posto de bloqueio em BR-116 km 45 montado e operando. Nada mais a relatar.",
+  "registro": "{\"id\":10225,\"data\":\"03/12/2024 18:18:28\",\"relator\":\"3o Sgt Adj 2o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 4201715005\",\"localizacao\":\"22° 37' 38.9\\\" S, 44° 51' 16.5\\\" W\",\"situacao\":\"Posto de bloqueio em BR-116 km 45 montado e operando. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_47f54e3039b8ea55",
+  "texto": "Posto de bloqueio em Fazenda Buriti montado e operando. Sem necessidade de apoio.",
+  "registro": "{\"id\":10134,\"data\":\"30/11/2024 18:31:43\",\"relator\":\"1o Ten SCmt Pel Com/51a Cia Com - 6025310148\",\"localizacao\":\"22° 39' 30.9\\\" S, 44° 40' 43.2\\\" W\",\"situacao\":\"Posto de bloqueio em Fazenda Buriti montado e operando. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.407
+ },
+ {
+  "id": "rcp_4886bb3576dae1ad",
+  "texto": "Reabastecimento de Cl III concluido em BR-116 km 30. Sem necessidade de apoio.",
+  "registro": "{\"id\":10004,\"data\":\"25/11/2024 10:35:54\",\"relator\":\"1o Ten Obs 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 6361760118\",\"localizacao\":\"22° 40' 43.4\\\" S, 44° 59' 12.2\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em BR-116 km 30. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.378
+ },
+ {
+  "id": "rcp_48a8f309147a0773",
+  "texto": "Reabastecimento de Cl III concluido em BR-116 km 55. Situacao sob controle.",
+  "registro": "{\"id\":10215,\"data\":\"03/12/2024 11:25:58\",\"relator\":\"Cb SCmt Pel Com/513o Btl Inf Mtz - 8382875688\",\"localizacao\":\"22° 35' 16.3\\\" S, 44° 45' 49.6\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em BR-116 km 55. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.408
+ },
+ {
+  "id": "rcp_48e56edc0c2ddec3",
+  "texto": "Contato com lideranca local em Vila Copaiba, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10275,\"data\":\"05/12/2024 07:59:43\",\"relator\":\"Cap Rd Op Pel Com/512o Btl Inf Mtz - 7946405094\",\"localizacao\":\"22° 36' 25.1\\\" S, 44° 57' 50.9\\\" W\",\"situacao\":\"Contato com lideranca local em Vila Copaiba, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_4a06493c98d51c70",
+  "texto": "Posto de bloqueio em BR-116 km 40 montado e operando. Situacao sob controle.",
+  "registro": "{\"id\":10033,\"data\":\"26/11/2024 17:42:43\",\"relator\":\"2o Ten Ch Pel 2o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 8028963314\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Posto de bloqueio em BR-116 km 40 montado e operando. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.405
+ },
+ {
+  "id": "rcp_4abca4fc18687d8f",
+  "texto": "Fracao instalada em BR-116 km 80, PC operando normalmente. Sem necessidade de apoio.",
+  "registro": "{\"id\":10147,\"data\":\"01/12/2024 09:35:48\",\"relator\":\"2o Ten Adj 2o Pel Eng Cmb/51a Cia Eng Cmb - 7454138736\",\"localizacao\":\"22° 30' 29.9\\\" S, 44° 31' 58.8\\\" W\",\"situacao\":\"Fracao instalada em BR-116 km 80, PC operando normalmente. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.407
+ },
+ {
+  "id": "rcp_4c8b96b9c909ac26",
+  "texto": "Contato com lideranca local em Fazenda Pau-Terra, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10197,\"data\":\"02/12/2024 18:56:42\",\"relator\":\"Asp Cmt 2o Pel Eng Cmb/51a Cia Eng Cmb - 2063463974\",\"localizacao\":\"22° 24' 12.9\\\" S, 44° 25' 05.4\\\" W\",\"situacao\":\"Contato com lideranca local em Fazenda Pau-Terra, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.405
+ },
+ {
+  "id": "rcp_4cf5446d84587fc3",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.",
+  "registro": "{\"id\":10093,\"data\":\"29/11/2024 13:27:15\",\"relator\":\"1o Ten SCmt 1o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 5037709260\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.384
+ },
+ {
+  "id": "rcp_4e281a0239eb2538",
+  "texto": "Deslocamento para VC-231 km 30 concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10258,\"data\":\"04/12/2024 18:49:54\",\"relator\":\"Cap Ch Pel 3o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz - 7877757108\",\"localizacao\":\"22° 32' 28.0\\\" S, 44° 53' 11.0\\\" W\",\"situacao\":\"Deslocamento para VC-231 km 30 concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_4eb5de414fd2924b",
+  "texto": "Reabastecimento de Cl III concluido em Quadricula 4472. Sem necessidade de apoio.",
+  "registro": "{\"id\":10090,\"data\":\"29/11/2024 08:04:40\",\"relator\":\"Cb Ch Pel 2o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz - 8446049209\",\"localizacao\":\"22° 42' 42.9\\\" S, 44° 48' 56.8\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Quadricula 4472. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.368
+ },
+ {
+  "id": "rcp_4fd61490b4c68148",
+  "texto": "Deslocamento para Vila Copaiba concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10227,\"data\":\"03/12/2024 19:53:19\",\"relator\":\"Cap Obs Pel Com/512o Btl Inf Mtz - 9746708295\",\"localizacao\":\"22° 36' 39.7\\\" S, 44° 57' 42.5\\\" W\",\"situacao\":\"Deslocamento para Vila Copaiba concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_4fdd3d135cf954c9",
+  "texto": "Deslocamento para BR-116 km 40 concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10038,\"data\":\"27/11/2024 06:34:42\",\"relator\":\"2o Ten SCmt 3o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz - 5444276649\",\"localizacao\":\"22° 38' 42.9\\\" S, 44° 53' 53.5\\\" W\",\"situacao\":\"Deslocamento para BR-116 km 40 concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.405
+ },
+ {
+  "id": "rcp_508221f6d37c0fcc",
+  "texto": "Reabastecimento de Cl III concluido em Quadricula 4473. Situacao sob controle.",
+  "registro": "{\"id\":10019,\"data\":\"26/11/2024 06:18:10\",\"relator\":\"1o Ten SCmt Pel Com/51o GAC - 2760731715\",\"localizacao\":\"22° 36' 22.8\\\" S, 44° 32' 30.3\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Quadricula 4473. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.406
+ },
+ {
+  "id": "rcp_50c8196c36c22c8f",
+  "texto": "As 1737, 2a Cia Fuz/512o Btl Inf Mtz informa embarcacao nao identificada no curso d'agua nas proximidades de Represa da Copaiba. Situacao sob controle.",
+  "registro": "{\"id\":10080,\"data\":\"28/11/2024 18:07:55\",\"relator\":\"Cb Ch Pel 2a Cia Fuz/512o Btl Inf Mtz - 5679234687\",\"localizacao\":\"22° 36' 09.7\\\" S, 44° 55' 45.0\\\" W\",\"situacao\":\"As 1737, 2a Cia Fuz/512o Btl Inf Mtz informa embarcacao nao identificada no curso d'agua nas proximidades de Represa da Copaiba. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"AVISTAMENTO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.412
+ },
+ {
+  "id": "rcp_51fd9afc3b3653a4",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10299,\"data\":\"05/12/2024 23:37:12\",\"relator\":\"Cb Obs 2o Pel O/2a Bia O/51o GAC - 4296148067\",\"localizacao\":\"22° 30' 03.4\\\" S, 44° 36' 05.7\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_52bd660312591744",
+  "texto": "Contato com lideranca local em BR-116 km 15, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10022,\"data\":\"26/11/2024 09:39:31\",\"relator\":\"2o Sgt SCmt 2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 1279462718\",\"localizacao\":\"22° 43' 41.8\\\" S, 45° 07' 33.5\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 15, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_53410f15b991793e",
+  "texto": "Contato com lideranca local em BR-116 km 35, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10181,\"data\":\"02/12/2024 05:37:16\",\"relator\":\"2o Ten Adj Pel Mrt/512o Btl Inf Mtz - 5437432614\",\"localizacao\":\"22° 39' 47.3\\\" S, 44° 56' 40.5\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 35, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_5435cc28462bc65c",
+  "texto": "Reabastecimento de Cl III concluido em BR-116 km 95. Nada mais a relatar.",
+  "registro": "{\"id\":10272,\"data\":\"05/12/2024 05:36:05\",\"relator\":\"Asp Obs 2o Pel Eng Cmb/51a Cia Eng Cmb - 7735390424\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Reabastecimento de Cl III concluido em BR-116 km 95. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.364
+ },
+ {
+  "id": "rcp_545eabb997f98971",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10020,\"data\":\"26/11/2024 07:33:55\",\"relator\":\"Cap Ch Pel 2o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 2066234969\",\"localizacao\":\"22° 45' 30.5\\\" S, 45° 12' 45.7\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.399
+ },
+ {
+  "id": "rcp_560706a86b439a50",
+  "texto": "deslocamento para quadricula 4472 concluido, efetivo completo. situacao sob controle.",
+  "registro": "{\"id\":10028,\"data\":\"26/11/2024 14:16:18\",\"relator\":\"2o Ten Rd Op Pel Ap/513o Btl Inf Mtz - 9420654317\",\"localizacao\":\"22° 42' 29.2\\\" S, 44° 48' 55.6\\\" W\",\"situacao\":\"deslocamento para quadricula 4472 concluido, efetivo completo. situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_56d230ff92aadb09",
+  "texto": "Reabastecimento de Cl III concluido em BR-116 km 10. Situacao sob controle.",
+  "registro": "{\"id\":10264,\"data\":\"04/12/2024 20:03:27\",\"relator\":\"Asp Adj 1o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 6120062541\",\"localizacao\":\"22° 44' 38.7\\\" S, 45° 10' 19.0\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em BR-116 km 10. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_56e3a6caf460dc6b",
+  "texto": "Contato com lideranca local em BR-116 km 50, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10200,\"data\":\"02/12/2024 20:25:56\",\"relator\":\"1o Sgt Rd Op Pel Com/513o Btl Inf Mtz - 3533848710\",\"localizacao\":\"22° 36' 21.3\\\" S, 44° 48' 23.9\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 50, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_5843d5bd6428da48",
+  "texto": "Deslocamento para BR-116 km 75 concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10107,\"data\":\"29/11/2024 21:58:42\",\"relator\":\"3o Sgt SCmt 2o Pel O/1a Bia O/51o GAC - 6572779621\",\"localizacao\":\"22° 31' 34.4\\\" S, 44° 35' 09.7\\\" W\",\"situacao\":\"Deslocamento para BR-116 km 75 concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.41
+ },
+ {
+  "id": "rcp_5af19ad70b2f09c6",
+  "texto": "Reabastecimento de Cl III concluido em VC-231 km 30. Nada mais a relatar.",
+  "registro": "{\"id\":10089,\"data\":\"29/11/2024 05:05:30\",\"relator\":\"Cap Rd Op 3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 1405661922\",\"localizacao\":\"22° 32' 27.7\\\" S, 44° 53' 39.0\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em VC-231 km 30. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.365
+ },
+ {
+  "id": "rcp_5b3c40f74e4b5d25",
+  "texto": "as 1216, 2o pel fuz/2a cia fuz/512o btl inf mtz informa drone nao identificado sobrevoando a area nas proximidades de morro do jatoba. sem necessidade de apoio.",
+  "registro": "{\"id\":10048,\"data\":\"27/11/2024 12:35:01\",\"relator\":\"2o Sgt Cmt 2o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 8988862439\",\"localizacao\":\"22° 38' 19.6\\\" S, 44° 59' 31.1\\\" W\",\"situacao\":\"as 1216, 2o pel fuz/2a cia fuz/512o btl inf mtz informa drone nao identificado sobrevoando a area nas proximidades de morro do jatoba. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"AVISTAMENTO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.41
+ },
+ {
+  "id": "rcp_5d1caf709b134e19",
+  "texto": "Contato com lideranca local em Quadricula 4572, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10241,\"data\":\"04/12/2024 09:38:11\",\"relator\":\"1o Sgt Cmt 1o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 2503707128\",\"localizacao\":\"22° 37' 44.0\\\" S, 44° 51' 03.4\\\" W\",\"situacao\":\"Contato com lideranca local em Quadricula 4572, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_5d4702f0ff37f661",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Sem necessidade de apoio.",
+  "registro": "{\"id\":10140,\"data\":\"30/11/2024 22:34:28\",\"relator\":\"Cb Cmt 2o Pel Cav Mec/51o Esqd Cav Mec - 7745869568\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_5d61aed33dcbe09f",
+  "texto": "Reabastecimento de Cl III concluido em Fazenda Buriti. Situacao sob controle.",
+  "registro": "{\"id\":10136,\"data\":\"30/11/2024 20:11:07\",\"relator\":\"Asp Obs 1o Pel O/1a Bia O/51o GAC - 2602566764\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Reabastecimento de Cl III concluido em Fazenda Buriti. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_5e99f2be049991ee",
+  "texto": "patrulha no eixo vc-231 realizada sem alteracao. sem necessidade de apoio.",
+  "registro": "{\"id\":10046,\"data\":\"27/11/2024 11:48:24\",\"relator\":\"2o Ten Obs 3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 1782516525\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"patrulha no eixo vc-231 realizada sem alteracao. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_5ead03b9028389d0",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Nada mais a relatar.",
+  "registro": "{\"id\":10026,\"data\":\"26/11/2024 12:20:43\",\"relator\":\"Cb Cmt 3o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 1398425978\",\"localizacao\":\"22° 48' 29.0\\\" S, 45° 05' 07.8\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_5f9df5e2c2d81c9c",
+  "texto": "Fracao instalada em BR-116 km 20, PC operando normalmente. Sem necessidade de apoio.",
+  "registro": "{\"id\":10185,\"data\":\"02/12/2024 08:39:22\",\"relator\":\"2o Sgt SCmt Pel Com/511o Btl Inf Mtz - 2172859330\",\"localizacao\":\"22° 42' 22.8\\\" S, 45° 04' 37.0\\\" W\",\"situacao\":\"Fracao instalada em BR-116 km 20, PC operando normalmente. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_5fb3d8ba77f13f5a",
+  "texto": "fracao instalada em fazenda sucupira, pc operando normalmente. nada mais a relatar.",
+  "registro": "{\"id\":10149,\"data\":\"01/12/2024 10:50:14\",\"relator\":\"2o Ten Adj 1o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 1828210243\",\"localizacao\":\"22° 46' 37.7\\\" S, 45° 05' 06.0\\\" W\",\"situacao\":\"fracao instalada em fazenda sucupira, pc operando normalmente. nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_61eb21eb67b1c336",
+  "texto": "Reabastecimento de Cl III concluido em Povoado Barriguda. Situacao sob controle.",
+  "registro": "{\"id\":10053,\"data\":\"27/11/2024 14:37:58\",\"relator\":\"Cb SCmt 1o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 9596505495\",\"localizacao\":\"22° 40' 39.6\\\" S, 44° 50' 17.6\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Povoado Barriguda. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_62616c29e533d753",
+  "texto": "Reabastecimento de Cl III concluido em Povoado Cagaita. Nada mais a relatar.",
+  "registro": "{\"id\":10097,\"data\":\"29/11/2024 14:23:00\",\"relator\":\"2o Ten Adj 1o Pel O/2a Bia O/51o GAC - 9092862231\",\"localizacao\":\"22° 29' 12.2\\\" S, 44° 38' 19.2\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Povoado Cagaita. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.363
+ },
+ {
+  "id": "rcp_627a428205208a33",
+  "texto": "Deslocamento para Posto Mangaba concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10245,\"data\":\"04/12/2024 12:56:12\",\"relator\":\"Asp Adj Pel Mrt/511o Btl Inf Mtz - 4161470143\",\"localizacao\":\"22° 43' 21.2\\\" S, 45° 09' 44.2\\\" W\",\"situacao\":\"Deslocamento para Posto Mangaba concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_631c8eac889f57b8",
+  "texto": "Contato com lideranca local em BR-116 km 30, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10105,\"data\":\"29/11/2024 19:54:22\",\"relator\":\"2o Sgt Cmt 1o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 3693538453\",\"localizacao\":\"22° 40' 30.6\\\" S, 44° 59' 24.0\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 30, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_639e049e4231d58d",
+  "texto": "Deslocamento para VC-231 km 10 concluido, efetivo completo. Nada mais a relatar.",
+  "registro": "{\"id\":10067,\"data\":\"28/11/2024 08:46:08\",\"relator\":\"2o Ten Cmt 3o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz - 1772359330\",\"localizacao\":\"22° 42' 35.6\\\" S, 44° 49' 02.1\\\" W\",\"situacao\":\"Deslocamento para VC-231 km 10 concluido, efetivo completo. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_63db12a357f242d1",
+  "texto": "Posto de bloqueio em Fazenda Sucupira montado e operando. Sem necessidade de apoio.",
+  "registro": "{\"id\":10279,\"data\":\"05/12/2024 10:49:21\",\"relator\":\"2o Sgt Ch Pel 2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 6884592882\",\"localizacao\":\"22° 46' 55.4\\\" S, 45° 04' 49.0\\\" W\",\"situacao\":\"Posto de bloqueio em Fazenda Sucupira montado e operando. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_64bc1d25470df1f3",
+  "texto": "Contato com lideranca local em Povoado Pau-Terra, sem ocorrencias. Nada mais a relatar.",
+  "registro": "{\"id\":10035,\"data\":\"26/11/2024 19:09:39\",\"relator\":\"Asp Rd Op 3o Pel Cav Mec/51o Esqd Cav Mec - 7784037911\",\"localizacao\":\"22° 29' 38.1\\\" S, 44° 21' 02.8\\\" W\",\"situacao\":\"Contato com lideranca local em Povoado Pau-Terra, sem ocorrencias. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_65440e0b369b06bb",
+  "texto": "Deslocamento para BR-116 km 10 concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10156,\"data\":\"01/12/2024 14:13:55\",\"relator\":\"Cap SCmt 1o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 1684743302\",\"localizacao\":\"22° 44' 25.9\\\" S, 45° 10' 05.3\\\" W\",\"situacao\":\"Deslocamento para BR-116 km 10 concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_66085acbd118f22d",
+  "texto": "Contato com lideranca local em Quadricula 4573, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10280,\"data\":\"05/12/2024 11:07:25\",\"relator\":\"Asp Ch Pel 1o Pel O/1a Bia O/51o GAC - 8528375423\",\"localizacao\":\"22° 31' 33.8\\\" S, 44° 34' 48.9\\\" W\",\"situacao\":\"Contato com lideranca local em Quadricula 4573, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_66213c2f4232f535",
+  "texto": "Deslocamento para BR-116 km 35 concluido, efetivo completo. Nada mais a relatar.",
+  "registro": "{\"id\":10175,\"data\":\"01/12/2024 22:27:35\",\"relator\":\"2o Sgt Cmt Pel Com/512o Btl Inf Mtz - 7628019885\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Deslocamento para BR-116 km 35 concluido, efetivo completo. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_67ae1f37cf5974b0",
+  "texto": "Fracao instalada em Vila Macauba, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10063,\"data\":\"27/11/2024 23:17:17\",\"relator\":\"Cap Cmt Pel C2/51a Cia Com - 9604937506\",\"localizacao\":\"22° 37' 10.2\\\" S, 44° 40' 45.3\\\" W\",\"situacao\":\"Fracao instalada em Vila Macauba, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_68a712fd3cbcb2f2",
+  "texto": "contato com lideranca local em br-116 km 20, sem ocorrencias. sem necessidade de apoio.",
+  "registro": "{\"id\":10078,\"data\":\"28/11/2024 17:29:13\",\"relator\":\"2o Ten SCmt 1o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 2410414014\",\"localizacao\":\"22° 42' 22.7\\\" S, 45° 04' 50.0\\\" W\",\"situacao\":\"contato com lideranca local em br-116 km 20, sem ocorrencias. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_6b18794bb093f9bb",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10281,\"data\":\"05/12/2024 11:54:19\",\"relator\":\"1o Ten Rd Op 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 1592331667\",\"localizacao\":\"22° 40' 34.0\\\" S, 44° 59' 15.0\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_6d758f31b87069f6",
+  "texto": "Deslocamento para BR-116 km 70 concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10003,\"data\":\"25/11/2024 08:07:32\",\"relator\":\"2o Sgt Rd Op 2o Pel O/3a Bia O/51o GAC - 1662515643\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Deslocamento para BR-116 km 70 concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_6d7bd3120a9fb64b",
+  "texto": "Contato com lideranca local em BR-116 km 50, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10118,\"data\":\"30/11/2024 08:24:45\",\"relator\":\"Cb Adj 3o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 3854508592\",\"localizacao\":\"22° 36' 38.1\\\" S, 44° 48' 21.7\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 50, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_6d831fdb586ac76f",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.",
+  "registro": "{\"id\":10162,\"data\":\"01/12/2024 16:55:25\",\"relator\":\"2o Ten Cmt 1o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 9693933356\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.382
+ },
+ {
+  "id": "rcp_6edbf9e4fd3c07cc",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10034,\"data\":\"26/11/2024 17:48:06\",\"relator\":\"1o Sgt Rd Op 1o Pel Cav Mec/51o Esqd Cav Mec - 9769676435\",\"localizacao\":\"22° 29' 35.7\\\" S, 44° 21' 18.7\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_706f7c325f290551",
+  "texto": "contato com lideranca local em ponte sobre o corrego aroeira, sem ocorrencias. sem necessidade de apoio.",
+  "registro": "{\"id\":10282,\"data\":\"05/12/2024 11:55:26\",\"relator\":\"2o Sgt Cmt 3o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 6434682150\",\"localizacao\":\"22° 42' 13.0\\\" S, 45° 03' 34.8\\\" W\",\"situacao\":\"contato com lideranca local em ponte sobre o corrego aroeira, sem ocorrencias. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.616
+ },
+ {
+  "id": "rcp_74a916be8bee7893",
+  "texto": "Contato com lideranca local em Curva do Baru, sem ocorrencias. Nada mais a relatar.",
+  "registro": "{\"id\":10240,\"data\":\"04/12/2024 09:03:39\",\"relator\":\"Asp Ch Pel 3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 6514437203\",\"localizacao\":\"22° 35' 40.3\\\" S, 44° 47' 29.7\\\" W\",\"situacao\":\"Contato com lideranca local em Curva do Baru, sem ocorrencias. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_75ab58701a961825",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10051,\"data\":\"27/11/2024 13:06:56\",\"relator\":\"1o Ten Obs 1o Pel Eng Cmb/51a Cia Eng Cmb - 5007621634\",\"localizacao\":\"22° 30' 12.4\\\" S, 44° 32' 10.4\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_75ffebd16ce42f2c",
+  "texto": "Contato com lideranca local em Nucleo Jatoba, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10055,\"data\":\"27/11/2024 14:52:15\",\"relator\":\"1o Ten Adj 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 6032689562\",\"localizacao\":\"22° 44' 36.1\\\" S, 45° 00' 01.5\\\" W\",\"situacao\":\"Contato com lideranca local em Nucleo Jatoba, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_77b789ef7c635204",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10059,\"data\":\"27/11/2024 19:19:14\",\"relator\":\"Asp Ch Pel 1o Pel Eng Cmb/51a Cia Eng Cmb - 4261650979\",\"localizacao\":\"22° 28' 25.9\\\" S, 44° 26' 46.2\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_78394eb50bf4022d",
+  "texto": "Fracao instalada em BR-116 km 5, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10154,\"data\":\"01/12/2024 13:00:39\",\"relator\":\"2o Ten Adj 3o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 6863182532\",\"localizacao\":\"22° 45' 35.7\\\" S, 45° 12' 49.0\\\" W\",\"situacao\":\"Fracao instalada em BR-116 km 5, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.407
+ },
+ {
+  "id": "rcp_784664e48aa3be50",
+  "texto": "Reabastecimento de Cl III concluido em VC-231 km 25. Situacao sob controle.",
+  "registro": "{\"id\":10269,\"data\":\"05/12/2024 05:06:36\",\"relator\":\"1o Ten Rd Op Pel Ap/513o Btl Inf Mtz - 8569556573\",\"localizacao\":\"22° 35' 01.3\\\" S, 44° 52' 17.5\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em VC-231 km 25. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.371
+ },
+ {
+  "id": "rcp_784ccabbfc8b0894",
+  "texto": "revezamento de guarda realizado, nada a relatar. nada mais a relatar.",
+  "registro": "{\"id\":10012,\"data\":\"25/11/2024 19:36:19\",\"relator\":\"Cb SCmt 3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 8197846916\",\"localizacao\":\"22° 37' 26.5\\\" S, 44° 50' 59.2\\\" W\",\"situacao\":\"revezamento de guarda realizado, nada a relatar. nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.387
+ },
+ {
+  "id": "rcp_78b704dc65e7d325",
+  "texto": "Contato com lideranca local em BR-116 km 15, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10212,\"data\":\"03/12/2024 08:13:14\",\"relator\":\"2o Sgt Rd Op 1o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 6457065887\",\"localizacao\":\"22° 43' 48.9\\\" S, 45° 07' 19.4\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 15, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.409
+ },
+ {
+  "id": "rcp_7948f1040c087e47",
+  "texto": "Deslocamento para BR-116 km 20 concluido, efetivo completo. Nada mais a relatar.",
+  "registro": "{\"id\":10015,\"data\":\"25/11/2024 23:20:18\",\"relator\":\"Cb SCmt 3o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 5232321765\",\"localizacao\":\"22° 42' 21.6\\\" S, 45° 04' 39.9\\\" W\",\"situacao\":\"Deslocamento para BR-116 km 20 concluido, efetivo completo. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.41
+ },
+ {
+  "id": "rcp_7974afc686ca29f9",
+  "texto": "revezamento de guarda realizado, nada a relatar. sem necessidade de apoio.",
+  "registro": "{\"id\":10293,\"data\":\"05/12/2024 18:42:56\",\"relator\":\"Cb Cmt Pel Mrt/513o Btl Inf Mtz - 4890609510\",\"localizacao\":\"22° 42' 26.0\\\" S, 44° 49' 09.4\\\" W\",\"situacao\":\"revezamento de guarda realizado, nada a relatar. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.385
+ },
+ {
+  "id": "rcp_798c36e7f7a2e6ec",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10271,\"data\":\"05/12/2024 05:19:34\",\"relator\":\"Cb Rd Op 1o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 6133973899\",\"localizacao\":\"22° 42' 39.5\\\" S, 44° 49' 01.8\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_7ab27ef6d756cae4",
+  "texto": "Fracao instalada em BR-116 km 5, PC operando normalmente. Situacao sob controle.",
+  "registro": "{\"id\":10234,\"data\":\"04/12/2024 06:02:23\",\"relator\":\"1o Sgt SCmt Pel Com/511o Btl Inf Mtz - 2940309548\",\"localizacao\":\"22° 45' 41.9\\\" S, 45° 12' 54.2\\\" W\",\"situacao\":\"Fracao instalada em BR-116 km 5, PC operando normalmente. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_7d7609c9c78ff875",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10152,\"data\":\"01/12/2024 12:15:16\",\"relator\":\"2o Sgt Ch Pel 1o Pel O/3a Bia O/51o GAC - 7345180423\",\"localizacao\":\"22° 36' 17.9\\\" S, 44° 32' 36.8\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_7dbab5c2b2aca99f",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10256,\"data\":\"04/12/2024 18:12:03\",\"relator\":\"Cap Cmt 2o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz - 2291706927\",\"localizacao\":\"22° 37' 39.9\\\" S, 44° 51' 27.4\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_804a2dc70a0f5181",
+  "texto": "Deslocamento para Povoado Sucupira concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10091,\"data\":\"29/11/2024 08:14:05\",\"relator\":\"Cap Adj 2o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 3277525289\",\"localizacao\":\"22° 39' 56.6\\\" S, 45° 07' 44.0\\\" W\",\"situacao\":\"Deslocamento para Povoado Sucupira concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_811fb6a94884464a",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10155,\"data\":\"01/12/2024 13:06:59\",\"relator\":\"3o Sgt Adj 3o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 9731835946\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_81e1ac2ad14ba58e",
+  "texto": "Fracao instalada em BR-116 km 60, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10142,\"data\":\"30/11/2024 23:12:00\",\"relator\":\"Cb Rd Op 1o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz - 2001905538\",\"localizacao\":\"22° 34' 22.6\\\" S, 44° 42' 57.1\\\" W\",\"situacao\":\"Fracao instalada em BR-116 km 60, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_831151f6aa41cf7d",
+  "texto": "Posto de bloqueio em Vila Aroeira montado e operando. Sem necessidade de apoio.",
+  "registro": "{\"id\":10084,\"data\":\"28/11/2024 21:34:22\",\"relator\":\"Cb Obs Pel Ap/511o Btl Inf Mtz - 1929793228\",\"localizacao\":\"22° 48' 09.5\\\" S, 45° 10' 10.4\\\" W\",\"situacao\":\"Posto de bloqueio em Vila Aroeira montado e operando. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.399
+ },
+ {
+  "id": "rcp_834a6ad202a58810",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Nada mais a relatar.",
+  "registro": "{\"id\":10066,\"data\":\"28/11/2024 08:24:26\",\"relator\":\"2o Sgt SCmt 3o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 8438706172\",\"localizacao\":\"22° 38' 20.9\\\" S, 44° 53' 57.3\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_83f49b80be2b7a62",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Nada mais a relatar.",
+  "registro": "{\"id\":10201,\"data\":\"02/12/2024 21:26:41\",\"relator\":\"Cb Obs Pel Ap/511o Btl Inf Mtz - 6080885519\",\"localizacao\":\"22° 43' 14.2\\\" S, 45° 09' 37.3\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_84242fe6b478a543",
+  "texto": "Contato com lideranca local em Morro do Jatoba, sem ocorrencias. Nada mais a relatar.",
+  "registro": "{\"id\":10164,\"data\":\"01/12/2024 18:09:42\",\"relator\":\"Asp Adj 3o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 1855453819\",\"localizacao\":\"22° 38' 11.6\\\" S, 44° 59' 39.2\\\" W\",\"situacao\":\"Contato com lideranca local em Morro do Jatoba, sem ocorrencias. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_843e050cf6d718be",
+  "texto": "Posto de bloqueio em Entroncamento BR-116 / VC-231 montado e operando. Situacao sob controle.",
+  "registro": "{\"id\":10060,\"data\":\"27/11/2024 21:48:31\",\"relator\":\"1o Sgt Rd Op Pel Mrt/513o Btl Inf Mtz - 7008116912\",\"localizacao\":\"22° 37' 23.7\\\" S, 44° 51' 04.4\\\" W\",\"situacao\":\"Posto de bloqueio em Entroncamento BR-116 / VC-231 montado e operando. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_8bf54bea88aac73c",
+  "texto": "Contato com lideranca local em BR-116 km 110, sem ocorrencias. Nada mais a relatar.",
+  "registro": "{\"id\":10011,\"data\":\"25/11/2024 18:01:33\",\"relator\":\"1o Ten SCmt 1o Pel Cav Mec/51o Esqd Cav Mec - 8127673432\",\"localizacao\":\"22° 24' 22.7\\\" S, 44° 15' 51.7\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 110, sem ocorrencias. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_8e7cd036dc6c4e32",
+  "texto": "Reabastecimento de Cl III concluido em Fazenda Buriti. Nada mais a relatar.",
+  "registro": "{\"id\":10213,\"data\":\"03/12/2024 10:22:58\",\"relator\":\"Asp Obs Pel Com/51a Cia Com - 7588152796\",\"localizacao\":\"22° 39' 39.9\\\" S, 44° 41' 06.8\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Fazenda Buriti. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_8f72727f27dfc342",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Nada mais a relatar.",
+  "registro": "{\"id\":10082,\"data\":\"28/11/2024 19:23:37\",\"relator\":\"Cap Obs 1o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 4395219001\",\"localizacao\":\"22° 36' 38.4\\\" S, 44° 48' 38.6\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_8f75958c7a4d3deb",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.",
+  "registro": "{\"id\":10029,\"data\":\"26/11/2024 15:03:26\",\"relator\":\"1o Sgt Obs Pel Ap/513o Btl Inf Mtz - 9545076689\",\"localizacao\":\"22° 37' 41.0\\\" S, 44° 51' 22.5\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.385
+ },
+ {
+  "id": "rcp_92a8e770f22e002a",
+  "texto": "Contato com lideranca local em Vila Macauba, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10196,\"data\":\"02/12/2024 18:03:08\",\"relator\":\"1o Ten Obs Pel C2/51a Cia Com - 7549331988\",\"localizacao\":\"22° 37' 18.3\\\" S, 44° 40' 49.4\\\" W\",\"situacao\":\"Contato com lideranca local em Vila Macauba, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.414
+ },
+ {
+  "id": "rcp_93ec54ec88734c55",
+  "texto": "Posto de bloqueio em Vila Baru montado e operando. Nada mais a relatar.",
+  "registro": "{\"id\":10246,\"data\":\"04/12/2024 12:57:45\",\"relator\":\"1o Sgt Obs 2o Pel Eng Cmb/51a Cia Eng Cmb - 8775145654\",\"localizacao\":\"22° 25' 30.9\\\" S, 44° 28' 53.1\\\" W\",\"situacao\":\"Posto de bloqueio em Vila Baru montado e operando. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_954bca92e011e44f",
+  "texto": "Posto de bloqueio em Nucleo Pequi montado e operando. Nada mais a relatar.",
+  "registro": "{\"id\":10260,\"data\":\"04/12/2024 18:59:01\",\"relator\":\"Asp SCmt 3o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 6732691069\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Posto de bloqueio em Nucleo Pequi montado e operando. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_982207d108e19581",
+  "texto": "Reabastecimento de Cl III concluido em Represa da Copaiba. Situacao sob controle.",
+  "registro": "{\"id\":10128,\"data\":\"30/11/2024 13:59:35\",\"relator\":\"Cb Cmt 3o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 3905797557\",\"localizacao\":\"22° 36' 17.7\\\" S, 44° 55' 34.7\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Represa da Copaiba. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_98775b44d5efd9d4",
+  "texto": "Posto de bloqueio em Morro do Jatoba montado e operando. Nada mais a relatar.",
+  "registro": "{\"id\":10133,\"data\":\"30/11/2024 18:21:32\",\"relator\":\"1o Ten Ch Pel Pel Mrt/512o Btl Inf Mtz - 6620681882\",\"localizacao\":\"22° 38' 20.2\\\" S, 44° 59' 37.8\\\" W\",\"situacao\":\"Posto de bloqueio em Morro do Jatoba montado e operando. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_9899dc9ce5746ee4",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10021,\"data\":\"26/11/2024 08:31:48\",\"relator\":\"Asp Adj 3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 1643896905\",\"localizacao\":\"22° 32' 51.0\\\" S, 44° 48' 16.5\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_98f94611134c8352",
+  "texto": "Contato com lideranca local em Vau do Corrego Macauba, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10025,\"data\":\"26/11/2024 12:05:45\",\"relator\":\"1o Sgt Ch Pel 2o Pel O/1a Bia O/51o GAC - 3036724869\",\"localizacao\":\"22° 29' 57.3\\\" S, 44° 36' 20.4\\\" W\",\"situacao\":\"Contato com lideranca local em Vau do Corrego Macauba, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_998c3b96b968e6e9",
+  "texto": "contato com lideranca local em quadricula 4573, sem ocorrencias. nada mais a relatar.",
+  "registro": "{\"id\":10186,\"data\":\"02/12/2024 11:03:15\",\"relator\":\"1o Ten Ch Pel 2o Pel O/3a Bia O/51o GAC - 7793842669\",\"localizacao\":\"22° 31' 38.8\\\" S, 44° 34' 53.9\\\" W\",\"situacao\":\"contato com lideranca local em quadricula 4573, sem ocorrencias. nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.363
+ },
+ {
+  "id": "rcp_99b6aed86d93c267",
+  "texto": "Reabastecimento de Cl III concluido em Povoado Sucupira. Sem necessidade de apoio.",
+  "registro": "{\"id\":10132,\"data\":\"30/11/2024 17:08:31\",\"relator\":\"Cap Rd Op 3o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 4554171256\",\"localizacao\":\"22° 40' 02.3\\\" S, 45° 07' 45.2\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Povoado Sucupira. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.364
+ },
+ {
+  "id": "rcp_9ae52565a8a87338",
+  "texto": "Fracao instalada em Fazenda Sucupira, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10102,\"data\":\"29/11/2024 16:29:58\",\"relator\":\"1o Ten Obs Pel Mrt/511o Btl Inf Mtz - 2277173910\",\"localizacao\":\"22° 46' 55.1\\\" S, 45° 05' 04.0\\\" W\",\"situacao\":\"Fracao instalada em Fazenda Sucupira, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_9afd0219c0b64773",
+  "texto": "Reabastecimento de Cl III concluido em Quadricula 4571. Sem necessidade de apoio.",
+  "registro": "{\"id\":10205,\"data\":\"02/12/2024 22:47:36\",\"relator\":\"Cb Ch Pel 1o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 1245591738\",\"localizacao\":\"22° 43' 42.7\\\" S, 45° 07' 34.4\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Quadricula 4571. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.364
+ },
+ {
+  "id": "rcp_9c20e4d7e8141bce",
+  "texto": "Reabastecimento de Cl III concluido em Morro do Jatoba. Nada mais a relatar.",
+  "registro": "{\"id\":10221,\"data\":\"03/12/2024 16:26:31\",\"relator\":\"2o Sgt Ch Pel Pel Mrt/512o Btl Inf Mtz - 6586963410\",\"localizacao\":\"22° 38' 34.5\\\" S, 44° 59' 34.3\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Morro do Jatoba. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_9cba66df211b92a2",
+  "texto": "Fracao instalada em BR-116 km 60, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10150,\"data\":\"01/12/2024 11:09:27\",\"relator\":\"3o Sgt Obs 3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 1334045783\",\"localizacao\":\"22° 34' 32.4\\\" S, 44° 43' 21.1\\\" W\",\"situacao\":\"Fracao instalada em BR-116 km 60, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_9d0ef661fd5110a8",
+  "texto": "Posto de bloqueio em Quadricula 4571 montado e operando. Nada mais a relatar.",
+  "registro": "{\"id\":10169,\"data\":\"01/12/2024 19:20:40\",\"relator\":\"2o Ten SCmt 2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 3095295145\",\"localizacao\":\"22° 43' 40.3\\\" S, 45° 07' 27.0\\\" W\",\"situacao\":\"Posto de bloqueio em Quadricula 4571 montado e operando. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_9d2bb46baf330c24",
+  "texto": "Reabastecimento de Cl III concluido em Vila Copaiba. Sem necessidade de apoio.",
+  "registro": "{\"id\":10008,\"data\":\"25/11/2024 16:06:52\",\"relator\":\"2o Sgt SCmt 2o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 3820492909\",\"localizacao\":\"22° 36' 23.1\\\" S, 44° 57' 46.8\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Vila Copaiba. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_9da9d8541e072c68",
+  "texto": "posto de bloqueio em quadricula 4671 montado e operando. nada mais a relatar.",
+  "registro": "{\"id\":10138,\"data\":\"30/11/2024 21:37:24\",\"relator\":\"3o Sgt Cmt 1o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 6137544221\",\"localizacao\":\"22° 38' 30.9\\\" S, 45° 09' 45.6\\\" W\",\"situacao\":\"posto de bloqueio em quadricula 4671 montado e operando. nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_9f0d365d2098fd19",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10002,\"data\":\"25/11/2024 07:35:25\",\"relator\":\"1o Ten Adj 3o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 8813669825\",\"localizacao\":\"22° 39' 32.3\\\" S, 44° 56' 44.6\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_9f3a43fae507d5fe",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.",
+  "registro": "{\"id\":10069,\"data\":\"28/11/2024 09:32:02\",\"relator\":\"1o Sgt SCmt 2o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz - 3144033299\",\"localizacao\":\"22° 40' 33.9\\\" S, 44° 59' 21.2\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.594
+ },
+ {
+  "id": "rcp_9f4e6841b769402f",
+  "texto": "Fracao instalada em BR-116 km 40, PC operando normalmente. Sem necessidade de apoio.",
+  "registro": "{\"id\":10266,\"data\":\"04/12/2024 20:22:07\",\"relator\":\"Cap Obs 3o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz - 4671191741\",\"localizacao\":\"22° 38' 28.5\\\" S, 44° 53' 50.3\\\" W\",\"situacao\":\"Fracao instalada em BR-116 km 40, PC operando normalmente. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_a05824a88e396481",
+  "texto": "deslocamento para fazenda buriti concluido, efetivo completo. situacao sob controle.",
+  "registro": "{\"id\":10153,\"data\":\"01/12/2024 12:33:25\",\"relator\":\"2o Ten Rd Op Pel C Ap/51a Cia Com - 5367662004\",\"localizacao\":\"22° 39' 46.2\\\" S, 44° 40' 51.7\\\" W\",\"situacao\":\"deslocamento para fazenda buriti concluido, efetivo completo. situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_a1e294ddaf2e3a51",
+  "texto": "Posto de bloqueio em Posto Mangaba montado e operando. Situacao sob controle.",
+  "registro": "{\"id\":10193,\"data\":\"02/12/2024 15:38:24\",\"relator\":\"Asp Ch Pel 2o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 7834032847\",\"localizacao\":\"22° 43' 02.7\\\" S, 45° 09' 36.1\\\" W\",\"situacao\":\"Posto de bloqueio em Posto Mangaba montado e operando. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_a2313138ea03dac0",
+  "texto": "Contato com lideranca local em BR-116 km 80, sem ocorrencias. Nada mais a relatar.",
+  "registro": "{\"id\":10050,\"data\":\"27/11/2024 13:01:51\",\"relator\":\"3o Sgt SCmt 2o Pel Eng Cmb/51a Cia Eng Cmb - 8913911024\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Contato com lideranca local em BR-116 km 80, sem ocorrencias. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_a2be838d03ee2df8",
+  "texto": "Contato com lideranca local em Quadricula 4671, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10171,\"data\":\"01/12/2024 20:04:48\",\"relator\":\"1o Sgt Obs 3o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 2898411304\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Contato com lideranca local em Quadricula 4671, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_a33e7302a6e395d3",
+  "texto": "Fracao instalada em Povoado Sucupira, PC operando normalmente. Sem necessidade de apoio.",
+  "registro": "{\"id\":10235,\"data\":\"04/12/2024 06:02:32\",\"relator\":\"Cap Adj 2o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 3204264004\",\"localizacao\":\"22° 40' 21.2\\\" S, 45° 07' 42.0\\\" W\",\"situacao\":\"Fracao instalada em Povoado Sucupira, PC operando normalmente. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_a3df5f94816c3bf2",
+  "texto": "Fracao instalada em Quadricula 4573, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10223,\"data\":\"03/12/2024 17:43:47\",\"relator\":\"1o Sgt Adj Pel Com/51o GAC - 2097869535\",\"localizacao\":\"22° 31' 31.7\\\" S, 44° 34' 45.4\\\" W\",\"situacao\":\"Fracao instalada em Quadricula 4573, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_a4c8718e26cf82b2",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10106,\"data\":\"29/11/2024 21:01:18\",\"relator\":\"1o Sgt Obs Pel Com/51a Cia Com - 7803617629\",\"localizacao\":\"22° 39' 18.2\\\" S, 44° 40' 46.8\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_a514d8236eaab440",
+  "texto": "deslocamento para represa da copaiba concluido, efetivo completo. nada mais a relatar.",
+  "registro": "{\"id\":10167,\"data\":\"01/12/2024 18:33:54\",\"relator\":\"Asp Ch Pel 3o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 2253400295\",\"localizacao\":\"22° 36' 06.0\\\" S, 44° 55' 44.7\\\" W\",\"situacao\":\"deslocamento para represa da copaiba concluido, efetivo completo. nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_a5753f79b490e2ad",
+  "texto": "Fracao instalada em Quadricula 4574, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10085,\"data\":\"28/11/2024 21:36:26\",\"relator\":\"2o Sgt Rd Op 1o Pel Cav Mec/51o Esqd Cav Mec - 4620429023\",\"localizacao\":\"22° 25' 26.3\\\" S, 44° 18' 43.9\\\" W\",\"situacao\":\"Fracao instalada em Quadricula 4574, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_a5c4c464e052a9bf",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10101,\"data\":\"29/11/2024 16:20:53\",\"relator\":\"Cap SCmt 3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 3084017423\",\"localizacao\":\"22° 32' 38.3\\\" S, 44° 53' 33.2\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_a8f1e2a9ef403a18",
+  "texto": "Posto de bloqueio em Quadricula 4472 montado e operando. Nada mais a relatar.",
+  "registro": "{\"id\":10058,\"data\":\"27/11/2024 18:01:20\",\"relator\":\"3o Sgt Cmt 2o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 7244237120\",\"localizacao\":\"22° 42' 43.2\\\" S, 44° 48' 52.0\\\" W\",\"situacao\":\"Posto de bloqueio em Quadricula 4472 montado e operando. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.634
+ },
+ {
+  "id": "rcp_a8f57fd93112c436",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Nada mais a relatar.",
+  "registro": "{\"id\":10211,\"data\":\"03/12/2024 06:31:49\",\"relator\":\"Cap Adj 1o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 6621841495\",\"localizacao\":\"22° 32' 40.2\\\" S, 44° 53' 19.2\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_a9d6f0c6499251e6",
+  "texto": "Deslocamento para Quadricula 4672 concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10289,\"data\":\"05/12/2024 14:27:34\",\"relator\":\"2o Ten Ch Pel 3o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 7240629636\",\"localizacao\":\"22° 32' 30.5\\\" S, 44° 53' 28.0\\\" W\",\"situacao\":\"Deslocamento para Quadricula 4672 concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_a9e3918e5a44b981",
+  "texto": "Contato com lideranca local em BR-116 km 35, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10294,\"data\":\"05/12/2024 18:51:58\",\"relator\":\"Cb Rd Op 3o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 9059282975\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Contato com lideranca local em BR-116 km 35, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_aa076c78239fcd40",
+  "texto": "Reabastecimento de Cl III concluido em Povoado Barriguda. Sem necessidade de apoio.",
+  "registro": "{\"id\":10179,\"data\":\"01/12/2024 23:43:37\",\"relator\":\"3o Sgt Ch Pel 1o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 1705249536\",\"localizacao\":\"22° 40' 57.0\\\" S, 44° 50' 33.6\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Povoado Barriguda. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.364
+ },
+ {
+  "id": "rcp_aa3c7b76286027a4",
+  "texto": "Deslocamento para BR-116 km 60 concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10182,\"data\":\"02/12/2024 06:41:28\",\"relator\":\"Cb SCmt 2o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 8632668583\",\"localizacao\":\"22° 34' 22.1\\\" S, 44° 42' 52.0\\\" W\",\"situacao\":\"Deslocamento para BR-116 km 60 concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_aaa7b8f4f9f1ce63",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.",
+  "registro": "{\"id\":10191,\"data\":\"02/12/2024 15:07:26\",\"relator\":\"2o Sgt SCmt 3o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 8196743688\",\"localizacao\":\"22° 43' 11.9\\\" S, 45° 09' 22.4\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.382
+ },
+ {
+  "id": "rcp_ab131f43119dab28",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Sem necessidade de apoio.",
+  "registro": "{\"id\":10031,\"data\":\"26/11/2024 17:11:37\",\"relator\":\"1o Ten Rd Op 3o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 1457223534\",\"localizacao\":\"22° 46' 37.6\\\" S, 45° 04' 49.2\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.399
+ },
+ {
+  "id": "rcp_ab23cb8715c68bb2",
+  "texto": "Reabastecimento de Cl III concluido em Nucleo Pequi. Nada mais a relatar.",
+  "registro": "{\"id\":10190,\"data\":\"02/12/2024 14:26:35\",\"relator\":\"1o Sgt Cmt 1o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 3593729906\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Reabastecimento de Cl III concluido em Nucleo Pequi. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_ab29386399e5e8c4",
+  "texto": "Deslocamento para Povoado Barriguda concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10210,\"data\":\"03/12/2024 05:25:52\",\"relator\":\"1o Ten Rd Op 2o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 6150257184\",\"localizacao\":\"22° 40' 49.6\\\" S, 44° 50' 26.7\\\" W\",\"situacao\":\"Deslocamento para Povoado Barriguda concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_ad70c9768a7e0672",
+  "texto": "Contato com lideranca local em BR-116 km 65, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10151,\"data\":\"01/12/2024 11:26:53\",\"relator\":\"3o Sgt Ch Pel Pel Obs/51o GAC - 6840015264\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Contato com lideranca local em BR-116 km 65, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_ae0a585075a06892",
+  "texto": "Fracao instalada em BR-116 km 25, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10222,\"data\":\"03/12/2024 17:42:38\",\"relator\":\"Cap SCmt 3o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 5071870596\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Fracao instalada em BR-116 km 25, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_ae52c5d58292f514",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10041,\"data\":\"27/11/2024 07:47:39\",\"relator\":\"1o Sgt Obs Pel Ap/513o Btl Inf Mtz - 8038180361\",\"localizacao\":\"22° 39' 56.4\\\" S, 44° 49' 55.0\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_afbbe03ac3ac3fc3",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10160,\"data\":\"01/12/2024 16:31:56\",\"relator\":\"Asp Cmt Pel Com/512o Btl Inf Mtz - 6515497304\",\"localizacao\":\"22° 40' 44.0\\\" S, 44° 59' 08.6\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_b247c5e41c9681be",
+  "texto": "Posto de bloqueio em Quadricula 4473 montado e operando. Sem necessidade de apoio.",
+  "registro": "{\"id\":10005,\"data\":\"25/11/2024 10:36:37\",\"relator\":\"1o Ten Cmt 2o Pel O/3a Bia O/51o GAC - 4514236181\",\"localizacao\":\"22° 36' 37.4\\\" S, 44° 32' 32.1\\\" W\",\"situacao\":\"Posto de bloqueio em Quadricula 4473 montado e operando. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_b2f94e614c622a49",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Sem necessidade de apoio.",
+  "registro": "{\"id\":10161,\"data\":\"01/12/2024 16:32:39\",\"relator\":\"Cb Cmt 3o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 4778358587\",\"localizacao\":\"22° 40' 14.0\\\" S, 45° 07' 38.1\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_b50831f540a1351f",
+  "texto": "Contato com lideranca local em BR-116 km 55, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10094,\"data\":\"29/11/2024 13:29:14\",\"relator\":\"1o Ten Cmt 2o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz - 7232481292\",\"localizacao\":\"22° 35' 34.0\\\" S, 44° 45' 52.2\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 55, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_b7013e7a46a6af68",
+  "texto": "Deslocamento para BR-116 km 50 concluido, efetivo completo. Nada mais a relatar.",
+  "registro": "{\"id\":10261,\"data\":\"04/12/2024 19:04:29\",\"relator\":\"2o Ten Cmt 2o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 3098637823\",\"localizacao\":\"22° 36' 38.2\\\" S, 44° 48' 32.7\\\" W\",\"situacao\":\"Deslocamento para BR-116 km 50 concluido, efetivo completo. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_b7413d1303531783",
+  "texto": "Reabastecimento de Cl III concluido em BR-116 km 25. Situacao sob controle.",
+  "registro": "{\"id\":10127,\"data\":\"30/11/2024 13:56:58\",\"relator\":\"Asp SCmt Pel Mrt/512o Btl Inf Mtz - 4273752360\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Reabastecimento de Cl III concluido em BR-116 km 25. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_b75a641270d418a1",
+  "texto": "Deslocamento para BR-116 km 35 concluido, efetivo completo. Nada mais a relatar.",
+  "registro": "{\"id\":10141,\"data\":\"30/11/2024 22:39:35\",\"relator\":\"1o Sgt Ch Pel Pel Ap/512o Btl Inf Mtz - 2473519514\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Deslocamento para BR-116 km 35 concluido, efetivo completo. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_b7dfc842a86046ea",
+  "texto": "Posto de bloqueio em Fazenda Sucupira montado e operando. Situacao sob controle.",
+  "registro": "{\"id\":10126,\"data\":\"30/11/2024 13:37:59\",\"relator\":\"3o Sgt Ch Pel Pel Mrt/511o Btl Inf Mtz - 2187420392\",\"localizacao\":\"22° 46' 51.1\\\" S, 45° 04' 55.6\\\" W\",\"situacao\":\"Posto de bloqueio em Fazenda Sucupira montado e operando. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_b9170cb1b5dc9a8d",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10242,\"data\":\"04/12/2024 10:55:08\",\"relator\":\"1o Ten Adj Pel Com/513o Btl Inf Mtz - 7520199063\",\"localizacao\":\"22° 36' 33.1\\\" S, 44° 48' 19.1\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.399
+ },
+ {
+  "id": "rcp_b92ba25a5d6d9542",
+  "texto": "Reabastecimento de Cl III concluido em BR-116 km 45. Nada mais a relatar.",
+  "registro": "{\"id\":10044,\"data\":\"27/11/2024 09:30:43\",\"relator\":\"2o Ten Ch Pel 2o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 1808137345\",\"localizacao\":\"22° 37' 28.8\\\" S, 44° 51' 18.0\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em BR-116 km 45. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.599
+ },
+ {
+  "id": "rcp_b9e68bb6fd93a132",
+  "texto": "Fracao instalada em Nucleo Mangaba, PC operando normalmente. Situacao sob controle.",
+  "registro": "{\"id\":10062,\"data\":\"27/11/2024 23:02:18\",\"relator\":\"Cap Cmt 3o Pel Eng Cmb/51a Cia Eng Cmb - 7088938570\",\"localizacao\":\"22° 33' 34.8\\\" S, 44° 30' 42.3\\\" W\",\"situacao\":\"Fracao instalada em Nucleo Mangaba, PC operando normalmente. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_ba44b1c3ff05a349",
+  "texto": "Reabastecimento de Cl III concluido em Quadricula 4673. Sem necessidade de apoio.",
+  "registro": "{\"id\":10027,\"data\":\"26/11/2024 13:47:18\",\"relator\":\"3o Sgt Obs 1o Pel O/2a Bia O/51o GAC - 6092587832\",\"localizacao\":\"22° 26' 15.4\\\" S, 44° 36' 56.6\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Quadricula 4673. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.364
+ },
+ {
+  "id": "rcp_bae691445b2e3fe9",
+  "texto": "Posto de bloqueio em Vila Copaiba montado e operando. Sem necessidade de apoio.",
+  "registro": "{\"id\":10217,\"data\":\"03/12/2024 11:57:28\",\"relator\":\"1o Sgt Adj 2o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz - 4347694322\",\"localizacao\":\"22° 36' 36.1\\\" S, 44° 57' 40.0\\\" W\",\"situacao\":\"Posto de bloqueio em Vila Copaiba montado e operando. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_bae7afa6a929a21a",
+  "texto": "Deslocamento para Ponte sobre o Corrego Pequi concluido, efetivo completo. Nada mais a relatar.",
+  "registro": "{\"id\":10177,\"data\":\"01/12/2024 22:57:48\",\"relator\":\"1o Sgt Rd Op 2o Pel O/3a Bia O/51o GAC - 3807747901\",\"localizacao\":\"22° 33' 44.9\\\" S, 44° 41' 37.4\\\" W\",\"situacao\":\"Deslocamento para Ponte sobre o Corrego Pequi concluido, efetivo completo. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_bb7d429d36e32703",
+  "texto": "Fracao instalada em Fazenda Buriti, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10099,\"data\":\"29/11/2024 14:57:00\",\"relator\":\"3o Sgt Cmt 2o Pel O/3a Bia O/51o GAC - 9734594585\",\"localizacao\":\"22° 39' 44.1\\\" S, 44° 40' 52.4\\\" W\",\"situacao\":\"Fracao instalada em Fazenda Buriti, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_bb8831054dc76732",
+  "texto": "Fracao instalada em BR-116 km 45, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10036,\"data\":\"26/11/2024 20:54:44\",\"relator\":\"1o Sgt Ch Pel 1o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz - 6473524404\",\"localizacao\":\"22° 37' 42.5\\\" S, 44° 51' 18.3\\\" W\",\"situacao\":\"Fracao instalada em BR-116 km 45, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_bba3d0a336341b8d",
+  "texto": "Posto de bloqueio em BR-116 km 105 montado e operando. Sem necessidade de apoio.",
+  "registro": "{\"id\":10070,\"data\":\"28/11/2024 09:43:17\",\"relator\":\"1o Ten SCmt 1o Pel Cav Mec/51o Esqd Cav Mec - 2554448001\",\"localizacao\":\"22° 25' 10.0\\\" S, 44° 18' 52.3\\\" W\",\"situacao\":\"Posto de bloqueio em BR-116 km 105 montado e operando. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.406
+ },
+ {
+  "id": "rcp_bc9886e8806613b9",
+  "texto": "Deslocamento para Fazenda Buriti concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10208,\"data\":\"03/12/2024 05:11:52\",\"relator\":\"1o Sgt SCmt Pel C Ap/51a Cia Com - 3961266125\",\"localizacao\":\"22° 39' 34.5\\\" S, 44° 40' 49.8\\\" W\",\"situacao\":\"Deslocamento para Fazenda Buriti concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_bca578ff5fdb65d2",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Nada mais a relatar.",
+  "registro": "{\"id\":10052,\"data\":\"27/11/2024 14:23:54\",\"relator\":\"Cb SCmt 1o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 8215209511\",\"localizacao\":\"22° 38' 25.8\\\" S, 45° 09' 32.9\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.408
+ },
+ {
+  "id": "rcp_bd0fba371998ab14",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.",
+  "registro": "{\"id\":10103,\"data\":\"29/11/2024 16:49:28\",\"relator\":\"3o Sgt SCmt Pel C2/51a Cia Com - 2305684304\",\"localizacao\":\"22° 37' 17.6\\\" S, 44° 40' 36.5\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.381
+ },
+ {
+  "id": "rcp_bd58a8d6e14b2a73",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10168,\"data\":\"01/12/2024 19:13:21\",\"relator\":\"Cb Adj Pel Com/513o Btl Inf Mtz - 6424260593\",\"localizacao\":\"22° 37' 30.4\\\" S, 44° 50' 59.4\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_bd9ec9548ee70999",
+  "texto": "fracao instalada em vc-231 km 15, pc operando normalmente. sem necessidade de apoio.",
+  "registro": "{\"id\":10076,\"data\":\"28/11/2024 16:31:18\",\"relator\":\"1o Sgt Ch Pel 2o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 5702893009\",\"localizacao\":\"22° 39' 54.1\\\" S, 44° 50' 15.9\\\" W\",\"situacao\":\"fracao instalada em vc-231 km 15, pc operando normalmente. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.409
+ },
+ {
+  "id": "rcp_be1090b02e4611ad",
+  "texto": "Deslocamento para BR-116 km 50 concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10081,\"data\":\"28/11/2024 18:19:42\",\"relator\":\"Cap SCmt 2o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz - 8248585872\",\"localizacao\":\"22° 36' 32.1\\\" S, 44° 48' 31.2\\\" W\",\"situacao\":\"Deslocamento para BR-116 km 50 concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_bedc4f5152ed9e9a",
+  "texto": "Deslocamento para Entroncamento BR-116 / VC-231 concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10014,\"data\":\"25/11/2024 21:40:31\",\"relator\":\"1o Ten Adj Pel Mrt/513o Btl Inf Mtz - 7098880565\",\"localizacao\":\"22° 37' 20.7\\\" S, 44° 51' 01.8\\\" W\",\"situacao\":\"Deslocamento para Entroncamento BR-116 / VC-231 concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_bf3e2e1b253247d1",
+  "texto": "Deslocamento para Quadricula 4473 concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10270,\"data\":\"05/12/2024 05:19:05\",\"relator\":\"3o Sgt Ch Pel 2o Pel O/3a Bia O/51o GAC - 3340479068\",\"localizacao\":\"22° 36' 21.9\\\" S, 44° 32' 34.3\\\" W\",\"situacao\":\"Deslocamento para Quadricula 4473 concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_c2836b5052086d36",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10125,\"data\":\"30/11/2024 12:39:46\",\"relator\":\"1o Ten Rd Op 2o Pel O/2a Bia O/51o GAC - 1204262572\",\"localizacao\":\"22° 39' 43.7\\\" S, 44° 40' 56.3\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_c350ccb2ce71d374",
+  "texto": "reabastecimento de cl iii concluido em br-116 km 40. nada mais a relatar.",
+  "registro": "{\"id\":10237,\"data\":\"04/12/2024 07:51:08\",\"relator\":\"2o Ten SCmt 3o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 1217919787\",\"localizacao\":\"22° 38' 33.9\\\" S, 44° 53' 44.9\\\" W\",\"situacao\":\"reabastecimento de cl iii concluido em br-116 km 40. nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.363
+ },
+ {
+  "id": "rcp_c499935b3622ee9c",
+  "texto": "reabastecimento de cl iii concluido em vc-231 km 30. situacao sob controle.",
+  "registro": "{\"id\":10032,\"data\":\"26/11/2024 17:13:08\",\"relator\":\"Cap Rd Op 2o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 9674335882\",\"localizacao\":\"22° 32' 18.4\\\" S, 44° 53' 32.8\\\" W\",\"situacao\":\"reabastecimento de cl iii concluido em vc-231 km 30. situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_c4a7dfe3457c92db",
+  "texto": "Fracao instalada em BR-116 km 50, PC operando normalmente. Sem necessidade de apoio.",
+  "registro": "{\"id\":10158,\"data\":\"01/12/2024 15:49:22\",\"relator\":\"Cb Ch Pel 1o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz - 5077460725\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Fracao instalada em BR-116 km 50, PC operando normalmente. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_c6f560f3bd29c761",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10198,\"data\":\"02/12/2024 19:16:52\",\"relator\":\"2o Ten Rd Op 1o Pel O/2a Bia O/51o GAC - 2231607600\",\"localizacao\":\"22° 37' 03.0\\\" S, 44° 40' 53.2\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_c803bce5c26b7199",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10121,\"data\":\"30/11/2024 10:53:16\",\"relator\":\"Cap SCmt 1o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 6890693921\",\"localizacao\":\"22° 40' 47.4\\\" S, 44° 50' 16.8\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_c83844eb3776c82e",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10187,\"data\":\"02/12/2024 11:05:05\",\"relator\":\"Cap Rd Op 1o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 3928956354\",\"localizacao\":\"22° 40' 09.8\\\" S, 44° 50' 05.0\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_c968b7cd168e6e6f",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10220,\"data\":\"03/12/2024 15:18:31\",\"relator\":\"Cb Rd Op 1o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 2316499067\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.298
+ },
+ {
+  "id": "rcp_cad7a88858d1403d",
+  "texto": "Fracao instalada em Posto Mangaba, PC operando normalmente. Sem necessidade de apoio.",
+  "registro": "{\"id\":10072,\"data\":\"28/11/2024 11:27:02\",\"relator\":\"2o Ten Obs 2o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 7763180280\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Fracao instalada em Posto Mangaba, PC operando normalmente. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.409
+ },
+ {
+  "id": "rcp_ccce70cdf7b89bbb",
+  "texto": "Fracao instalada em Vila Macauba, PC operando normalmente. Situacao sob controle.",
+  "registro": "{\"id\":10263,\"data\":\"04/12/2024 19:45:51\",\"relator\":\"1o Ten Cmt Pel C Ap/51a Cia Com - 6360556526\",\"localizacao\":\"22° 37' 04.5\\\" S, 44° 40' 54.2\\\" W\",\"situacao\":\"Fracao instalada em Vila Macauba, PC operando normalmente. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_cd2fb7623ea11260",
+  "texto": "Reabastecimento de Cl III concluido em Entroncamento BR-116 / VC-231. Situacao sob controle.",
+  "registro": "{\"id\":10178,\"data\":\"01/12/2024 23:33:58\",\"relator\":\"Cb Cmt Pel Mrt/513o Btl Inf Mtz - 3131836709\",\"localizacao\":\"22° 37' 35.8\\\" S, 44° 51' 16.2\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Entroncamento BR-116 / VC-231. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.41
+ },
+ {
+  "id": "rcp_cd79bbebcebaf731",
+  "texto": "fracao instalada em br-116 km 70, pc operando normalmente. situacao sob controle.",
+  "registro": "{\"id\":10040,\"data\":\"27/11/2024 06:54:38\",\"relator\":\"2o Ten Obs 1o Pel O/3a Bia O/51o GAC - 3752035137\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"fracao instalada em br-116 km 70, pc operando normalmente. situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_ce66715c6e4fdec2",
+  "texto": "Fracao instalada em Posto Mangaba, PC operando normalmente. Situacao sob controle.",
+  "registro": "{\"id\":10273,\"data\":\"05/12/2024 06:37:51\",\"relator\":\"Cap Obs Pel Ap/511o Btl Inf Mtz - 7231724624\",\"localizacao\":\"22° 43' 05.6\\\" S, 45° 09' 43.9\\\" W\",\"situacao\":\"Fracao instalada em Posto Mangaba, PC operando normalmente. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_cf589f0cd82ee8d9",
+  "texto": "Contato com lideranca local em BR-116 km 25, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10278,\"data\":\"05/12/2024 09:45:14\",\"relator\":\"Cap Obs 1o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 7667952716\",\"localizacao\":\"22° 41' 37.7\\\" S, 45° 02' 01.9\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 25, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_cf7479fd59031848",
+  "texto": "Contato com lideranca local em BR-116 km 100, sem ocorrencias. Nada mais a relatar.",
+  "registro": "{\"id\":10079,\"data\":\"28/11/2024 17:30:11\",\"relator\":\"Cap Rd Op 2o Pel Cav Mec/51o Esqd Cav Mec - 6651439897\",\"localizacao\":\"22° 26' 18.6\\\" S, 44° 21' 21.5\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 100, sem ocorrencias. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.405
+ },
+ {
+  "id": "rcp_cfbc1065019ea225",
+  "texto": "Contato com lideranca local em Quadricula 4571, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10176,\"data\":\"01/12/2024 22:33:13\",\"relator\":\"Cb Adj 2o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 5486003614\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Contato com lideranca local em Quadricula 4571, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_d11d37cab17cc340",
+  "texto": "Reabastecimento de Cl III concluido em Quadricula 4473. Nada mais a relatar.",
+  "registro": "{\"id\":10253,\"data\":\"04/12/2024 16:38:55\",\"relator\":\"1o Ten Cmt 2o Pel O/2a Bia O/51o GAC - 6652386537\",\"localizacao\":\"22° 36' 40.4\\\" S, 44° 32' 48.9\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Quadricula 4473. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.405
+ },
+ {
+  "id": "rcp_d14ea2fbcb082256",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10209,\"data\":\"03/12/2024 05:19:01\",\"relator\":\"Asp Rd Op 1o Pel Cav Mec/51o Esqd Cav Mec - 5662823643\",\"localizacao\":\"22° 22' 04.2\\\" S, 44° 18' 50.2\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_d229f091598097d5",
+  "texto": "Deslocamento para Nucleo Jatoba concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10274,\"data\":\"05/12/2024 07:24:38\",\"relator\":\"3o Sgt SCmt 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 6286862218\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Deslocamento para Nucleo Jatoba concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_d27245f54b777d84",
+  "texto": "Posto de bloqueio em Nucleo Mangaba montado e operando. Situacao sob controle.",
+  "registro": "{\"id\":10276,\"data\":\"05/12/2024 08:20:19\",\"relator\":\"Cap Rd Op 1o Pel Eng Cmb/51a Cia Eng Cmb - 1564708110\",\"localizacao\":\"22° 33' 32.2\\\" S, 44° 31' 01.0\\\" W\",\"situacao\":\"Posto de bloqueio em Nucleo Mangaba montado e operando. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_d2db0b73d0bde7de",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10131,\"data\":\"30/11/2024 16:38:28\",\"relator\":\"Cb Rd Op Pel Com/513o Btl Inf Mtz - 8551347934\",\"localizacao\":\"22° 35' 38.1\\\" S, 44° 45' 33.0\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_d34e7c14a441de40",
+  "texto": "Reabastecimento de Cl III concluido em VC-231 km 20. Situacao sob controle.",
+  "registro": "{\"id\":10251,\"data\":\"04/12/2024 16:31:13\",\"relator\":\"2o Sgt Ch Pel Pel Ap/513o Btl Inf Mtz - 8646929691\",\"localizacao\":\"22° 37' 38.2\\\" S, 44° 51' 17.1\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em VC-231 km 20. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.405
+ },
+ {
+  "id": "rcp_d368a1bcff194b3c",
+  "texto": "Reabastecimento de Cl III concluido em Povoado Cagaita. Situacao sob controle.",
+  "registro": "{\"id\":10145,\"data\":\"01/12/2024 06:08:28\",\"relator\":\"2o Ten Cmt 1o Pel O/3a Bia O/51o GAC - 5822899203\",\"localizacao\":\"22° 29' 05.0\\\" S, 44° 38' 13.3\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Povoado Cagaita. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_d40549b5028a38f6",
+  "texto": "Contato com lideranca local em Quadricula 4671, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10230,\"data\":\"03/12/2024 22:08:28\",\"relator\":\"1o Sgt Adj 2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 7369839821\",\"localizacao\":\"22° 38' 48.9\\\" S, 45° 09' 45.9\\\" W\",\"situacao\":\"Contato com lideranca local em Quadricula 4671, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_d5a9cc9b922a3ccc",
+  "texto": "Fracao instalada em Vau do Corrego Macauba, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10098,\"data\":\"29/11/2024 14:42:40\",\"relator\":\"1o Sgt Rd Op Pel Com/51o GAC - 5374916952\",\"localizacao\":\"22° 30' 14.6\\\" S, 44° 36' 20.1\\\" W\",\"situacao\":\"Fracao instalada em Vau do Corrego Macauba, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.402
+ },
+ {
+  "id": "rcp_d6c090e553ca2dce",
+  "texto": "Deslocamento para BR-116 km 10 concluido, efetivo completo. Situacao sob controle.",
+  "registro": "{\"id\":10074,\"data\":\"28/11/2024 14:58:45\",\"relator\":\"2o Ten Adj 1o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 6304872460\",\"localizacao\":\"22° 44' 31.2\\\" S, 45° 10' 17.1\\\" W\",\"situacao\":\"Deslocamento para BR-116 km 10 concluido, efetivo completo. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.611
+ },
+ {
+  "id": "rcp_d7e5bd3830e431d4",
+  "texto": "Fracao instalada em BR-116 km 40, PC operando normalmente. Situacao sob controle.",
+  "registro": "{\"id\":10088,\"data\":\"28/11/2024 23:48:24\",\"relator\":\"3o Sgt Adj 3o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 1605421219\",\"localizacao\":\"22° 38' 30.0\\\" S, 44° 53' 47.7\\\" W\",\"situacao\":\"Fracao instalada em BR-116 km 40, PC operando normalmente. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_d84debf2dccd4955",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Nada mais a relatar.",
+  "registro": "{\"id\":10236,\"data\":\"04/12/2024 07:14:43\",\"relator\":\"Cap Obs 2o Pel O/1a Bia O/51o GAC - 7414071764\",\"localizacao\":\"22° 33' 31.6\\\" S, 44° 40' 15.3\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.411
+ },
+ {
+  "id": "rcp_da346e776dcd06a2",
+  "texto": "Contato com lideranca local em Vila Macauba, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10016,\"data\":\"25/11/2024 23:53:06\",\"relator\":\"Asp Ch Pel Pel C Ap/51a Cia Com - 1891260031\",\"localizacao\":\"22° 36' 49.9\\\" S, 44° 40' 40.3\\\" W\",\"situacao\":\"Contato com lideranca local em Vila Macauba, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_de792b9c44fa01cb",
+  "texto": "Contato com lideranca local em Fazenda Sucupira, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10243,\"data\":\"04/12/2024 11:23:27\",\"relator\":\"Cap Cmt 2o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 8783479192\",\"localizacao\":\"22° 46' 52.1\\\" S, 45° 04' 41.4\\\" W\",\"situacao\":\"Contato com lideranca local em Fazenda Sucupira, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_e06e2a53f5bb0e9e",
+  "texto": "patrulha no eixo br-116 realizada sem alteracao. sem necessidade de apoio.",
+  "registro": "{\"id\":10219,\"data\":\"03/12/2024 15:14:28\",\"relator\":\"Cap Obs 2o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz - 8989937135\",\"localizacao\":\"22° 37' 39.4\\\" S, 44° 51' 06.1\\\" W\",\"situacao\":\"patrulha no eixo br-116 realizada sem alteracao. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_e0a884b9ba6ee259",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.",
+  "registro": "{\"id\":10192,\"data\":\"02/12/2024 15:33:39\",\"relator\":\"Asp Ch Pel 2o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz - 3524562227\",\"localizacao\":\"22° 36' 02.4\\\" S, 44° 55' 43.0\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.387
+ },
+ {
+  "id": "rcp_e1ae19be84d7483b",
+  "texto": "Contato com lideranca local em BR-116 km 35, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10111,\"data\":\"30/11/2024 06:15:33\",\"relator\":\"3o Sgt Obs 3o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz - 2156039281\",\"localizacao\":\"22° 39' 41.0\\\" S, 44° 56' 26.8\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 35, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_e288cea9fc523382",
+  "texto": "posto de bloqueio em vc-231 km 30 montado e operando. sem necessidade de apoio.",
+  "registro": "{\"id\":10077,\"data\":\"28/11/2024 16:39:51\",\"relator\":\"2o Ten Ch Pel 1o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz - 4711054679\",\"localizacao\":\"22° 32' 16.2\\\" S, 44° 53' 19.1\\\" W\",\"situacao\":\"posto de bloqueio em vc-231 km 30 montado e operando. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.406
+ },
+ {
+  "id": "rcp_e38434dab25b6066",
+  "texto": "Patrulha no eixo VC-231 realizada sem alteracao. Sem necessidade de apoio.",
+  "registro": "{\"id\":10087,\"data\":\"28/11/2024 22:02:15\",\"relator\":\"Cap Cmt 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 6516464547\",\"localizacao\":\"22° 41' 45.7\\\" S, 45° 02' 08.7\\\" W\",\"situacao\":\"Patrulha no eixo VC-231 realizada sem alteracao. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_e53bcf234cbbd2a0",
+  "texto": "Fracao instalada em Fazenda Buriti, PC operando normalmente. Situacao sob controle.",
+  "registro": "{\"id\":10114,\"data\":\"30/11/2024 07:22:28\",\"relator\":\"Cb Cmt Pel C2/51a Cia Com - 1544068233\",\"localizacao\":\"22° 39' 18.8\\\" S, 44° 40' 55.8\\\" W\",\"situacao\":\"Fracao instalada em Fazenda Buriti, PC operando normalmente. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_e56b43dd103eae1d",
+  "texto": "Posto de bloqueio em Vila Copaiba montado e operando. Situacao sob controle.",
+  "registro": "{\"id\":10288,\"data\":\"05/12/2024 14:26:40\",\"relator\":\"2o Sgt Obs 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 1904756455\",\"localizacao\":\"22° 36' 43.7\\\" S, 44° 58' 09.5\\\" W\",\"situacao\":\"Posto de bloqueio em Vila Copaiba montado e operando. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.628
+ },
+ {
+  "id": "rcp_e796c5c72ba1e120",
+  "texto": "patrulha no eixo vc-231 realizada sem alteracao. situacao sob controle.",
+  "registro": "{\"id\":10239,\"data\":\"04/12/2024 08:03:00\",\"relator\":\"Cap SCmt 1o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 2111417342\",\"localizacao\":\"22° 42' 26.5\\\" S, 45° 03' 43.6\\\" W\",\"situacao\":\"patrulha no eixo vc-231 realizada sem alteracao. situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_e8623e26a0f597a0",
+  "texto": "As 1215, 2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz informa Vtr blindada da F Op em deslocamento nas proximidades de BR-116 km 5. Situacao sob controle.",
+  "registro": "{\"id\":10049,\"data\":\"27/11/2024 12:39:57\",\"relator\":\"1o Ten Obs 2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 7968508162\",\"localizacao\":\"22° 45' 36.6\\\" S, 45° 12' 46.6\\\" W\",\"situacao\":\"As 1215, 2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz informa Vtr blindada da F Op em deslocamento nas proximidades de BR-116 km 5. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"AVISTAMENTO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.411
+ },
+ {
+  "id": "rcp_e9138555a383e38b",
+  "texto": "Reabastecimento de Cl III concluido em Povoado Sucupira. Nada mais a relatar.",
+  "registro": "{\"id\":10172,\"data\":\"01/12/2024 20:53:52\",\"relator\":\"1o Ten Obs 2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz - 1309855426\",\"localizacao\":\"22° 39' 59.9\\\" S, 45° 07' 32.8\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Povoado Sucupira. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.363
+ },
+ {
+  "id": "rcp_e913c7a4fb539ddc",
+  "texto": "Posto de bloqueio em BR-116 km 70 montado e operando. Situacao sob controle.",
+  "registro": "{\"id\":10267,\"data\":\"04/12/2024 22:42:56\",\"relator\":\"2o Sgt Rd Op Pel Com/51o GAC - 4647213804\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Posto de bloqueio em BR-116 km 70 montado e operando. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_e9d42186f45aa402",
+  "texto": "revezamento de guarda realizado, nada a relatar. situacao sob controle.",
+  "registro": "{\"id\":10113,\"data\":\"30/11/2024 06:28:33\",\"relator\":\"2o Sgt Rd Op Pel Com/513o Btl Inf Mtz - 6362042685\",\"localizacao\":\"22° 32' 30.2\\\" S, 44° 53' 33.3\\\" W\",\"situacao\":\"revezamento de guarda realizado, nada a relatar. situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.399
+ },
+ {
+  "id": "rcp_eae86594eece12e0",
+  "texto": "Reabastecimento de Cl III concluido em Ponte sobre o Corrego Aroeira. Situacao sob controle.",
+  "registro": "{\"id\":10110,\"data\":\"30/11/2024 05:21:16\",\"relator\":\"2o Sgt Adj 1o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz - 8591904353\",\"localizacao\":\"22° 42' 09.7\\\" S, 45° 03' 36.0\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Ponte sobre o Corrego Aroeira. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.364
+ },
+ {
+  "id": "rcp_eba1c152baba8793",
+  "texto": "Reabastecimento de Cl III concluido em Nucleo Jatoba. Situacao sob controle.",
+  "registro": "{\"id\":10295,\"data\":\"05/12/2024 19:01:10\",\"relator\":\"Cap Adj 3o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 5808439436\",\"localizacao\":\"22° 44' 21.5\\\" S, 45° 00' 15.2\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Nucleo Jatoba. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_ec0496cbb8b9666c",
+  "texto": "Posto de bloqueio em BR-116 km 65 montado e operando. Nada mais a relatar.",
+  "registro": "{\"id\":10096,\"data\":\"29/11/2024 14:10:00\",\"relator\":\"Asp Rd Op Pel Obs/51o GAC - 6133373466\",\"localizacao\":\"22° 33' 41.7\\\" S, 44° 40' 19.8\\\" W\",\"situacao\":\"Posto de bloqueio em BR-116 km 65 montado e operando. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_eda48a87b72f838c",
+  "texto": "Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.",
+  "registro": "{\"id\":10206,\"data\":\"02/12/2024 23:21:11\",\"relator\":\"2o Ten Ch Pel 1o Pel O/3a Bia O/51o GAC - 7057786224\",\"localizacao\":\"22° 33' 39.8\\\" S, 44° 40' 12.2\\\" W\",\"situacao\":\"Patrulha no eixo BR-116 realizada sem alteracao. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_ee778b28a66c80e9",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10202,\"data\":\"02/12/2024 21:34:51\",\"relator\":\"3o Sgt SCmt Pel Com/512o Btl Inf Mtz - 8673363610\",\"localizacao\":\"22° 44' 33.2\\\" S, 44° 59' 57.2\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.399
+ },
+ {
+  "id": "rcp_efab5d631639e277",
+  "texto": "Posto de bloqueio em Vila Copaiba montado e operando. Situacao sob controle.",
+  "registro": "{\"id\":10166,\"data\":\"01/12/2024 18:28:47\",\"relator\":\"Cap Ch Pel 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 7903857366\",\"localizacao\":\"22° 36' 39.5\\\" S, 44° 57' 48.7\\\" W\",\"situacao\":\"Posto de bloqueio em Vila Copaiba montado e operando. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_efac4af22ee3e2b1",
+  "texto": "Reabastecimento de Cl III concluido em BR-116 km 95. Sem necessidade de apoio.",
+  "registro": "{\"id\":10250,\"data\":\"04/12/2024 16:23:07\",\"relator\":\"Cb Rd Op 3o Pel Eng Cmb/51a Cia Eng Cmb - 1082719784\",\"localizacao\":\"22° 27' 06.8\\\" S, 44° 24' 08.3\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em BR-116 km 95. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.363
+ },
+ {
+  "id": "rcp_f129e70fa3b0e18c",
+  "texto": "Reabastecimento de Cl III concluido em Represa da Copaiba. Nada mais a relatar.",
+  "registro": "{\"id\":10057,\"data\":\"27/11/2024 15:50:19\",\"relator\":\"2o Sgt Rd Op 2o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 4296894443\",\"localizacao\":\"22° 36' 25.2\\\" S, 44° 55' 36.4\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Represa da Copaiba. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_f1a20d398ddeb53a",
+  "texto": "contato com lideranca local em vila baru, sem ocorrencias. sem necessidade de apoio.",
+  "registro": "{\"id\":10157,\"data\":\"01/12/2024 14:18:04\",\"relator\":\"2o Ten Cmt 2o Pel Eng Cmb/51a Cia Eng Cmb - 1791368072\",\"localizacao\":\"22° 25' 33.8\\\" S, 44° 28' 56.0\\\" W\",\"situacao\":\"contato com lideranca local em vila baru, sem ocorrencias. sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.399
+ },
+ {
+  "id": "rcp_f1b611743c913bb1",
+  "texto": "Contato com lideranca local em Represa da Copaiba, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10189,\"data\":\"02/12/2024 13:41:15\",\"relator\":\"Asp Adj 1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz - 3596754868\",\"localizacao\":\"22° 36' 02.6\\\" S, 44° 55' 39.2\\\" W\",\"situacao\":\"Contato com lideranca local em Represa da Copaiba, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.399
+ },
+ {
+  "id": "rcp_f2b106d9b81c277e",
+  "texto": "Reabastecimento de Cl III concluido em Ponte sobre o Corrego Pequi. Sem necessidade de apoio.",
+  "registro": "{\"id\":10100,\"data\":\"29/11/2024 15:29:34\",\"relator\":\"1o Ten Cmt 2o Pel O/3a Bia O/51o GAC - 7162094348\",\"localizacao\":\"22° 33' 46.1\\\" S, 44° 41' 19.0\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Ponte sobre o Corrego Pequi. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.403
+ },
+ {
+  "id": "rcp_f4bf1ee4b092d97d",
+  "texto": "Deslocamento para Fazenda Buriti concluido, efetivo completo. Sem necessidade de apoio.",
+  "registro": "{\"id\":10010,\"data\":\"25/11/2024 16:46:10\",\"relator\":\"1o Ten Adj Pel C Ap/51a Cia Com - 9167243366\",\"localizacao\":\"22° 39' 36.1\\\" S, 44° 40' 56.4\\\" W\",\"situacao\":\"Deslocamento para Fazenda Buriti concluido, efetivo completo. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.399
+ },
+ {
+  "id": "rcp_f886d8c8f1fab544",
+  "texto": "Posto de bloqueio em Quadricula 4671 montado e operando. Sem necessidade de apoio.",
+  "registro": "{\"id\":10287,\"data\":\"05/12/2024 14:06:09\",\"relator\":\"Cap SCmt 2o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz - 3009690229\",\"localizacao\":\"22° 38' 47.8\\\" S, 45° 09' 47.0\\\" W\",\"situacao\":\"Posto de bloqueio em Quadricula 4671 montado e operando. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_f96e619547e791bd",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Situacao sob controle.",
+  "registro": "{\"id\":10228,\"data\":\"03/12/2024 20:01:16\",\"relator\":\"2o Ten SCmt 3o Pel Eng Cmb/51a Cia Eng Cmb - 2642003327\",\"localizacao\":\"22° 28' 10.7\\\" S, 44° 26' 48.4\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_f9ac44d341fbbfcb",
+  "texto": "Fracao instalada em Quadricula 4473, PC operando normalmente. Nada mais a relatar.",
+  "registro": "{\"id\":10292,\"data\":\"05/12/2024 17:41:29\",\"relator\":\"Cb Ch Pel Pel Com/51o GAC - 9706983936\",\"localizacao\":\"22° 36' 38.0\\\" S, 44° 32' 49.7\\\" W\",\"situacao\":\"Fracao instalada em Quadricula 4473, PC operando normalmente. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_f9e8f5578540d077",
+  "texto": "Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.",
+  "registro": "{\"id\":10265,\"data\":\"04/12/2024 20:15:36\",\"relator\":\"Cap Cmt Pel Ap/513o Btl Inf Mtz - 7191056628\",\"localizacao\":\"22° 32' 16.7\\\" S, 44° 53' 29.5\\\" W\",\"situacao\":\"Revezamento de guarda realizado, nada a relatar. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": \"null\"\n}",
+  "seg": 0.38
+ },
+ {
+  "id": "rcp_fa030a0380d4ce35",
+  "texto": "Contato com lideranca local em BR-116 km 60, sem ocorrencias. Situacao sob controle.",
+  "registro": "{\"id\":10006,\"data\":\"25/11/2024 12:50:27\",\"relator\":\"2o Sgt Ch Pel Pel Com/513o Btl Inf Mtz - 2819525482\",\"localizacao\":\"22° 34' 24.9\\\" S, 44° 43' 03.7\\\" W\",\"situacao\":\"Contato com lideranca local em BR-116 km 60, sem ocorrencias. Situacao sob controle.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.404
+ },
+ {
+  "id": "rcp_fb34f54e876727dc",
+  "texto": "Posto de bloqueio em BR-116 km 35 montado e operando. Sem necessidade de apoio.",
+  "registro": "{\"id\":10047,\"data\":\"27/11/2024 12:10:15\",\"relator\":\"Asp Ch Pel Pel Ap/512o Btl Inf Mtz - 9020476567\",\"localizacao\":\"22° 39' 35.3\\\" S, 44° 56' 34.0\\\" W\",\"situacao\":\"Posto de bloqueio em BR-116 km 35 montado e operando. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ },
+ {
+  "id": "rcp_fda73fef5a67ad07",
+  "texto": "Contato com lideranca local em Vila Copaiba, sem ocorrencias. Nada mais a relatar.",
+  "registro": "{\"id\":10254,\"data\":\"04/12/2024 16:45:48\",\"relator\":\"2o Sgt Adj 2o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz - 2029106414\",\"localizacao\":\"22° 36' 38.5\\\" S, 44° 57' 43.2\\\" W\",\"situacao\":\"Contato com lideranca local em Vila Copaiba, sem ocorrencias. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_fe3aaec6d65cfd2a",
+  "texto": "Contato com lideranca local em Posto Mangaba, sem ocorrencias. Sem necessidade de apoio.",
+  "registro": "{\"id\":10073,\"data\":\"28/11/2024 12:55:21\",\"relator\":\"Asp SCmt Pel Ap/511o Btl Inf Mtz - 2315379737\",\"localizacao\":\"Sem localizacao\",\"situacao\":\"Contato com lideranca local em Posto Mangaba, sem ocorrencias. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.401
+ },
+ {
+  "id": "rcp_fe87beebd39ff5ee",
+  "texto": "Reabastecimento de Cl III concluido em Povoado Pau-Terra. Nada mais a relatar.",
+  "registro": "{\"id\":10045,\"data\":\"27/11/2024 10:16:27\",\"relator\":\"1o Ten SCmt 1o Pel Cav Mec/51o Esqd Cav Mec - 7392557948\",\"localizacao\":\"22° 29' 49.1\\\" S, 44° 21' 13.1\\\" W\",\"situacao\":\"Reabastecimento de Cl III concluido em Povoado Pau-Terra. Nada mais a relatar.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"ROTINA\",\n  \"PRIORIDADE_COD\": null\n}",
+  "seg": 0.365
+ },
+ {
+  "id": "rcp_ff924f65e299500a",
+  "texto": "Posto de bloqueio em Nucleo Jatoba montado e operando. Sem necessidade de apoio.",
+  "registro": "{\"id\":10233,\"data\":\"04/12/2024 05:05:36\",\"relator\":\"1o Sgt Ch Pel Pel Ap/512o Btl Inf Mtz - 4582622975\",\"localizacao\":\"22° 44' 22.1\\\" S, 45° 00' 20.7\\\" W\",\"situacao\":\"Posto de bloqueio em Nucleo Jatoba montado e operando. Sem necessidade de apoio.\",\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\n  \"TIPO_COD\": \"POSICAO\",\n  \"PRIORIDADE_COD\": \"ROTINA\"\n}",
+  "seg": 0.4
+ }
+]

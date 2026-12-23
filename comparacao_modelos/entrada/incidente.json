@@ -1,0 +1,723 @@
+[
+ {
+  "id": "rcp_00c31384688d475b",
+  "texto": "viaturas civis estacionadas em ponto suspeito",
+  "registro": "{\"id\":\"INC-0085\",\"data_hora\":\"04/12/2024 13:48:08\",\"descricao\":\"viaturas civis estacionadas em ponto suspeito\",\"prioridade\":\"Normal\",\"c_op\":\"Pel Obs/51o GAC\",\"localizacao_informada\":\"22° 36' 26.9\\\" S, 44° 32' 32.9\\\" W\",\"foto\":\"incidente_0085.jpg\",\"acoes\":[{\"hora\":\"04/12/2024 14:21:08\",\"acao\":\"Area isolada\"},{\"hora\":\"04/12/2024 14:06:08\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.284
+ },
+ {
+  "id": "rcp_01dd3b7232af3822",
+  "texto": "Foco de incendio em vegetacao proximo ao PC",
+  "registro": "{\"id\":\"INC-0013\",\"data_hora\":\"26/11/2024 05:59:14\",\"descricao\":\"Foco de incendio em vegetacao proximo ao PC\",\"prioridade\":\"Alta\",\"c_op\":\"3o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 36' 34.6\\\" S, 44° 48' 20.7\\\" W\",\"foto\":\"incidente_0013.jpg\",\"acoes\":[{\"hora\":\"26/11/2024 06:56:14\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"26/11/2024 06:23:14\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.21
+ },
+ {
+  "id": "rcp_027361790b0233bd",
+  "texto": "Foco de incendio em vegetacao proximo ao PC",
+  "registro": "{\"id\":\"INC-0075\",\"data_hora\":\"02/12/2024 22:40:27\",\"descricao\":\"Foco de incendio em vegetacao proximo ao PC\",\"prioridade\":\"Critica\",\"c_op\":\"Pel C2/51a Cia Com\",\"localizacao_informada\":\"22° 37' 14.7\\\" S, 44° 40' 51.9\\\" W\",\"foto\":\"incidente_0075.jpg\",\"acoes\":[{\"hora\":\"02/12/2024 22:48:27\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.154
+ },
+ {
+  "id": "rcp_0c19126150738796",
+  "texto": "Militar com mal-estar, atendido no local",
+  "registro": "{\"id\":\"INC-0094\",\"data_hora\":\"05/12/2024 14:35:02\",\"descricao\":\"Militar com mal-estar, atendido no local\",\"prioridade\":\"Media\",\"c_op\":\"2o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 37' 46.3\\\" S, 44° 51' 01.9\\\" W\",\"foto\":\"incidente_0094.jpg\",\"acoes\":[{\"hora\":\"05/12/2024 15:02:02\",\"acao\":\"Area isolada\"},{\"hora\":\"05/12/2024 15:01:02\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"05/12/2024 15:08:02\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.209
+ },
+ {
+  "id": "rcp_0d0c135feb7b68dc",
+  "texto": "Queda de arvore obstruindo a via",
+  "registro": "{\"id\":\"INC-0077\",\"data_hora\":\"03/12/2024 07:35:53\",\"descricao\":\"Queda de arvore obstruindo a via\",\"prioridade\":\"Moderada\",\"c_op\":\"Pel Ap/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 38' 30.1\\\" S, 45° 09' 21.1\\\" W\",\"foto\":\"incidente_0077.jpg\",\"acoes\":[{\"hora\":\"03/12/2024 07:52:53\",\"acao\":\"COp informado\"},{\"hora\":\"03/12/2024 08:14:53\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.222
+ },
+ {
+  "id": "rcp_0eaec1521892fb79",
+  "texto": "Foco de incendio em vegetacao proximo ao PC",
+  "registro": "{\"id\":\"INC-0041\",\"data_hora\":\"28/11/2024 18:21:47\",\"descricao\":\"Foco de incendio em vegetacao proximo ao PC\",\"prioridade\":\"Alta\",\"c_op\":\"2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 42' 11.5\\\" S, 45° 03' 39.5\\\" W\",\"foto\":\"incidente_0041.jpg\",\"acoes\":[{\"hora\":\"28/11/2024 18:57:47\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"28/11/2024 18:37:47\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"28/11/2024 18:39:47\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_11d6f7df3b46b2f2",
+  "texto": "Foco de incendio em vegetacao proximo ao PC",
+  "registro": "{\"id\":\"INC-0096\",\"data_hora\":\"05/12/2024 18:25:09\",\"descricao\":\"Foco de incendio em vegetacao proximo ao PC\",\"prioridade\":\"Critica\",\"c_op\":\"Pel Mrt/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 34' 36.2\\\" S, 44° 43' 14.1\\\" W\",\"foto\":\"incidente_0096.jpg\",\"acoes\":[{\"hora\":\"05/12/2024 19:18:09\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.155
+ },
+ {
+  "id": "rcp_12ac8124ba636641",
+  "texto": "Radio da fracao com falha intermitente",
+  "registro": "{\"id\":\"INC-0074\",\"data_hora\":\"02/12/2024 21:42:14\",\"descricao\":\"Radio da fracao com falha intermitente\",\"prioridade\":\"Media\",\"c_op\":\"Pel Com/51o GAC\",\"localizacao_informada\":\"22° 26' 09.4\\\" S, 44° 37' 02.7\\\" W\",\"foto\":\"incidente_0074.jpg\",\"acoes\":[{\"hora\":\"02/12/2024 22:37:14\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.214
+ },
+ {
+  "id": "rcp_14d0c29ca2cfe196",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0067\",\"data_hora\":\"01/12/2024 16:19:12\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Moderada\",\"c_op\":\"3o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 40' 19.8\\\" S, 45° 07' 45.3\\\" W\",\"foto\":\"incidente_0067.jpg\",\"acoes\":[{\"hora\":\"01/12/2024 16:29:12\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.225
+ },
+ {
+  "id": "rcp_166c814469897708",
+  "texto": "artefato suspeito encontrado na via",
+  "registro": "{\"id\":\"INC-0028\",\"data_hora\":\"27/11/2024 15:49:21\",\"descricao\":\"artefato suspeito encontrado na via\",\"prioridade\":\"Moderada\",\"c_op\":\"2o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 40' 22.4\\\" S, 45° 07' 39.6\\\" W\",\"foto\":\"incidente_0028.jpg\",\"acoes\":[{\"hora\":\"27/11/2024 15:59:21\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"27/11/2024 16:10:21\",\"acao\":\"COp informado\"},{\"hora\":\"27/11/2024 16:26:21\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.2
+ },
+ {
+  "id": "rcp_166d4c0459af77e4",
+  "texto": "Militar com mal-estar, atendido no local",
+  "registro": "{\"id\":\"INC-0088\",\"data_hora\":\"04/12/2024 20:04:51\",\"descricao\":\"Militar com mal-estar, atendido no local\",\"prioridade\":\"Moderada\",\"c_op\":\"1o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 44' 17.4\\\" S, 44° 59' 54.5\\\" W\",\"foto\":\"incidente_0088.jpg\",\"acoes\":[{\"hora\":\"04/12/2024 20:45:51\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"04/12/2024 20:53:51\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_184ee4e9aed5e5bc",
+  "texto": "Militar com mal-estar, atendido no local",
+  "registro": "{\"id\":\"INC-0090\",\"data_hora\":\"05/12/2024 06:29:04\",\"descricao\":\"Militar com mal-estar, atendido no local\",\"prioridade\":\"Media\",\"c_op\":\"Pel Mrt/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 43' 51.0\\\" S, 45° 07' 14.7\\\" W\",\"foto\":\"incidente_0090.jpg\",\"acoes\":[{\"hora\":\"05/12/2024 07:20:04\",\"acao\":\"COp informado\"},{\"hora\":\"05/12/2024 06:59:04\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.151
+ },
+ {
+  "id": "rcp_1c6cefcb028bd31c",
+  "texto": "Queda de arvore obstruindo a via",
+  "registro": "{\"id\":\"INC-0023\",\"data_hora\":\"27/11/2024 08:22:06\",\"descricao\":\"Queda de arvore obstruindo a via\",\"prioridade\":\"Media\",\"c_op\":\"1o Pel Eng Cmb/51a Cia Eng Cmb\",\"localizacao_informada\":\"22° 24' 16.9\\\" S, 44° 24' 39.7\\\" W\",\"foto\":\"incidente_0023.jpg\",\"acoes\":[{\"hora\":\"27/11/2024 09:09:06\",\"acao\":\"COp informado\"},{\"hora\":\"27/11/2024 08:30:06\",\"acao\":\"Area isolada\"},{\"hora\":\"27/11/2024 08:56:06\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.216
+ },
+ {
+  "id": "rcp_1dbdc3017488c9e4",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0043\",\"data_hora\":\"28/11/2024 22:37:55\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Media\",\"c_op\":\"2o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 36' 47.8\\\" S, 44° 58' 00.1\\\" W\",\"foto\":\"incidente_0043.jpg\",\"acoes\":[{\"hora\":\"28/11/2024 23:28:55\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"28/11/2024 23:37:55\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.218
+ },
+ {
+  "id": "rcp_20732934709a5d8d",
+  "texto": "patrulha da forca oponente cruzando a via",
+  "registro": "{\"id\":\"INC-0035\",\"data_hora\":\"28/11/2024 05:46:07\",\"descricao\":\"patrulha da forca oponente cruzando a via\",\"prioridade\":\"Critica\",\"c_op\":\"2o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 44' 20.2\\\" S, 45° 00' 03.8\\\" W\",\"foto\":\"incidente_0035.jpg\",\"acoes\":[{\"hora\":\"28/11/2024 06:44:07\",\"acao\":\"COp informado\"},{\"hora\":\"28/11/2024 06:38:07\",\"acao\":\"Area isolada\"},{\"hora\":\"28/11/2024 06:03:07\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO_INIMIGO\"}",
+  "seg": 0.459
+ },
+ {
+  "id": "rcp_233028e67c2725d0",
+  "texto": "Civil solicitando informacao no posto de bloqueio",
+  "registro": "{\"id\":\"INC-0092\",\"data_hora\":\"05/12/2024 09:35:56\",\"descricao\":\"Civil solicitando informacao no posto de bloqueio\",\"prioridade\":\"Normal\",\"c_op\":\"1o Pel O/3a Bia O/51o GAC\",\"localizacao_informada\":\"22° 26' 18.8\\\" S, 44° 37' 25.0\\\" W\",\"foto\":\"incidente_0092.jpg\",\"acoes\":[{\"hora\":\"05/12/2024 09:48:56\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"05/12/2024 10:35:56\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.413
+ },
+ {
+  "id": "rcp_25a2ee7624ce5e98",
+  "texto": "militar com lesao durante deslocamento",
+  "registro": "{\"id\":\"INC-0056\",\"data_hora\":\"30/11/2024 13:44:00\",\"descricao\":\"militar com lesao durante deslocamento\",\"prioridade\":\"Critica\",\"c_op\":\"2o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 36' 24.3\\\" S, 44° 48' 21.0\\\" W\",\"foto\":\"incidente_0056.jpg\",\"acoes\":[{\"hora\":\"30/11/2024 14:23:00\",\"acao\":\"Area isolada\"},{\"hora\":\"30/11/2024 14:21:00\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_295c48a285757fc6",
+  "texto": "Animal na pista, transito interrompido",
+  "registro": "{\"id\":\"INC-0066\",\"data_hora\":\"01/12/2024 14:11:07\",\"descricao\":\"Animal na pista, transito interrompido\",\"prioridade\":\"Baixa\",\"c_op\":\"Pel C2/51a Cia Com\",\"localizacao_informada\":\"22° 37' 18.4\\\" S, 44° 40' 44.1\\\" W\",\"foto\":\"incidente_0066.jpg\",\"acoes\":[{\"hora\":\"01/12/2024 15:10:07\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.219
+ },
+ {
+  "id": "rcp_29a7816dfe95b0f8",
+  "texto": "viaturas civis estacionadas em ponto suspeito",
+  "registro": "{\"id\":\"INC-0058\",\"data_hora\":\"30/11/2024 14:46:34\",\"descricao\":\"viaturas civis estacionadas em ponto suspeito\",\"prioridade\":\"Baixa\",\"c_op\":\"3o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 32' 24.5\\\" S, 44° 53' 17.2\\\" W\",\"foto\":\"incidente_0058.jpg\",\"acoes\":[{\"hora\":\"30/11/2024 15:06:34\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"30/11/2024 15:27:34\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.207
+ },
+ {
+  "id": "rcp_2e6ea84b9f2de3c0",
+  "texto": "viaturas civis estacionadas em ponto suspeito",
+  "registro": "{\"id\":\"INC-0040\",\"data_hora\":\"28/11/2024 16:55:38\",\"descricao\":\"viaturas civis estacionadas em ponto suspeito\",\"prioridade\":\"Media\",\"c_op\":\"3o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 35' 09.7\\\" S, 44° 52' 07.8\\\" W\",\"foto\":\"incidente_0040.jpg\",\"acoes\":[{\"hora\":\"28/11/2024 17:43:38\",\"acao\":\"Area isolada\"},{\"hora\":\"28/11/2024 17:53:38\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"28/11/2024 17:20:38\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.153
+ },
+ {
+  "id": "rcp_2ed829edb01ad298",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0093\",\"data_hora\":\"05/12/2024 13:24:52\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Moderada\",\"c_op\":\"2o Pel O/3a Bia O/51o GAC\",\"localizacao_informada\":\"22° 31' 19.6\\\" S, 44° 34' 53.3\\\" W\",\"foto\":\"incidente_0093.jpg\",\"acoes\":[{\"hora\":\"05/12/2024 13:39:52\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"05/12/2024 13:29:52\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.219
+ },
+ {
+  "id": "rcp_2f3410dcb1210660",
+  "texto": "Vtr com pneu furado no eixo",
+  "registro": "{\"id\":\"INC-0078\",\"data_hora\":\"03/12/2024 08:12:18\",\"descricao\":\"Vtr com pneu furado no eixo\",\"prioridade\":\"Normal\",\"c_op\":\"Pel Com/51o GAC\",\"localizacao_informada\":\"22° 26' 19.7\\\" S, 44° 37' 13.4\\\" W\",\"foto\":\"incidente_0078.jpg\",\"acoes\":[{\"hora\":\"03/12/2024 08:50:18\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.206
+ },
+ {
+  "id": "rcp_2f6a8e4f341592a7",
+  "texto": "viatura da fracao atolada na via",
+  "registro": "{\"id\":\"INC-0064\",\"data_hora\":\"01/12/2024 12:09:21\",\"descricao\":\"viatura da fracao atolada na via\",\"prioridade\":\"Normal\",\"c_op\":\"3o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 39' 41.4\\\" S, 44° 56' 35.3\\\" W\",\"foto\":\"incidente_0064.jpg\",\"acoes\":[{\"hora\":\"01/12/2024 12:28:21\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_32b3b5b063c7acc6",
+  "texto": "ponte com capacidade reduzida",
+  "registro": "{\"id\":\"INC-0084\",\"data_hora\":\"04/12/2024 08:14:41\",\"descricao\":\"ponte com capacidade reduzida\",\"prioridade\":\"Moderada\",\"c_op\":\"3o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 32' 18.8\\\" S, 44° 53' 27.9\\\" W\",\"foto\":\"incidente_0084.jpg\",\"acoes\":[{\"hora\":\"04/12/2024 08:22:41\",\"acao\":\"COp informado\"},{\"hora\":\"04/12/2024 08:19:41\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"04/12/2024 08:22:41\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.215
+ },
+ {
+  "id": "rcp_39d5ea216497292c",
+  "texto": "coluna de 12 viaturas leves da forca oponente",
+  "registro": "{\"id\":\"INC-0016\",\"data_hora\":\"26/11/2024 12:21:18\",\"descricao\":\"coluna de 12 viaturas leves da forca oponente\",\"prioridade\":\"Critica\",\"c_op\":\"2o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 36' 20.6\\\" S, 44° 55' 23.9\\\" W\",\"foto\":\"incidente_0016.jpg\",\"acoes\":[{\"hora\":\"26/11/2024 13:02:18\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO_INIMIGO\"}",
+  "seg": 0.239
+ },
+ {
+  "id": "rcp_3d77e3c4b5e8b473",
+  "texto": "Militar com mal-estar, atendido no local",
+  "registro": "{\"id\":\"INC-0059\",\"data_hora\":\"30/11/2024 16:31:58\",\"descricao\":\"Militar com mal-estar, atendido no local\",\"prioridade\":\"Moderada\",\"c_op\":\"3o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 39' 42.5\\\" S, 44° 56' 45.0\\\" W\",\"foto\":\"incidente_0059.jpg\",\"acoes\":[{\"hora\":\"30/11/2024 17:23:58\",\"acao\":\"Area isolada\"},{\"hora\":\"30/11/2024 17:10:58\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"30/11/2024 17:20:58\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.222
+ },
+ {
+  "id": "rcp_41c75f222ab0e1ce",
+  "texto": "ponte com capacidade reduzida",
+  "registro": "{\"id\":\"INC-0037\",\"data_hora\":\"28/11/2024 06:56:03\",\"descricao\":\"ponte com capacidade reduzida\",\"prioridade\":\"Normal\",\"c_op\":\"2o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 32' 33.7\\\" S, 44° 53' 31.2\\\" W\",\"foto\":\"incidente_0037.jpg\",\"acoes\":[{\"hora\":\"28/11/2024 07:55:03\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"28/11/2024 07:30:03\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.218
+ },
+ {
+  "id": "rcp_42b689843cab0193",
+  "texto": "patrulha da forca oponente cruzando a via",
+  "registro": "{\"id\":\"INC-0006\",\"data_hora\":\"25/11/2024 14:05:32\",\"descricao\":\"patrulha da forca oponente cruzando a via\",\"prioridade\":\"Moderada\",\"c_op\":\"Pel C2/51a Cia Com\",\"localizacao_informada\":\"22° 37' 05.8\\\" S, 44° 40' 47.2\\\" W\",\"foto\":\"incidente_0006.jpg\",\"acoes\":[{\"hora\":\"25/11/2024 14:44:32\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"25/11/2024 14:59:32\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO_INIMIGO\"}",
+  "seg": 0.242
+ },
+ {
+  "id": "rcp_473bede15a8ec55f",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0025\",\"data_hora\":\"27/11/2024 09:24:22\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Media\",\"c_op\":\"2o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 38' 19.6\\\" S, 44° 59' 43.3\\\" W\",\"foto\":\"incidente_0025.jpg\",\"acoes\":[{\"hora\":\"27/11/2024 09:32:22\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"27/11/2024 09:59:22\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.218
+ },
+ {
+  "id": "rcp_49ad02e7ea2ae825",
+  "texto": "militar com lesao durante deslocamento",
+  "registro": "{\"id\":\"INC-0017\",\"data_hora\":\"26/11/2024 14:22:17\",\"descricao\":\"militar com lesao durante deslocamento\",\"prioridade\":\"Alta\",\"c_op\":\"3a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 43' 34.0\\\" S, 45° 07' 15.0\\\" W\",\"foto\":\"incidente_0017.jpg\",\"acoes\":[{\"hora\":\"26/11/2024 15:03:17\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.209
+ },
+ {
+  "id": "rcp_4b068e863ad5df7b",
+  "texto": "drone nao identificado sobrevoando a area (encaminhado)",
+  "registro": "{\"id\":\"INC-0103\",\"data_hora\":\"01/12/2024 21:35:20\",\"descricao\":\"drone nao identificado sobrevoando a area (encaminhado)\",\"prioridade\":\"Moderada\",\"c_op\":\"1o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 32' 27.5\\\" S, 44° 53' 28.9\\\" W\",\"foto\":\"incidente_0103.jpg\",\"acoes\":[{\"hora\":\"01/12/2024 21:12:20\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.211
+ },
+ {
+  "id": "rcp_4b383ba927728a7c",
+  "texto": "Foco de incendio em vegetacao proximo ao PC",
+  "registro": "{\"id\":\"INC-0002\",\"data_hora\":\"25/11/2024 09:07:53\",\"descricao\":\"Foco de incendio em vegetacao proximo ao PC\",\"prioridade\":\"Critica\",\"c_op\":\"2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 46' 49.6\\\" S, 45° 04' 59.8\\\" W\",\"foto\":\"incidente_0002.jpg\",\"acoes\":[{\"hora\":\"25/11/2024 10:04:53\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"25/11/2024 09:27:53\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_4e6006992d5fa73d",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0031\",\"data_hora\":\"27/11/2024 18:23:07\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Media\",\"c_op\":\"1o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 44' 20.2\\\" S, 45° 00' 06.3\\\" W\",\"foto\":\"incidente_0031.jpg\",\"acoes\":[{\"hora\":\"27/11/2024 19:14:07\",\"acao\":\"COp informado\"},{\"hora\":\"27/11/2024 19:16:07\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"27/11/2024 19:19:07\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.217
+ },
+ {
+  "id": "rcp_524e644314853e4f",
+  "texto": "Militar com mal-estar, atendido no local",
+  "registro": "{\"id\":\"INC-0083\",\"data_hora\":\"03/12/2024 23:24:56\",\"descricao\":\"Militar com mal-estar, atendido no local\",\"prioridade\":\"Moderada\",\"c_op\":\"Pel C Ap/51a Cia Com\",\"localizacao_informada\":\"22° 36' 56.8\\\" S, 44° 40' 29.5\\\" W\",\"foto\":\"incidente_0083.jpg\",\"acoes\":[{\"hora\":\"03/12/2024 23:50:56\",\"acao\":\"COp informado\"},{\"hora\":\"03/12/2024 23:48:56\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"04/12/2024 00:02:56\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.207
+ },
+ {
+  "id": "rcp_54453fd694cddcf7",
+  "texto": "Civil solicitando informacao no posto de bloqueio",
+  "registro": "{\"id\":\"INC-0021\",\"data_hora\":\"26/11/2024 23:12:20\",\"descricao\":\"Civil solicitando informacao no posto de bloqueio\",\"prioridade\":\"Normal\",\"c_op\":\"3o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 46' 55.4\\\" S, 45° 04' 37.5\\\" W\",\"foto\":\"incidente_0021.jpg\",\"acoes\":[{\"hora\":\"26/11/2024 23:49:20\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"26/11/2024 23:17:20\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.207
+ },
+ {
+  "id": "rcp_557938fbc165fb9a",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0099\",\"data_hora\":\"05/12/2024 23:05:07\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Media\",\"c_op\":\"1o Pel Fuz/2a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 36' 00.7\\\" S, 44° 55' 26.6\\\" W\",\"foto\":\"incidente_0099.jpg\",\"acoes\":[{\"hora\":\"05/12/2024 23:17:07\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.216
+ },
+ {
+  "id": "rcp_559dbab9509d6760",
+  "texto": "Animal na pista, transito interrompido",
+  "registro": "{\"id\":\"INC-0071\",\"data_hora\":\"02/12/2024 18:13:11\",\"descricao\":\"Animal na pista, transito interrompido\",\"prioridade\":\"Normal\",\"c_op\":\"Pel Com/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 45' 34.0\\\" S, 45° 13' 02.7\\\" W\",\"foto\":\"incidente_0071.jpg\",\"acoes\":[{\"hora\":\"02/12/2024 18:23:11\",\"acao\":\"COp informado\"},{\"hora\":\"02/12/2024 18:32:11\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.219
+ },
+ {
+  "id": "rcp_5ab6cfadd7b4563c",
+  "texto": "viatura da fracao atolada na via",
+  "registro": "{\"id\":\"INC-0047\",\"data_hora\":\"29/11/2024 10:13:44\",\"descricao\":\"viatura da fracao atolada na via\",\"prioridade\":\"Moderada\",\"c_op\":\"1o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 38' 31.8\\\" S, 44° 53' 43.0\\\" W\",\"foto\":\"incidente_0047.jpg\",\"acoes\":[{\"hora\":\"29/11/2024 10:41:44\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"29/11/2024 11:12:44\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.206
+ },
+ {
+  "id": "rcp_5b4f18e6c4f5fb58",
+  "texto": "Civil solicitando informacao no posto de bloqueio",
+  "registro": "{\"id\":\"INC-0048\",\"data_hora\":\"29/11/2024 10:35:17\",\"descricao\":\"Civil solicitando informacao no posto de bloqueio\",\"prioridade\":\"Normal\",\"c_op\":\"Pel Ap/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 41' 18.5\\\" S, 45° 01' 54.6\\\" W\",\"foto\":\"incidente_0048.jpg\",\"acoes\":[{\"hora\":\"29/11/2024 10:54:17\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"29/11/2024 10:50:17\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"29/11/2024 11:25:17\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.207
+ },
+ {
+  "id": "rcp_5b72f1e9fc0298b6",
+  "texto": "acidente com viatura, sem vitimas",
+  "registro": "{\"id\":\"INC-0045\",\"data_hora\":\"29/11/2024 07:59:56\",\"descricao\":\"acidente com viatura, sem vitimas\",\"prioridade\":\"Moderada\",\"c_op\":\"1o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 43' 47.7\\\" S, 45° 07' 22.6\\\" W\",\"foto\":\"incidente_0045.jpg\",\"acoes\":[{\"hora\":\"29/11/2024 08:10:56\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"29/11/2024 08:55:56\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.19
+ },
+ {
+  "id": "rcp_5e2b4fc3d1a07f97",
+  "texto": "colisao leve entre viaturas em comboio",
+  "registro": "{\"id\":\"INC-0020\",\"data_hora\":\"26/11/2024 23:09:35\",\"descricao\":\"colisao leve entre viaturas em comboio\",\"prioridade\":\"Baixa\",\"c_op\":\"Pel Ap/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 32' 46.7\\\" S, 44° 48' 01.0\\\" W\",\"foto\":\"incidente_0020.jpg\",\"acoes\":[{\"hora\":\"26/11/2024 23:17:35\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.207
+ },
+ {
+  "id": "rcp_5ec5e6288392bbbe",
+  "texto": "Radio da fracao com falha intermitente",
+  "registro": "{\"id\":\"INC-0018\",\"data_hora\":\"26/11/2024 18:44:47\",\"descricao\":\"Radio da fracao com falha intermitente\",\"prioridade\":\"Moderada\",\"c_op\":\"2o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 42' 45.7\\\" S, 44° 48' 54.0\\\" W\",\"foto\":\"incidente_0018.jpg\",\"acoes\":[{\"hora\":\"26/11/2024 19:18:47\",\"acao\":\"Area isolada\"},{\"hora\":\"26/11/2024 19:35:47\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.209
+ },
+ {
+  "id": "rcp_61d408cbd1d27ba3",
+  "texto": "viatura da fracao atolada na via",
+  "registro": "{\"id\":\"INC-0097\",\"data_hora\":\"05/12/2024 18:42:25\",\"descricao\":\"viatura da fracao atolada na via\",\"prioridade\":\"Baixa\",\"c_op\":\"Cia Cmdo Ap/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 42' 33.4\\\" S, 45° 04' 42.3\\\" W\",\"foto\":\"incidente_0097.jpg\",\"acoes\":[{\"hora\":\"05/12/2024 18:54:25\",\"acao\":\"COp informado\"},{\"hora\":\"05/12/2024 19:22:25\",\"acao\":\"Area isolada\"},{\"hora\":\"05/12/2024 19:22:25\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.207
+ },
+ {
+  "id": "rcp_632571ed6a9a1d10",
+  "texto": "Vtr com pneu furado no eixo",
+  "registro": "{\"id\":\"INC-0005\",\"data_hora\":\"25/11/2024 13:25:34\",\"descricao\":\"Vtr com pneu furado no eixo\",\"prioridade\":\"Baixa\",\"c_op\":\"2o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 32' 24.3\\\" S, 44° 53' 35.5\\\" W\",\"foto\":\"incidente_0005.jpg\",\"acoes\":[{\"hora\":\"25/11/2024 14:00:34\",\"acao\":\"Area isolada\"},{\"hora\":\"25/11/2024 14:05:34\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_68f0ad331f546e64",
+  "texto": "falha de energia no posto de comando",
+  "registro": "{\"id\":\"INC-0091\",\"data_hora\":\"05/12/2024 09:11:10\",\"descricao\":\"falha de energia no posto de comando\",\"prioridade\":\"Normal\",\"c_op\":\"2o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 37' 33.1\\\" S, 44° 51' 07.3\\\" W\",\"foto\":\"incidente_0091.jpg\",\"acoes\":[{\"hora\":\"05/12/2024 10:00:10\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"05/12/2024 09:58:10\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.206
+ },
+ {
+  "id": "rcp_696c8606f468ed7f",
+  "texto": "ponte com capacidade reduzida",
+  "registro": "{\"id\":\"INC-0061\",\"data_hora\":\"30/11/2024 23:24:23\",\"descricao\":\"ponte com capacidade reduzida\",\"prioridade\":\"Moderada\",\"c_op\":\"Pel Mrt/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 48' 03.5\\\" S, 45° 10' 10.3\\\" W\",\"foto\":\"incidente_0061.jpg\",\"acoes\":[{\"hora\":\"01/12/2024 00:19:23\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"30/11/2024 23:33:23\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"30/11/2024 23:57:23\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.218
+ },
+ {
+  "id": "rcp_69e17eb8a4ca1c28",
+  "texto": "Queda de arvore obstruindo a via",
+  "registro": "{\"id\":\"INC-0022\",\"data_hora\":\"27/11/2024 05:13:45\",\"descricao\":\"Queda de arvore obstruindo a via\",\"prioridade\":\"Moderada\",\"c_op\":\"Pel C2/51a Cia Com\",\"localizacao_informada\":\"22° 37' 00.6\\\" S, 44° 40' 26.0\\\" W\",\"foto\":\"incidente_0022.jpg\",\"acoes\":[{\"hora\":\"27/11/2024 05:47:45\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.219
+ },
+ {
+  "id": "rcp_6a4362e651f0983e",
+  "texto": "Queda de arvore obstruindo a via",
+  "registro": "{\"id\":\"INC-0024\",\"data_hora\":\"27/11/2024 08:49:00\",\"descricao\":\"Queda de arvore obstruindo a via\",\"prioridade\":\"Moderada\",\"c_op\":\"1o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 36' 35.8\\\" S, 44° 48' 22.1\\\" W\",\"foto\":\"incidente_0024.jpg\",\"acoes\":[{\"hora\":\"27/11/2024 09:29:00\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"27/11/2024 08:56:00\",\"acao\":\"Area isolada\"},{\"hora\":\"27/11/2024 09:06:00\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.163
+ },
+ {
+  "id": "rcp_6b21845192bf0bb8",
+  "texto": "drone nao identificado sobrevoando a area",
+  "registro": "{\"id\":\"INC-0068\",\"data_hora\":\"01/12/2024 21:03:20\",\"descricao\":\"drone nao identificado sobrevoando a area\",\"prioridade\":\"Moderada\",\"c_op\":\"3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 32' 27.5\\\" S, 44° 53' 28.9\\\" W\",\"foto\":\"incidente_0068.jpg\",\"acoes\":[{\"hora\":\"01/12/2024 21:12:20\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.207
+ },
+ {
+  "id": "rcp_6d8e86e2ec9fa700",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0019\",\"data_hora\":\"26/11/2024 20:47:37\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Moderada\",\"c_op\":\"3o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 37' 38.1\\\" S, 44° 51' 15.5\\\" W\",\"foto\":\"incidente_0019.jpg\",\"acoes\":[{\"hora\":\"26/11/2024 21:42:37\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"26/11/2024 21:30:37\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.217
+ },
+ {
+  "id": "rcp_6f12f6998b0dd1c0",
+  "texto": "Civil solicitando informacao no posto de bloqueio",
+  "registro": "{\"id\":\"INC-0051\",\"data_hora\":\"29/11/2024 18:11:11\",\"descricao\":\"Civil solicitando informacao no posto de bloqueio\",\"prioridade\":\"Baixa\",\"c_op\":\"2o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 36' 32.3\\\" S, 44° 48' 18.3\\\" W\",\"foto\":\"incidente_0051.jpg\",\"acoes\":[{\"hora\":\"29/11/2024 18:55:11\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"29/11/2024 18:39:11\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"29/11/2024 18:48:11\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.209
+ },
+ {
+  "id": "rcp_70471317f1ac3e34",
+  "texto": "grupo de aproximadamente 10 combatentes da forca oponente a pe",
+  "registro": "{\"id\":\"INC-0015\",\"data_hora\":\"26/11/2024 12:06:48\",\"descricao\":\"grupo de aproximadamente 10 combatentes da forca oponente a pe\",\"prioridade\":\"Critica\",\"c_op\":\"3o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 48' 50.9\\\" S, 45° 05' 13.7\\\" W\",\"foto\":\"incidente_0015.jpg\",\"acoes\":[{\"hora\":\"26/11/2024 12:22:48\",\"acao\":\"Area isolada\"},{\"hora\":\"26/11/2024 12:36:48\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO_INIMIGO\"}",
+  "seg": 0.236
+ },
+ {
+  "id": "rcp_798c8895f8f3cf18",
+  "texto": "Civil solicitando informacao no posto de bloqueio",
+  "registro": "{\"id\":\"INC-0007\",\"data_hora\":\"25/11/2024 14:13:15\",\"descricao\":\"Civil solicitando informacao no posto de bloqueio\",\"prioridade\":\"Baixa\",\"c_op\":\"1o Pel Fuz/2a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 33' 06.1\\\" S, 44° 48' 00.9\\\" W\",\"foto\":\"incidente_0007.jpg\",\"acoes\":[{\"hora\":\"25/11/2024 15:13:15\",\"acao\":\"Area isolada\"},{\"hora\":\"25/11/2024 15:13:15\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"25/11/2024 14:29:15\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_7e0087de28cbfa0f",
+  "texto": "colisao leve entre viaturas em comboio",
+  "registro": "{\"id\":\"INC-0062\",\"data_hora\":\"01/12/2024 07:25:11\",\"descricao\":\"colisao leve entre viaturas em comboio\",\"prioridade\":\"Alta\",\"c_op\":\"2o Pel Fuz/2a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 46' 49.2\\\" S, 45° 04' 40.9\\\" W\",\"foto\":\"incidente_0062.jpg\",\"acoes\":[{\"hora\":\"01/12/2024 08:03:11\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_820de1499e790b82",
+  "texto": "falha de energia no posto de comando",
+  "registro": "{\"id\":\"INC-0089\",\"data_hora\":\"04/12/2024 23:07:38\",\"descricao\":\"falha de energia no posto de comando\",\"prioridade\":\"Media\",\"c_op\":\"Pel Mrt/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 39' 36.8\\\" S, 44° 56' 40.6\\\" W\",\"foto\":\"incidente_0089.jpg\",\"acoes\":[{\"hora\":\"04/12/2024 23:59:38\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.411
+ },
+ {
+  "id": "rcp_82291d8fe1e820bf",
+  "texto": "Queda de arvore obstruindo a via",
+  "registro": "{\"id\":\"INC-0046\",\"data_hora\":\"29/11/2024 08:24:20\",\"descricao\":\"Queda de arvore obstruindo a via\",\"prioridade\":\"Media\",\"c_op\":\"2o Pel O/2a Bia O/51o GAC\",\"localizacao_informada\":\"22° 29' 09.7\\\" S, 44° 38' 08.9\\\" W\",\"foto\":\"incidente_0046.jpg\",\"acoes\":[{\"hora\":\"29/11/2024 08:35:20\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.218
+ },
+ {
+  "id": "rcp_82cf188ac3af9208",
+  "texto": "Civil solicitando informacao no posto de bloqueio",
+  "registro": "{\"id\":\"INC-0032\",\"data_hora\":\"27/11/2024 18:26:48\",\"descricao\":\"Civil solicitando informacao no posto de bloqueio\",\"prioridade\":\"Normal\",\"c_op\":\"Pel Obs/51o GAC\",\"localizacao_informada\":\"22° 36' 29.2\\\" S, 44° 32' 25.4\\\" W\",\"foto\":\"incidente_0032.jpg\",\"acoes\":[{\"hora\":\"27/11/2024 18:33:48\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.207
+ },
+ {
+  "id": "rcp_86b45dc94e59cb78",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0027\",\"data_hora\":\"27/11/2024 10:50:46\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Moderada\",\"c_op\":\"Pel C Ap/51a Cia Com\",\"localizacao_informada\":\"22° 39' 32.0\\\" S, 44° 41' 03.4\\\" W\",\"foto\":\"incidente_0027.jpg\",\"acoes\":[{\"hora\":\"27/11/2024 11:27:46\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.218
+ },
+ {
+  "id": "rcp_87c02bdcf1810854",
+  "texto": "Vtr com pneu furado no eixo",
+  "registro": "{\"id\":\"INC-0034\",\"data_hora\":\"27/11/2024 23:50:41\",\"descricao\":\"Vtr com pneu furado no eixo\",\"prioridade\":\"Normal\",\"c_op\":\"Pel Com/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 43' 53.9\\\" S, 45° 07' 17.4\\\" W\",\"foto\":\"incidente_0034.jpg\",\"acoes\":[{\"hora\":\"28/11/2024 00:11:41\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.213
+ },
+ {
+  "id": "rcp_8963f6b1e73317bd",
+  "texto": "militar com lesao durante deslocamento",
+  "registro": "{\"id\":\"INC-0050\",\"data_hora\":\"29/11/2024 16:31:40\",\"descricao\":\"militar com lesao durante deslocamento\",\"prioridade\":\"Media\",\"c_op\":\"Pel Ap/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 38' 32.0\\\" S, 44° 54' 05.6\\\" W\",\"foto\":\"incidente_0050.jpg\",\"acoes\":[{\"hora\":\"29/11/2024 16:41:40\",\"acao\":\"Area isolada\"},{\"hora\":\"29/11/2024 16:52:40\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"29/11/2024 16:40:40\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.213
+ },
+ {
+  "id": "rcp_8be34482b7b9ec51",
+  "texto": "viatura da fracao atolada na via",
+  "registro": "{\"id\":\"INC-0049\",\"data_hora\":\"29/11/2024 11:00:58\",\"descricao\":\"viatura da fracao atolada na via\",\"prioridade\":\"Media\",\"c_op\":\"Pel Com/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 40' 51.7\\\" S, 44° 50' 27.1\\\" W\",\"foto\":\"incidente_0049.jpg\",\"acoes\":[{\"hora\":\"29/11/2024 11:21:58\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.212
+ },
+ {
+  "id": "rcp_909d05d5c3fdc99d",
+  "texto": "Radio da fracao com falha intermitente",
+  "registro": "{\"id\":\"INC-0052\",\"data_hora\":\"29/11/2024 18:32:53\",\"descricao\":\"Radio da fracao com falha intermitente\",\"prioridade\":\"Media\",\"c_op\":\"3o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 43' 05.4\\\" S, 45° 09' 33.8\\\" W\",\"foto\":\"incidente_0052.jpg\",\"acoes\":[{\"hora\":\"29/11/2024 19:32:53\",\"acao\":\"COp informado\"},{\"hora\":\"29/11/2024 19:14:53\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.213
+ },
+ {
+  "id": "rcp_9134661612685c66",
+  "texto": "Militar com mal-estar, atendido no local",
+  "registro": "{\"id\":\"INC-0081\",\"data_hora\":\"03/12/2024 21:57:57\",\"descricao\":\"Militar com mal-estar, atendido no local\",\"prioridade\":\"Moderada\",\"c_op\":\"1o Pel Cav Mec/51o Esqd Cav Mec\",\"localizacao_informada\":\"22° 29' 49.3\\\" S, 44° 20' 50.0\\\" W\",\"foto\":\"incidente_0081.jpg\",\"acoes\":[{\"hora\":\"03/12/2024 22:03:57\",\"acao\":\"Area isolada\"},{\"hora\":\"03/12/2024 22:55:57\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"03/12/2024 22:30:57\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.213
+ },
+ {
+  "id": "rcp_9248157726a475aa",
+  "texto": "Civil solicitando informacao no posto de bloqueio",
+  "registro": "{\"id\":\"INC-0011\",\"data_hora\":\"25/11/2024 22:30:55\",\"descricao\":\"Civil solicitando informacao no posto de bloqueio\",\"prioridade\":\"Normal\",\"c_op\":\"Pel Mrt/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 41' 54.4\\\" S, 45° 03' 37.4\\\" W\",\"foto\":\"incidente_0011.jpg\",\"acoes\":[{\"hora\":\"25/11/2024 23:01:55\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.217
+ },
+ {
+  "id": "rcp_981381f8e324dab0",
+  "texto": "Radio da fracao com falha intermitente",
+  "registro": "{\"id\":\"INC-0063\",\"data_hora\":\"01/12/2024 08:13:24\",\"descricao\":\"Radio da fracao com falha intermitente\",\"prioridade\":\"Moderada\",\"c_op\":\"Pel Com/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 44' 52.7\\\" S, 45° 10' 00.9\\\" W\",\"foto\":\"incidente_0063.jpg\",\"acoes\":[{\"hora\":\"01/12/2024 08:40:24\",\"acao\":\"Area isolada\"},{\"hora\":\"01/12/2024 08:43:24\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"01/12/2024 08:50:24\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.213
+ },
+ {
+  "id": "rcp_9d24852d4808460a",
+  "texto": "drone nao identificado sobrevoando a area",
+  "registro": "{\"id\":\"INC-0030\",\"data_hora\":\"27/11/2024 16:27:13\",\"descricao\":\"drone nao identificado sobrevoando a area\",\"prioridade\":\"Normal\",\"c_op\":\"3a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 39' 32.7\\\" S, 44° 56' 49.3\\\" W\",\"foto\":\"incidente_0030.jpg\",\"acoes\":[{\"hora\":\"27/11/2024 16:59:13\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.212
+ },
+ {
+  "id": "rcp_9de4c01d3796235c",
+  "texto": "Civil solicitando informacao no posto de bloqueio",
+  "registro": "{\"id\":\"INC-0009\",\"data_hora\":\"25/11/2024 17:33:25\",\"descricao\":\"Civil solicitando informacao no posto de bloqueio\",\"prioridade\":\"Normal\",\"c_op\":\"3o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 36' 31.2\\\" S, 44° 48' 48.5\\\" W\",\"foto\":\"incidente_0009.jpg\",\"acoes\":[{\"hora\":\"25/11/2024 18:24:25\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.209
+ },
+ {
+  "id": "rcp_9e4c87a10993a2af",
+  "texto": "drone nao identificado sobrevoando a area",
+  "registro": "{\"id\":\"INC-0082\",\"data_hora\":\"03/12/2024 22:42:22\",\"descricao\":\"drone nao identificado sobrevoando a area\",\"prioridade\":\"Critica\",\"c_op\":\"1o Pel O/3a Bia O/51o GAC\",\"localizacao_informada\":\"22° 29' 09.0\\\" S, 44° 38' 19.7\\\" W\",\"foto\":\"incidente_0082.jpg\",\"acoes\":[{\"hora\":\"03/12/2024 23:30:22\",\"acao\":\"Area isolada\"},{\"hora\":\"03/12/2024 23:22:22\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"03/12/2024 22:50:22\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_9f2886a2b6e9ea12",
+  "texto": "grupo de aproximadamente 11 combatentes da forca oponente a pe",
+  "registro": "{\"id\":\"INC-0070\",\"data_hora\":\"02/12/2024 14:18:30\",\"descricao\":\"grupo de aproximadamente 11 combatentes da forca oponente a pe\",\"prioridade\":\"Alta\",\"c_op\":\"2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 48' 45.8\\\" S, 45° 05' 18.2\\\" W\",\"foto\":\"incidente_0070.jpg\",\"acoes\":[{\"hora\":\"02/12/2024 15:17:30\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO_INIMIGO\"}",
+  "seg": 0.238
+ },
+ {
+  "id": "rcp_9f73fc3bce1b7e25",
+  "texto": "Vtr com pneu furado no eixo",
+  "registro": "{\"id\":\"INC-0072\",\"data_hora\":\"02/12/2024 20:47:32\",\"descricao\":\"Vtr com pneu furado no eixo\",\"prioridade\":\"Baixa\",\"c_op\":\"3o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 37' 15.4\\\" S, 44° 51' 02.9\\\" W\",\"foto\":\"incidente_0072.jpg\",\"acoes\":[{\"hora\":\"02/12/2024 21:44:32\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"02/12/2024 21:04:32\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.207
+ },
+ {
+  "id": "rcp_a45fbb133cdfebaa",
+  "texto": "acidente com viatura, sem vitimas",
+  "registro": "{\"id\":\"INC-0086\",\"data_hora\":\"04/12/2024 15:59:39\",\"descricao\":\"acidente com viatura, sem vitimas\",\"prioridade\":\"Baixa\",\"c_op\":\"Pel C2/51a Cia Com\",\"localizacao_informada\":\"22° 39' 43.7\\\" S, 44° 40' 52.2\\\" W\",\"foto\":\"incidente_0086.jpg\",\"acoes\":[{\"hora\":\"04/12/2024 16:18:39\",\"acao\":\"Area isolada\"},{\"hora\":\"04/12/2024 16:44:39\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.19
+ },
+ {
+  "id": "rcp_a6e8736c16ec3288",
+  "texto": "movimento incomum de civis na via",
+  "registro": "{\"id\":\"INC-0055\",\"data_hora\":\"30/11/2024 10:07:32\",\"descricao\":\"movimento incomum de civis na via\",\"prioridade\":\"Moderada\",\"c_op\":\"3o Pel Cav Mec/51o Esqd Cav Mec\",\"localizacao_informada\":\"22° 25' 30.6\\\" S, 44° 18' 41.6\\\" W\",\"foto\":\"incidente_0055.jpg\",\"acoes\":[{\"hora\":\"30/11/2024 10:34:32\",\"acao\":\"COp informado\"},{\"hora\":\"30/11/2024 10:30:32\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.206
+ },
+ {
+  "id": "rcp_a7922575e198e477",
+  "texto": "Radio da fracao com falha intermitente",
+  "registro": "{\"id\":\"INC-0079\",\"data_hora\":\"03/12/2024 10:54:39\",\"descricao\":\"Radio da fracao com falha intermitente\",\"prioridade\":\"Moderada\",\"c_op\":\"1o Pel O/2a Bia O/51o GAC\",\"localizacao_informada\":\"22° 31' 25.4\\\" S, 44° 35' 02.7\\\" W\",\"foto\":\"incidente_0079.jpg\",\"acoes\":[{\"hora\":\"03/12/2024 11:25:39\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"03/12/2024 11:23:39\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"03/12/2024 11:29:39\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.432
+ },
+ {
+  "id": "rcp_a85172a5fc03bdb1",
+  "texto": "Comboio civil bloqueando a via (encaminhado)",
+  "registro": "{\"id\":\"INC-0101\",\"data_hora\":\"30/11/2024 06:06:52\",\"descricao\":\"Comboio civil bloqueando a via (encaminhado)\",\"prioridade\":\"Media\",\"c_op\":\"2o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 36' 05.7\\\" S, 44° 55' 25.7\\\" W\",\"foto\":\"incidente_0101.jpg\",\"acoes\":[{\"hora\":\"30/11/2024 05:31:52\",\"acao\":\"Area isolada\"},{\"hora\":\"30/11/2024 05:29:52\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.216
+ },
+ {
+  "id": "rcp_b05337aa4cdcb346",
+  "texto": "colisao leve entre viaturas em comboio",
+  "registro": "{\"id\":\"INC-0065\",\"data_hora\":\"01/12/2024 13:26:04\",\"descricao\":\"colisao leve entre viaturas em comboio\",\"prioridade\":\"Media\",\"c_op\":\"2o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 47' 58.2\\\" S, 45° 10' 07.0\\\" W\",\"foto\":\"incidente_0065.jpg\",\"acoes\":[{\"hora\":\"01/12/2024 14:15:04\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"01/12/2024 14:15:04\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_b2f2981050be7138",
+  "texto": "Radio da fracao com falha intermitente",
+  "registro": "{\"id\":\"INC-0080\",\"data_hora\":\"03/12/2024 20:01:39\",\"descricao\":\"Radio da fracao com falha intermitente\",\"prioridade\":\"Moderada\",\"c_op\":\"2o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 44' 37.5\\\" S, 45° 00' 15.9\\\" W\",\"foto\":\"incidente_0080.jpg\",\"acoes\":[{\"hora\":\"03/12/2024 20:50:39\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"03/12/2024 20:39:39\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_ba3ee8b50067a4ec",
+  "texto": "Civil solicitando informacao no posto de bloqueio",
+  "registro": "{\"id\":\"INC-0014\",\"data_hora\":\"26/11/2024 11:55:17\",\"descricao\":\"Civil solicitando informacao no posto de bloqueio\",\"prioridade\":\"Normal\",\"c_op\":\"1o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 35' 26.8\\\" S, 44° 45' 53.5\\\" W\",\"foto\":\"incidente_0014.jpg\",\"acoes\":[{\"hora\":\"26/11/2024 12:51:17\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_bc28ae5fb6a340c0",
+  "texto": "viatura da fracao atolada na via",
+  "registro": "{\"id\":\"INC-0001\",\"data_hora\":\"25/11/2024 06:48:18\",\"descricao\":\"viatura da fracao atolada na via\",\"prioridade\":\"Media\",\"c_op\":\"3o Pel Cav Mec/51o Esqd Cav Mec\",\"localizacao_informada\":\"22° 25' 20.7\\\" S, 44° 18' 45.2\\\" W\",\"foto\":\"incidente_0001.jpg\",\"acoes\":[{\"hora\":\"25/11/2024 07:44:18\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_bf3fcf77a55785e1",
+  "texto": "cratera na via",
+  "registro": "{\"id\":\"INC-0004\",\"data_hora\":\"25/11/2024 13:18:07\",\"descricao\":\"cratera na via\",\"prioridade\":\"Moderada\",\"c_op\":\"Pel Com/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 40' 37.7\\\" S, 44° 59' 19.1\\\" W\",\"foto\":\"incidente_0004.jpg\",\"acoes\":[{\"hora\":\"25/11/2024 13:31:07\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"25/11/2024 13:56:07\",\"acao\":\"COp informado\"},{\"hora\":\"25/11/2024 13:57:07\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.222
+ },
+ {
+  "id": "rcp_bfa5513165565bcd",
+  "texto": "Vtr com pneu furado no eixo",
+  "registro": "{\"id\":\"INC-0087\",\"data_hora\":\"04/12/2024 19:57:14\",\"descricao\":\"Vtr com pneu furado no eixo\",\"prioridade\":\"Baixa\",\"c_op\":\"Pel Ap/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 37' 40.3\\\" S, 44° 51' 07.5\\\" W\",\"foto\":\"incidente_0087.jpg\",\"acoes\":[{\"hora\":\"04/12/2024 20:24:14\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"04/12/2024 20:38:14\",\"acao\":\"Area isolada\"},{\"hora\":\"04/12/2024 20:41:14\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_c2468e1bc94151cb",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0100\",\"data_hora\":\"05/12/2024 23:32:31\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Media\",\"c_op\":\"1o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 40' 03.2\\\" S, 44° 49' 49.0\\\" W\",\"foto\":\"incidente_0100.jpg\",\"acoes\":[{\"hora\":\"05/12/2024 23:42:31\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"06/12/2024 00:22:31\",\"acao\":\"Area isolada\"},{\"hora\":\"06/12/2024 00:17:31\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.218
+ },
+ {
+  "id": "rcp_c90a84edb48ebacf",
+  "texto": "Militar com mal-estar, atendido no local",
+  "registro": "{\"id\":\"INC-0039\",\"data_hora\":\"28/11/2024 16:11:42\",\"descricao\":\"Militar com mal-estar, atendido no local\",\"prioridade\":\"Media\",\"c_op\":\"2o Pel O/3a Bia O/51o GAC\",\"localizacao_informada\":\"22° 26' 08.8\\\" S, 44° 37' 04.8\\\" W\",\"foto\":\"incidente_0039.jpg\",\"acoes\":[{\"hora\":\"28/11/2024 16:46:42\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"28/11/2024 16:28:42\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"28/11/2024 16:23:42\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.209
+ },
+ {
+  "id": "rcp_c9bb7336bbf49994",
+  "texto": "viatura da fracao atolada na via",
+  "registro": "{\"id\":\"INC-0038\",\"data_hora\":\"28/11/2024 09:28:42\",\"descricao\":\"viatura da fracao atolada na via\",\"prioridade\":\"Baixa\",\"c_op\":\"2o Pel Fuz/3a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 35' 39.6\\\" S, 44° 47' 33.5\\\" W\",\"foto\":\"incidente_0038.jpg\",\"acoes\":[{\"hora\":\"28/11/2024 10:24:42\",\"acao\":\"Area isolada\"},{\"hora\":\"28/11/2024 09:40:42\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_cb1fa3585e0ee79a",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0057\",\"data_hora\":\"30/11/2024 14:32:36\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Moderada\",\"c_op\":\"2o Pel Fuz/1a Cia Fuz/513o Btl Inf Mtz\",\"localizacao_informada\":\"22° 37' 15.0\\\" S, 44° 51' 20.1\\\" W\",\"foto\":\"incidente_0057.jpg\",\"acoes\":[{\"hora\":\"30/11/2024 15:13:36\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.221
+ },
+ {
+  "id": "rcp_d70007f47f4373db",
+  "texto": "Militar com mal-estar, atendido no local",
+  "registro": "{\"id\":\"INC-0098\",\"data_hora\":\"05/12/2024 21:12:48\",\"descricao\":\"Militar com mal-estar, atendido no local\",\"prioridade\":\"Media\",\"c_op\":\"2o Pel O/1a Bia O/51o GAC\",\"localizacao_informada\":\"22° 29' 29.0\\\" S, 44° 38' 36.8\\\" W\",\"foto\":\"incidente_0098.jpg\",\"acoes\":[{\"hora\":\"05/12/2024 22:11:48\",\"acao\":\"COp informado\"},{\"hora\":\"05/12/2024 22:01:48\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"05/12/2024 22:12:48\",\"acao\":\"Equipe deslocada ao local\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.207
+ },
+ {
+  "id": "rcp_db4348a8b0513279",
+  "texto": "Militar com mal-estar, atendido no local",
+  "registro": "{\"id\":\"INC-0029\",\"data_hora\":\"27/11/2024 16:24:13\",\"descricao\":\"Militar com mal-estar, atendido no local\",\"prioridade\":\"Media\",\"c_op\":\"3o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 44' 33.5\\\" S, 45° 10' 27.5\\\" W\",\"foto\":\"incidente_0029.jpg\",\"acoes\":[{\"hora\":\"27/11/2024 17:07:13\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"27/11/2024 17:14:13\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"27/11/2024 16:53:13\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.152
+ },
+ {
+  "id": "rcp_dc9337c75c5290db",
+  "texto": "Civil solicitando informacao no posto de bloqueio",
+  "registro": "{\"id\":\"INC-0036\",\"data_hora\":\"28/11/2024 06:49:49\",\"descricao\":\"Civil solicitando informacao no posto de bloqueio\",\"prioridade\":\"Normal\",\"c_op\":\"2o Pel Cav Mec/51o Esqd Cav Mec\",\"localizacao_informada\":\"22° 29' 38.9\\\" S, 44° 21' 16.1\\\" W\",\"foto\":\"incidente_0036.jpg\",\"acoes\":[{\"hora\":\"28/11/2024 07:28:49\",\"acao\":\"COp informado\"},{\"hora\":\"28/11/2024 06:58:49\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.414
+ },
+ {
+  "id": "rcp_dd31ab30d860cff8",
+  "texto": "embarcacao nao identificada no curso d'agua",
+  "registro": "{\"id\":\"INC-0073\",\"data_hora\":\"02/12/2024 21:16:10\",\"descricao\":\"embarcacao nao identificada no curso d'agua\",\"prioridade\":\"Media\",\"c_op\":\"1o Pel O/3a Bia O/51o GAC\",\"localizacao_informada\":\"22° 37' 06.9\\\" S, 44° 40' 34.9\\\" W\",\"foto\":\"incidente_0073.jpg\",\"acoes\":[{\"hora\":\"02/12/2024 21:31:10\",\"acao\":\"Area isolada\"},{\"hora\":\"02/12/2024 21:59:10\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"02/12/2024 21:22:10\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.201
+ },
+ {
+  "id": "rcp_dd76c3cc017ab83e",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0012\",\"data_hora\":\"25/11/2024 22:41:01\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Media\",\"c_op\":\"2o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 38' 28.1\\\" S, 45° 09' 57.8\\\" W\",\"foto\":\"incidente_0012.jpg\",\"acoes\":[{\"hora\":\"25/11/2024 23:41:01\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.217
+ },
+ {
+  "id": "rcp_e01a48d47f21df36",
+  "texto": "barreira de troncos na estrada",
+  "registro": "{\"id\":\"INC-0060\",\"data_hora\":\"30/11/2024 22:12:44\",\"descricao\":\"barreira de troncos na estrada\",\"prioridade\":\"Normal\",\"c_op\":\"3a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 43' 34.4\\\" S, 45° 07' 41.3\\\" W\",\"foto\":\"incidente_0060.jpg\",\"acoes\":[{\"hora\":\"30/11/2024 22:41:44\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"30/11/2024 22:25:44\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"30/11/2024 22:19:44\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.222
+ },
+ {
+  "id": "rcp_e2c510f389f9dae8",
+  "texto": "Radio da fracao com falha intermitente (encaminhado)",
+  "registro": "{\"id\":\"INC-0102\",\"data_hora\":\"26/11/2024 19:04:47\",\"descricao\":\"Radio da fracao com falha intermitente (encaminhado)\",\"prioridade\":\"Moderada\",\"c_op\":\"1o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 42' 45.7\\\" S, 44° 48' 54.0\\\" W\",\"foto\":\"incidente_0102.jpg\",\"acoes\":[{\"hora\":\"26/11/2024 19:18:47\",\"acao\":\"Area isolada\"},{\"hora\":\"26/11/2024 19:35:47\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_e37d5265a3b974a1",
+  "texto": "artefato suspeito encontrado na via",
+  "registro": "{\"id\":\"INC-0053\",\"data_hora\":\"29/11/2024 22:27:40\",\"descricao\":\"artefato suspeito encontrado na via\",\"prioridade\":\"Baixa\",\"c_op\":\"1o Pel O/2a Bia O/51o GAC\",\"localizacao_informada\":\"22° 37' 16.1\\\" S, 44° 40' 33.8\\\" W\",\"foto\":\"incidente_0053.jpg\",\"acoes\":[{\"hora\":\"29/11/2024 23:08:40\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"29/11/2024 22:49:40\",\"acao\":\"Area isolada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.2
+ },
+ {
+  "id": "rcp_e40dd00078474836",
+  "texto": "Queda de arvore obstruindo a via",
+  "registro": "{\"id\":\"INC-0076\",\"data_hora\":\"02/12/2024 23:25:42\",\"descricao\":\"Queda de arvore obstruindo a via\",\"prioridade\":\"Moderada\",\"c_op\":\"1o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 40' 25.0\\\" S, 44° 59' 27.4\\\" W\",\"foto\":\"incidente_0076.jpg\",\"acoes\":[{\"hora\":\"03/12/2024 00:02:42\",\"acao\":\"Area isolada\"},{\"hora\":\"02/12/2024 23:56:42\",\"acao\":\"COp informado\"},{\"hora\":\"03/12/2024 00:09:42\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.221
+ },
+ {
+  "id": "rcp_e7812c4f106a55e4",
+  "texto": "Militar com mal-estar, atendido no local",
+  "registro": "{\"id\":\"INC-0069\",\"data_hora\":\"01/12/2024 23:59:15\",\"descricao\":\"Militar com mal-estar, atendido no local\",\"prioridade\":\"Moderada\",\"c_op\":\"Pel Com/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 43' 46.2\\\" S, 45° 07' 14.4\\\" W\",\"foto\":\"incidente_0069.jpg\",\"acoes\":[{\"hora\":\"02/12/2024 00:05:15\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"02/12/2024 00:20:15\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"02/12/2024 00:21:15\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.206
+ },
+ {
+  "id": "rcp_eadef4e8fa1e2b09",
+  "texto": "Civil solicitando informacao no posto de bloqueio",
+  "registro": "{\"id\":\"INC-0010\",\"data_hora\":\"25/11/2024 19:04:54\",\"descricao\":\"Civil solicitando informacao no posto de bloqueio\",\"prioridade\":\"Normal\",\"c_op\":\"2o Pel Fuz/3a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 41' 59.0\\\" S, 45° 03' 44.5\\\" W\",\"foto\":\"incidente_0010.jpg\",\"acoes\":[{\"hora\":\"25/11/2024 19:10:54\",\"acao\":\"Area isolada\"},{\"hora\":\"25/11/2024 19:59:54\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"25/11/2024 19:53:54\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.207
+ },
+ {
+  "id": "rcp_ed3ebd9e8bb5ee20",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0054\",\"data_hora\":\"30/11/2024 05:20:52\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Media\",\"c_op\":\"2o Pel Fuz/3a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 36' 05.7\\\" S, 44° 55' 25.7\\\" W\",\"foto\":\"incidente_0054.jpg\",\"acoes\":[{\"hora\":\"30/11/2024 05:31:52\",\"acao\":\"Area isolada\"},{\"hora\":\"30/11/2024 05:29:52\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.217
+ },
+ {
+  "id": "rcp_ee0f897b53d9a40c",
+  "texto": "Radio da fracao com falha intermitente",
+  "registro": "{\"id\":\"INC-0003\",\"data_hora\":\"25/11/2024 12:37:25\",\"descricao\":\"Radio da fracao com falha intermitente\",\"prioridade\":\"Moderada\",\"c_op\":\"Pel Com/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 42' 29.2\\\" S, 45° 03' 50.1\\\" W\",\"foto\":\"incidente_0003.jpg\",\"acoes\":[{\"hora\":\"25/11/2024 12:50:25\",\"acao\":\"Apoio solicitado\"},{\"hora\":\"25/11/2024 13:34:25\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"25/11/2024 13:33:25\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.209
+ },
+ {
+  "id": "rcp_ef40442f2f0c65f2",
+  "texto": "Animal na pista, transito interrompido",
+  "registro": "{\"id\":\"INC-0044\",\"data_hora\":\"29/11/2024 07:25:23\",\"descricao\":\"Animal na pista, transito interrompido\",\"prioridade\":\"Baixa\",\"c_op\":\"2o Pel Eng Cmb/51a Cia Eng Cmb\",\"localizacao_informada\":\"22° 30' 23.4\\\" S, 44° 32' 16.3\\\" W\",\"foto\":\"incidente_0044.jpg\",\"acoes\":[{\"hora\":\"29/11/2024 07:46:23\",\"acao\":\"Area isolada\"},{\"hora\":\"29/11/2024 08:20:23\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.219
+ },
+ {
+  "id": "rcp_f6b648080fd92c24",
+  "texto": "Militar com mal-estar, atendido no local",
+  "registro": "{\"id\":\"INC-0008\",\"data_hora\":\"25/11/2024 14:55:11\",\"descricao\":\"Militar com mal-estar, atendido no local\",\"prioridade\":\"Media\",\"c_op\":\"Pel Com/51a Cia Com\",\"localizacao_informada\":\"22° 37' 20.0\\\" S, 44° 40' 29.8\\\" W\",\"foto\":\"incidente_0008.jpg\",\"acoes\":[{\"hora\":\"25/11/2024 15:51:11\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.206
+ },
+ {
+  "id": "rcp_fa556f05e195a5ac",
+  "texto": "Comboio civil bloqueando a via",
+  "registro": "{\"id\":\"INC-0042\",\"data_hora\":\"28/11/2024 20:17:51\",\"descricao\":\"Comboio civil bloqueando a via\",\"prioridade\":\"Moderada\",\"c_op\":\"1o Pel Fuz/1a Cia Fuz/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 42' 46.4\\\" S, 45° 04' 55.0\\\" W\",\"foto\":\"incidente_0042.jpg\",\"acoes\":[{\"hora\":\"28/11/2024 20:45:51\",\"acao\":\"Equipe deslocada ao local\"},{\"hora\":\"28/11/2024 21:04:51\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.216
+ },
+ {
+  "id": "rcp_fe1982322acd75c2",
+  "texto": "Queda de arvore obstruindo a via",
+  "registro": "{\"id\":\"INC-0095\",\"data_hora\":\"05/12/2024 18:23:45\",\"descricao\":\"Queda de arvore obstruindo a via\",\"prioridade\":\"Media\",\"c_op\":\"1o Pel Fuz/1a Cia Fuz/512o Btl Inf Mtz\",\"localizacao_informada\":\"22° 39' 30.8\\\" S, 44° 56' 48.6\\\" W\",\"foto\":\"incidente_0095.jpg\",\"acoes\":[{\"hora\":\"05/12/2024 19:01:45\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"05/12/2024 19:04:45\",\"acao\":\"Apoio solicitado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"OBSTACULO\"}",
+  "seg": 0.218
+ },
+ {
+  "id": "rcp_ffa0b63275de938f",
+  "texto": "Foco de incendio em vegetacao proximo ao PC",
+  "registro": "{\"id\":\"INC-0026\",\"data_hora\":\"27/11/2024 09:59:36\",\"descricao\":\"Foco de incendio em vegetacao proximo ao PC\",\"prioridade\":\"Alta\",\"c_op\":\"2o Pel Cav Mec/51o Esqd Cav Mec\",\"localizacao_informada\":\"22° 25' 03.1\\\" S, 44° 18' 42.8\\\" W\",\"foto\":\"incidente_0026.jpg\",\"acoes\":[{\"hora\":\"27/11/2024 10:44:36\",\"acao\":\"Ocorrencia encerrada\"},{\"hora\":\"27/11/2024 10:14:36\",\"acao\":\"COp informado\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"INCIDENTE\"}",
+  "seg": 0.208
+ },
+ {
+  "id": "rcp_ffaafca15baa4349",
+  "texto": "Civil solicitando informacao no posto de bloqueio",
+  "registro": "{\"id\":\"INC-0033\",\"data_hora\":\"27/11/2024 18:56:26\",\"descricao\":\"Civil solicitando informacao no posto de bloqueio\",\"prioridade\":\"Normal\",\"c_op\":\"Pel Com/511o Btl Inf Mtz\",\"localizacao_informada\":\"22° 48' 43.2\\\" S, 45° 05' 35.2\\\" W\",\"foto\":\"incidente_0033.jpg\",\"acoes\":[{\"hora\":\"27/11/2024 19:33:26\",\"acao\":\"Area isolada\"},{\"hora\":\"27/11/2024 19:53:26\",\"acao\":\"Ocorrencia encerrada\"}],\"operacao\":\"PERSEU_2024\"}",
+  "publicado": "{\"TIPO_COD\": \"AVISTAMENTO\"}",
+  "seg": 0.207
+ }
+]

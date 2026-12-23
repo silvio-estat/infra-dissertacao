@@ -77,3 +77,21 @@ dados_sinteticos/*
 !dados_sinteticos/verdade/
 
 ensino/
+
+# Comparacao de modelos (Secao 6.5.2): vao ao Git os scripts, a entrada e os resultados.
+# Modelos (24 GB) e ambientes sao refeitos por preparar.sh; os audios, por gerar_tudo.py.
+comparacao_modelos/modelos/
+comparacao_modelos/venv-*/
+comparacao_modelos/contaminado/
+comparacao_modelos/teste_curto/
+comparacao_modelos/historico/
+comparacao_modelos/*.tex
+comparacao_modelos/*.bib
+comparacao_modelos/**/*.wav
+comparacao_modelos/**/*.mp3
+comparacao_modelos/**/*.flac
+comparacao_modelos/**/*.ogg
+comparacao_modelos/**/*.jpg
+comparacao_modelos/**/*.png
+comparacao_modelos/**/*.pdf
+comparacao_modelos/**/*.mp4
